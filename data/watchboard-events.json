@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:12:57Z",
+  "updated": "2026-12-04T21:46:25Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
@@ -1468,21 +1468,6 @@
               "name": "Google News",
               "tier": 4,
               "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd1JZSnE5T2VfOUV0LTRZbzBQbVAxRGdBbEZ2ektablNCMlNRX2ZHcVNjaWZ6MFpCVE9hN285RGtDV01COUFHRUVCMFVtUjdXOTBYTXl5QjFNaF9pNHRqYTdwN2FUYjdILUF1WDlSTXRNWFlPd2F6M0pIdzdIV2g4cERsNzRKMFgwSGc5LWxhTzEyMXJnbjFmcHR3bk01aGNxTlpjNndpd1NtY2xxTkpRVlNQQzY2a293YkE?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "tesla-samsung-oppose-vietnam-tariffs-nov-2",
-          "date": "2026-11-02",
-          "title": "Tesla and Samsung oppose fresh US tariffs on Vietnam as Trump's Nov 29 deadline nears",
-          "type": "trade",
-          "detail": "Tesla and Samsung are reported to oppose new US tariffs on Vietnam ahead of a November 29 deadline set by Trump. Based on a single aggregator headline; details of the tariff rate and scope were not reviewed.",
-          "sources": [
-            {
-              "name": "Google News (aggregator)",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVk9Yd0FWV1plYlE5LUcwZElzUG4zcFV0UUVPTktRNjQ1dzhwQ29zTUh4MDN6ZUo3QVl4Q0hlUzZsaGtaQl9yRjNRRS1zNUdINl9BSDJYTUF3c2ZmODNXTEtDWDlGNS1fcEVwSXE0ZUwtZEQ1TU53ZmpTOTF3Uk5NOWFTc0Z0STAyd1loUml1RlN6QU9YRjB1SlNLbHpBQU5yWlNvekpSQTNRejRBcGV0dUFOR0JkMk9EdzhmcU83LTA0Yk5QaXpkbl9razBJdm54TEZNMkhpNnhlNnfSAeABQVVfeXFMTnp2Y2xDYVdBS2hCUXpnTkFxZTh5eTMtc2JqOEVHbGlaYWRPT3pMWjJRaHFKeDE1NV9ldXpsd1FsclpGekpoYnBpWkNVbElCTF9zUXU1UjFzVHlCckpLakRYX2hmdDNwVmJxY3JGMmkzLTM1N0I3bjJUYzlCRGM2bzM3TTRQZUpCYXAxZWxtSDlBSG9Ua2UxMzBqVkVrZ2lCRVMwemhsNWtKTU5lQks0R3RtazBsWlVHX01WZVhPcjJPeGdiWUlzblZpbERERjRjbDNTbHlpcUhjVDVscW5TaWc?oc=5&hl=en-US&gl=US&ceid=US:en",
               "pole": "western"
             }
           ]
