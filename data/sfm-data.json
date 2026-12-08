@@ -1,13 +1,13 @@
 {
-  "ultima_actualizacion": "2026-12-04",
+  "ultima_actualizacion": "2026-12-08",
   "fuentes": {
     "tipo_cambio": "Banxico SIE SF43718 - Tipo de cambio FIX",
     "tasa_objetivo": "Banxico SIE SF61745 - Tasa objetivo",
     "inflacion": "Banxico SIE SP1 (INPC general) · SP74625 (subyacente) · SP74627 (no subyacente)"
   },
   "tipo_cambio": {
-    "actual": "19.7427",
-    "fecha": "2026-12-04",
+    "actual": "19.8195",
+    "fecha": "2026-12-07",
     "historico_mensual": [
       {
         "mes": "1994-01",
@@ -1591,7 +1591,7 @@
       },
       {
         "mes": "2026-12",
-        "valor": 19.7427
+        "valor": 19.8195
       }
     ]
   },
@@ -1600,7 +1600,7 @@
     "fecha": "2026-11-06",
     "historico": [
       {
-        "fecha": "2024-12-04",
+        "fecha": "2024-12-08",
         "valor": 10.25
       },
       {
@@ -2749,10 +2749,6 @@
       "fecha": "2026-11-27",
       "historico": [
         {
-          "fecha": "2025-12-05",
-          "valor": 250451.9
-        },
-        {
           "fecha": "2025-12-11",
           "valor": 250524.6
         },
@@ -2959,21 +2955,9 @@
       ]
     },
     "tiie_fondeo": {
-      "actual": 6.5147,
-      "fecha": "2026-12-04",
+      "actual": 6.3339,
+      "fecha": "2026-12-08",
       "historico": [
-        {
-          "fecha": "2024-12-04",
-          "valor": 10.4663
-        },
-        {
-          "fecha": "2024-12-05",
-          "valor": 10.4563
-        },
-        {
-          "fecha": "2024-12-06",
-          "valor": 10.45
-        },
         {
           "fecha": "2024-12-09",
           "valor": 10.4425
@@ -4289,6 +4273,14 @@
         {
           "fecha": "2026-12-04",
           "valor": 6.5147
+        },
+        {
+          "fecha": "2026-12-07",
+          "valor": 6.4544
+        },
+        {
+          "fecha": "2026-12-08",
+          "valor": 6.3339
         }
       ]
     },
@@ -4715,8 +4707,8 @@
       ]
     },
     "udis": {
-      "actual": 8.961441,
-      "fecha": "2026-12-04"
+      "actual": 8.974344,
+      "fecha": "2026-12-08"
     },
     "salario_minimo": {
       "actual": 315.04,
