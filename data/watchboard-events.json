@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:46:25Z",
+  "updated": "2026-12-08T03:18:09Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
@@ -1352,6 +1352,21 @@
     },
     "trump-presidencies": {
       "events": [
+        {
+          "id": "trump-300-percent-tariff-threat-factories-2026-12-05",
+          "date": "2026-12-05",
+          "title": "Trump warns of 300% tariffs on companies not building U.S. factories",
+          "type": "trade",
+          "detail": "Trump warned of tariffs as high as 300% on companies that do not build factories in the United States. Reported via a Google News aggregator link; the outlet, exact wording and any implementing order are not confirmed.",
+          "sources": [
+            {
+              "name": "Google News",
+              "tier": 4,
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmlTU2lmbnFHS09XcE5Zc0dJQWtLX3hQaFJrNFdVNml6Mk1ITm03QTFDdFZkbUoxS2tTNkxSOEdYWmE1UXExcllLSW5NT2ZWdkJlUUhSVE1KR1FfZW51cnVDaTlyVkRLeDBIN1hLX25DWHplRXR1Q3NiUTIzWVRWUUMyVE8?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "pole": "western"
+            }
+          ]
+        },
         {
           "id": "japan-partners-reject-tariff-hikes-2026-11-27",
           "date": "2026-11-27",
