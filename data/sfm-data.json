@@ -1,13 +1,13 @@
 {
-  "ultima_actualizacion": "2026-12-08",
+  "ultima_actualizacion": "2026-12-09",
   "fuentes": {
     "tipo_cambio": "Banxico SIE SF43718 - Tipo de cambio FIX",
     "tasa_objetivo": "Banxico SIE SF61745 - Tasa objetivo",
     "inflacion": "Banxico SIE SP1 (INPC general) · SP74625 (subyacente) · SP74627 (no subyacente)"
   },
   "tipo_cambio": {
-    "actual": "19.8195",
-    "fecha": "2026-12-07",
+    "actual": "19.9158",
+    "fecha": "2026-12-08",
     "historico_mensual": [
       {
         "mes": "1994-01",
@@ -1591,7 +1591,7 @@
       },
       {
         "mes": "2026-12",
-        "valor": 19.8195
+        "valor": 19.9158
       }
     ]
   },
@@ -1600,7 +1600,7 @@
     "fecha": "2026-11-06",
     "historico": [
       {
-        "fecha": "2024-12-08",
+        "fecha": "2024-12-09",
         "valor": 10.25
       },
       {
@@ -2745,8 +2745,8 @@
   },
   "mercado": {
     "reservas_internacionales": {
-      "actual": 256112.8,
-      "fecha": "2026-11-27",
+      "actual": 256232.5,
+      "fecha": "2026-12-04",
       "historico": [
         {
           "fecha": "2025-12-11",
@@ -2951,12 +2951,16 @@
         {
           "fecha": "2026-11-27",
           "valor": 256112.8
+        },
+        {
+          "fecha": "2026-12-04",
+          "valor": 256232.5
         }
       ]
     },
     "tiie_fondeo": {
-      "actual": 6.3339,
-      "fecha": "2026-12-08",
+      "actual": 6.4243,
+      "fecha": "2026-12-09",
       "historico": [
         {
           "fecha": "2024-12-09",
@@ -4281,12 +4285,16 @@
         {
           "fecha": "2026-12-08",
           "valor": 6.3339
+        },
+        {
+          "fecha": "2026-12-09",
+          "valor": 6.4243
         }
       ]
     },
     "cetes_28d": {
       "actual": 6.2,
-      "fecha": "2026-12-01",
+      "fecha": "2026-12-08",
       "historico": [
         {
           "fecha": "2024-12-09",
@@ -4703,12 +4711,16 @@
         {
           "fecha": "2026-12-01",
           "valor": 6.2
+        },
+        {
+          "fecha": "2026-12-08",
+          "valor": 6.2
         }
       ]
     },
     "udis": {
-      "actual": 8.974344,
-      "fecha": "2026-12-08"
+      "actual": 8.977573,
+      "fecha": "2026-12-09"
     },
     "salario_minimo": {
       "actual": 315.04,
@@ -5457,7 +5469,7 @@
     },
     "tasa_real_cetes": {
       "actual": 2.45,
-      "fecha": "2026-12-01"
+      "fecha": "2026-12-08"
     }
   },
   "credito": {
