@@ -1,13 +1,13 @@
 {
-  "ultima_actualizacion": "2026-12-09",
+  "ultima_actualizacion": "2026-12-10",
   "fuentes": {
     "tipo_cambio": "Banxico SIE SF43718 - Tipo de cambio FIX",
     "tasa_objetivo": "Banxico SIE SF61745 - Tasa objetivo",
     "inflacion": "Banxico SIE SP1 (INPC general) · SP74625 (subyacente) · SP74627 (no subyacente)"
   },
   "tipo_cambio": {
-    "actual": "19.9158",
-    "fecha": "2026-12-08",
+    "actual": "19.7590",
+    "fecha": "2026-12-09",
     "historico_mensual": [
       {
         "mes": "1994-01",
@@ -1591,7 +1591,7 @@
       },
       {
         "mes": "2026-12",
-        "valor": 19.9158
+        "valor": 19.759
       }
     ]
   },
@@ -1600,7 +1600,7 @@
     "fecha": "2026-11-06",
     "historico": [
       {
-        "fecha": "2024-12-09",
+        "fecha": "2024-12-10",
         "valor": 10.25
       },
       {
@@ -1654,14 +1654,9 @@
     ]
   },
   "inflacion": {
-    "actual": 3.75,
-    "fecha": "2026-10-01",
+    "actual": 3.88,
+    "fecha": "2026-11-01",
     "historico_mensual": [
-      {
-        "mes": "2020-11",
-        "fecha": "2020-11-01",
-        "valor": 3.33
-      },
       {
         "mes": "2020-12",
         "fecha": "2020-12-01",
@@ -2016,14 +2011,14 @@
         "mes": "2026-10",
         "fecha": "2026-10-01",
         "valor": 3.75
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-01",
+        "valor": 3.88
       }
     ],
     "subyacente_mensual": [
-      {
-        "mes": "2020-11",
-        "fecha": "2020-11-01",
-        "valor": 3.66
-      },
       {
         "mes": "2020-12",
         "fecha": "2020-12-01",
@@ -2378,14 +2373,14 @@
         "mes": "2026-10",
         "fecha": "2026-10-01",
         "valor": 3.8
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-01",
+        "valor": 3.65
       }
     ],
     "no_subyacente_mensual": [
-      {
-        "mes": "2020-11",
-        "fecha": "2020-11-01",
-        "valor": 3.06
-      },
       {
         "mes": "2020-12",
         "fecha": "2020-12-01",
@@ -2740,6 +2735,11 @@
         "mes": "2026-10",
         "fecha": "2026-10-01",
         "valor": 2.15
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-01",
+        "valor": 1.83
       }
     ]
   },
@@ -2959,13 +2959,9 @@
       ]
     },
     "tiie_fondeo": {
-      "actual": 6.4243,
-      "fecha": "2026-12-09",
+      "actual": 6.4544,
+      "fecha": "2026-12-10",
       "historico": [
-        {
-          "fecha": "2024-12-09",
-          "valor": 10.4425
-        },
         {
           "fecha": "2024-12-10",
           "valor": 10.4388
@@ -4289,6 +4285,10 @@
         {
           "fecha": "2026-12-09",
           "valor": 6.4243
+        },
+        {
+          "fecha": "2026-12-10",
+          "valor": 6.4544
         }
       ]
     },
@@ -4296,10 +4296,6 @@
       "actual": 6.2,
       "fecha": "2026-12-08",
       "historico": [
-        {
-          "fecha": "2024-12-09",
-          "valor": 9.95
-        },
         {
           "fecha": "2024-12-17",
           "valor": 9.8
@@ -4719,8 +4715,8 @@
       ]
     },
     "udis": {
-      "actual": 8.977573,
-      "fecha": "2026-12-09"
+      "actual": 8.980803,
+      "fecha": "2026-12-10"
     },
     "salario_minimo": {
       "actual": 315.04,
@@ -5464,11 +5460,11 @@
       "historico": []
     },
     "tasa_real_banxico": {
-      "actual": 2.5,
+      "actual": 2.37,
       "fecha": "2026-11-06"
     },
     "tasa_real_cetes": {
-      "actual": 2.45,
+      "actual": 2.32,
       "fecha": "2026-12-08"
     }
   },
