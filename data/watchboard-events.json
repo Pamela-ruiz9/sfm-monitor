@@ -1,8 +1,23 @@
 {
-  "updated": "2026-12-09T00:30:04Z",
+  "updated": "2026-12-10T04:50:54Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
+        {
+          "id": "fed-raises-rates-warsh-signals-more-hikes-dec-2026",
+          "date": "2026-12-09",
+          "title": "Fed raises interest rates and signals more hikes ahead; Warsh says inflation is too high",
+          "type": "policy",
+          "detail": "The US Federal Reserve raised interest rates and signalled further hikes ahead, with Chair Kevin Warsh saying inflation remains too high, according to a Japan Times report published Dec 10. The report page could not be opened in full (HTTP 402), so the size of the move, vote split and projections are not yet confirmed here.",
+          "sources": [
+            {
+              "name": "The Japan Times",
+              "tier": 2,
+              "url": "https://www.japantimes.co.jp/business/2026/12/10/economy/fed-rate-hikes-warsh-inflation/",
+              "pole": "eastern"
+            }
+          ]
+        },
         {
           "id": "us-stocks-sink-hot-inflation-tariffs-chip-rout-2026-11-25",
           "date": "2026-11-25",
@@ -591,27 +606,6 @@
               "tier": 2,
               "url": "https://www.cnbc.com/2026/09/20/stock-market-today-live-updates.html",
               "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "bessent-he-lifeng-pre-summit-trade-talks-sept20-2026",
-          "date": "2026-09-20",
-          "title": "Bessent and China's He Lifeng Hold 'Successful' Pre-Summit Talks in New York on AI, Tariffs and Rare Earths",
-          "type": "trade",
-          "detail": "Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer met Chinese Vice Premier He Lifeng at JPMorgan Chase's Manhattan headquarters for day-long talks Bessent called 'successful,' aimed at teeing up agreements ahead of the September 24 Trump-Xi summit in Washington. The agenda covered artificial intelligence, flows of Chinese rare-earth magnets and critical minerals that US officials say remain insufficient, and the status of the US-China trade truce — specifically Washington's suspension of heightened reciprocal tariffs, which is set to expire November 10. Bessent proposed a bilateral notification mechanism for AI safety incidents. The talks came as China's August export surge (+25% YoY to a record $119B trade surplus, per NBS data) gave Beijing a stronger negotiating hand heading into the summit than it had earlier in the year.",
-          "sources": [
-            {
-              "name": "CNBC — Bessent Calls Meeting With China Vice Premier He Lifeng 'Successful' Ahead of Trump-Xi Summit",
-              "tier": 2,
-              "url": "https://www.cnbc.com/2026/09/20/bessent-he-lifeng-trump-xi-summit.html",
-              "pole": "western"
-            },
-            {
-              "name": "Al Jazeera — US Proposes AI Safety Notification Mechanism in Talks With China",
-              "tier": 2,
-              "url": "https://www.aljazeera.com/economy/2026/9/20/us-china-open-high-level-talks-ahead-of-trump-xi-summit",
-              "pole": "middle_eastern"
             }
           ]
         }
