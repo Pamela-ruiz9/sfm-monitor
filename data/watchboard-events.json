@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T06:54:38Z",
+  "updated": "2026-12-12T06:53:16Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
@@ -818,6 +818,21 @@
     "sheinbaum-presidency": {
       "events": [
         {
+          "id": "sheinbaum-disapproves-morena-supreme-court-presidency-reform-dec-11",
+          "date": "2026-12-11",
+          "title": "Sheinbaum disapproves of Morena reform on Supreme Court presidency",
+          "type": "political",
+          "detail": "El Financiero reported on 11 December 2026 that President Claudia Sheinbaum disapproved of a reform proposed by Morena on the presidency of Mexico's Supreme Court. The source is a Google News link that could not be resolved to the original El Financiero article, so the wording rests on the feed summary and the details of the reform are not confirmed.",
+          "sources": [
+            {
+              "name": "El Financiero (via Google News)",
+              "tier": 4,
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWFRvSjcwNUFmNC1MU3k5NERRZWp6aEx5c2tLb2tEbEtSWTlJdDVEMi1NMVdJZkwwT3VJdUQxUk9GNDVmSC1lMGl3RWNkLXpxTlVOVXBKVjU2Z2xCZmpWYm5jQlQ1TGhsVTkzcks3Q3lVRHU5cldxRkpXWmV2VV9URnpmQlcwMzBGUG81VWNEbUxPcG9EUUpBWGM2NWNUTE9ZMERyQ0wzZ3lQaFRTdnB6NzlnUHBSeVBjZkhIMHZBOHQ5SEdJMlpDYnZTcl9yTzRHZXFJ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "pole": "western"
+            }
+          ]
+        },
+        {
           "id": "sheinbaum-xi-meeting-shenzhen-nov17-2026",
           "date": "2026-11-17",
           "title": "Sheinbaum meets Xi Jinping in Shenzhen, calls it a 'new era' for Mexico-China ties",
@@ -1429,21 +1444,6 @@
               "name": "Google News",
               "tier": 4,
               "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUWhIVkxFWmJuMXdOdGl0bTZDRXVtRHNwSWxvdUhyTjFSbENhdGFSR2tFcjJxUWRFUmZna2JKbEVXdzM1RjhGYWhuc1dmT2dRYkU1ZmZHLXVpQUU4WUhHUnpnVG5VbXEtX2IyeFdXMDh1dTVIbThTRlRUYUJwa1JNQUNaTFBTeXEwLU8tSU5VWkJLd05MQXQzYXFqYjViM25KNUVDaA?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "india-solar-tariffs-over-100-percent-nov-10",
-          "date": "2026-11-10",
-          "title": "Trump administration imposes tariffs above 100% on Indian solar panels",
-          "type": "trade",
-          "detail": "The Trump administration imposed tariffs topping 100 percent on solar panels imported from India, per a Google News-aggregated report. Original outlet not identified; details unverified.",
-          "sources": [
-            {
-              "name": "Google News",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd1JZSnE5T2VfOUV0LTRZbzBQbVAxRGdBbEZ2ektablNCMlNRX2ZHcVNjaWZ6MFpCVE9hN285RGtDV01COUFHRUVCMFVtUjdXOTBYTXl5QjFNaF9pNHRqYTdwN2FUYjdILUF1WDlSTXRNWFlPd2F6M0pIdzdIV2g4cERsNzRKMFgwSGc5LWxhTzEyMXJnbjFmcHR3bk01aGNxTlpjNndpd1NtY2xxTkpRVlNQQzY2a293YkE?oc=5&hl=en-US&gl=US&ceid=US:en",
               "pole": "western"
             }
           ]
