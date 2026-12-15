@@ -1,13 +1,30 @@
 {
-  "updated": "2026-12-12T06:53:16Z",
+  "updated": "2026-12-15T11:06:12Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
+        {
+          "id": "boe-set-to-raise-rates-iran-war-inflation-dec-14",
+          "date": "2026-12-14",
+          "title": "Bank of England set to raise rates again over Iran-war inflation risks, Reuters reports",
+          "type": "policy",
+          "typeId": "politics.policy",
+          "detail": "Reuters reported on Dec 14, 2026 that the Bank of England is set to raise interest rates again to tackle inflation risks stemming from the Iran war. The report was seen only through Reuters' Bluesky post (08:40 UTC); the full article was not retrieved, so the size and date of the move are not confirmed here.",
+          "sources": [
+            {
+              "name": "Reuters (Bluesky)",
+              "tier": 4,
+              "url": "https://bsky.app/profile/reuters.com/post/3n4mjylaxfo2r",
+              "pole": "western"
+            }
+          ]
+        },
         {
           "id": "us-stocks-plunge-inflation-rate-fears-dec-10-2026",
           "date": "2026-12-10",
           "title": "US stocks plunge on inflation and rising-rate concerns, CBS News reports",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "US stocks fell sharply on Dec 10, 2026 amid concerns over inflation and rising interest rates, according to a CBS News report surfaced through Google News. The original article could not be opened, so index levels, the size of the move and the exact drivers are not confirmed here.",
           "sources": [
             {
@@ -23,6 +40,7 @@
           "date": "2026-12-09",
           "title": "Fed raises interest rates and signals more hikes ahead; Warsh says inflation is too high",
           "type": "policy",
+          "typeId": "politics.policy",
           "detail": "The US Federal Reserve raised interest rates and signalled further hikes ahead, with Chair Kevin Warsh saying inflation remains too high, according to a Japan Times report published Dec 10. The report page could not be opened in full (HTTP 402), so the size of the move, vote split and projections are not yet confirmed here.",
           "sources": [
             {
@@ -38,6 +56,7 @@
           "date": "2026-11-25",
           "title": "Wall Street Sinks on Hot Inflation Data and New Trump Tariffs as Chip Rout Continues",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "Wall Street fell on Nov 25 after hotter-than-expected October inflation data and newly announced US tariffs, extending the chip/AI selloff. Reports put the Nasdaq down roughly 3.5% and the S&P 500 about 2% intraday, with Nvidia off as much as 9% before narrowing losses; closing figures differ between outlets and are unverified. Core PCE reportedly rose to 3.3% vs 3.2% expected, and futures priced a December Fed hike as near-certain.",
           "sources": [
             {
@@ -65,6 +84,7 @@
           "date": "2026-11-23",
           "title": "AI Selloff Spreads to Asia: Hong Kong Stocks Hit 19-Month Low, Oil Falls on Weak Sentiment",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "The global market selloff deepened on Nov 23 as the AI-led rout spread to Asia: Hong Kong stocks plunged to a 19-month low, and oil prices fell as weak sentiment weighed on crude, with Gulf attacks limiting losses.",
           "sources": [
             {
@@ -86,6 +106,7 @@
           "date": "2026-11-20",
           "title": "S&P 500 and Dow Enter Correction, Nasdaq Erases 2026 Gain as AI Selloff Sends Yields Sharply Lower",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "The S&P 500 and Dow each closed about 10% below recent highs, and the Nasdaq Composite turned negative for the year, as investors took profits in AI stocks after the Anthropic IPO and worried about the AI investment wave. Treasuries rallied on safe-haven demand: the 10-year fell 12bp to 4.932%, the 2-year fell over 14bp to 4.634% and the 30-year fell over 8bp to 5.316%. Despite the growth scare, CME FedWatch still priced about a 92% chance of a 25bp December hike, and Philadelphia Fed's Paulson said further tightening lies ahead. University of Michigan sentiment rose to 51.5 in November from 48.0.",
           "sources": [
             {
@@ -107,6 +128,7 @@
           "date": "2026-11-18",
           "title": "FOMC Minutes Show Near-Consensus for Further Hikes; Waller Says a Half-Point Move May Be Needed",
           "type": "policy",
+          "typeId": "politics.policy",
           "detail": "Minutes of the October FOMC meeting, released Nov 18, showed nearly all participants judged further rate increases would likely be appropriate under their baseline outlooks, with some discussion of disappointing returns on AI investment. Governor Christopher Waller said a half-point hike is likely needed in December and that the Fed may have to \"shock people,\" saying he is \"very, very concerned about inflation.\"",
           "sources": [
             {
@@ -128,6 +150,7 @@
           "date": "2026-11-17",
           "title": "Dow Falls 849 Points as Musalem Flags Up to Four More Hikes; 10-Year Holds Near 5.1%",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "The Dow fell 848.75 points (1.64%) to 50,759 and the S&P 500 lost 1.03% to 7,340, its lowest close since late July, with the VIX up as much as 21% to 27.7. October retail sales rose 0.2% (in line), with the ex-autos-and-gas measure +0.6% vs 0.4% expected; import prices rose 1.1% vs 0.7% expected. St. Louis Fed President Musalem said as many as four more hikes may be needed before spring 2027. CME FedWatch priced about 95% odds of a 25bp December hike; the 10-year yield sat near 5.11% and the 2-year near 4.81%. Goldman raised its Q4 GDP forecast to 2.4%. FOMC minutes are due Wednesday.",
           "sources": [
             {
@@ -149,6 +172,7 @@
           "date": "2026-11-13",
           "title": "Softer PPI Eases 50bp Fed Hike Bets; Market Prices ~88% Odds of 25bp in December",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "A softer-than-expected US PPI pulled front-end Treasury yields lower and steepened the curve, after Waller's 50bp-hike signal and the hot October CPI earlier in the week. Pricing before the release implied roughly 88% odds of a 25bp December hike versus 12% for 50bp. Bank of America expects 25bp hikes in December, January and March. Retail sales and FOMC minutes are the next key releases.",
           "sources": [
             {
@@ -170,6 +194,7 @@
           "date": "2026-11-10",
           "title": "Hotter October CPI Sends 10-Year Yield Back Toward 5%, Stocks Slide",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "US consumer prices rose 0.4% in October versus a 0.3% forecast, with core CPI up 0.3% against 0.2% expected. Treasury yields jumped, with the 10-year reclaiming the 5% mark during the session and stocks falling, reversing part of Monday's rebound. The data reinforced expectations of a Fed rate hike in December.",
           "sources": [
             {
@@ -191,6 +216,7 @@
           "date": "2026-11-09",
           "title": "Wall Street Rallies After Last Week's AI Rout as Oil Slides; Nvidia Falls",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "The S&P 500 rose about 1.9% to ~7,517 in morning trade Nov 9, clawing back part of the prior week's AI/semiconductor sell-off as oil prices swung lower. Nvidia bucked the rally, gapping ~8% lower after its board opened an independent investigation into CEO Jensen Huang. Markets are also watching a CPI release that analysts expect to be cooler but probably not enough to stop a December Fed hike.",
           "sources": [
             {
@@ -212,6 +238,7 @@
           "date": "2026-11-06",
           "title": "October Payrolls Beat at +165K, Unemployment 4.1%; Fed December Hike Odds Firm",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "BLS October payrolls rose 165,000 versus ~65-70K expected; September revised to +60K. Unemployment edged down to 4.1% and wages rose 0.4% m/m. The data strengthened expectations of a December Fed hike. Stocks rebounded partially (S&P +0.7%, Nasdaq +1.6%) but remained on track for the worst week since June.",
           "sources": [
             {
@@ -227,6 +254,7 @@
           "date": "2026-11-05",
           "title": "Wall Street Plunges: S&P 500 -4.4%, Nasdaq -5.5% in Worst Day Since April 2025",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "A sharp AI and semiconductor sell-off hit US equities. The Dow fell 1,833 points (3.44%), the S&P 500 4.36% and the Nasdaq 5.52%, entering correction territory. The Philadelphia Semiconductor Index fell over 12% and Nvidia about 9%. Investors cited fears that Democratic midterm wins could bring restrictions on data center buildout and AI spending.",
           "sources": [
             {
@@ -248,6 +276,7 @@
           "date": "2026-10-29",
           "title": "US Q3 GDP Advance Estimate Beats at +3.4%; September PCE Inflation Hits 3.6%",
           "type": "economic",
+          "typeId": "economy.finance",
           "detail": "BEA's advance estimate put Q3 2026 real GDP growth at 3.4% annualized, up from 2.2% in Q2 and above the ~3.2% forecast. The quarterly PCE price index rose 2.1% (core 2.5%), down from 5.0% and 3.3% in Q2. September monthly data showed headline PCE +0.5% m/m and 3.6% y/y, core +0.3% m/m and 3.1% y/y, keeping a December Fed hike in focus after the Oct 28 hold.",
           "sources": [
             {
@@ -269,6 +298,7 @@
           "date": "2026-10-28",
           "title": "Fed Holds at 3.75-4.00% in 10-2 Split Vote; Cook and Hammack Dissent in Favor of a Hike",
           "type": "policy",
+          "typeId": "politics.policy",
           "detail": "The FOMC held the federal funds target range at 3.75-4.00% on Oct 28, 10-2, with Governor Lisa Cook and Cleveland Fed President Beth Hammack dissenting in favor of another hike. Chair Warsh said politics played no role ahead of the midterms, that inflation remains elevated, and that he does not believe in forward guidance absent a crisis; from 2027 one of the eight annual meetings will be strategy-only with no rate decision. Futures still favor a December hike.",
           "sources": [
             {
@@ -290,6 +320,7 @@
           "date": "2026-10-23",
           "title": "10-Year Treasury Yield Slips Back to About 5% as AI Worries and Oil Drive Haven Demand",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "The 10-year Treasury yield ended the week of Oct 19-23 at about 5.00% (2-year about 4.69%), per ETF Trends' weekly snapshot, after dipping below 5% midweek for the first time in a month, per CNBC. CNBC attributed the move to investors seeking cover from AI-spending worries and higher oil prices. The Fed funds rate is 3.75-4.00% with no change expected at the Oct 27-28 FOMC; futures price a high probability of a quarter-point hike in December. Figures are from summary snippets and may differ slightly across outlets.",
           "sources": [
             {
@@ -311,6 +342,7 @@
           "date": "2026-10-16",
           "title": "Nasdaq Posts Worst Week Since June as AI Sell-Off and Oil Hit Stocks After Hot September CPI",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "The S&P 500 fell 1.09% to 7,659.44 and the Nasdaq Composite dropped 2.14% to 26,140.03 on Friday, Oct 16, per CNBC and Yahoo Finance coverage. The S&P lost about 2% on the week and the Nasdaq more than 4%, its worst week since June. Coverage attributes the slide to an AI-related tech sell-off and higher oil prices. September CPI came in above expectations on Wednesday, pushing the 10-year Treasury yield to about 5.25% (peak 5.33%) before it eased to roughly 5.07% by Friday; Bloomberg bond-futures pricing put the odds of an October Fed hike near 15%. Figures vary slightly across outlets.",
           "sources": [
             {
@@ -332,6 +364,7 @@
           "date": "2026-10-15",
           "title": "Stocks Sell Off as Wall Street Worries U.S. Economy Is 'Vulnerable'",
           "type": "markets",
+          "typeId": "economy.finance",
           "detail": "U.S. equities sold off on Oct 15 as investors voiced concern that the U.S. economy is 'vulnerable'. Only the headline was available at time of writing; index levels and the specific triggers were not confirmed.",
           "sources": [
             {
@@ -347,6 +380,7 @@
           "date": "2026-10-09",
           "title": "China Explores Using Widening US-Yuan Yield Gap to Boost Yuan's Global Role",
           "type": "econ",
+          "typeId": "economy.finance",
           "detail": "Analysis published Oct 9 examines how China is exploring the widening yield differential between US dollar and yuan-denominated assets as leverage to expand the renminbi's international footprint. With US Treasury yields elevated and Chinese bond yields comparatively lower, Beijing sees an opportunity to pitch the yuan as a portfolio diversifier and settlement currency, particularly among emerging market partners seeking alternatives to dollar dependency.",
           "sources": [
             {
@@ -362,6 +396,7 @@
           "date": "2026-10-09",
           "title": "Global Banks Expand Japan Debt Capital Markets Teams as Bond Issuance Surges",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "International banks are staffing up their Japan debt capital markets (DCM) desks as a surge in Japanese corporate and government bond issuance drives deal flow. Rising Japanese yields — a consequence of the Bank of Japan's ongoing normalization — have attracted global fixed-income investors and made yen-denominated bonds more competitive on a hedged basis, prompting firms including European and US banks to add specialists in Tokyo.",
           "sources": [
             {
@@ -377,6 +412,7 @@
           "date": "2026-10-09",
           "title": "Trump Announces Russia to Supply Diesel to US and Global Markets",
           "type": "econ",
+          "typeId": "economy.finance",
           "detail": "President Trump announced that Russia will supply diesel fuel to the United States and the broader global market, a move Reuters reported is aimed at easing domestic fuel price pressures ahead of US midterm elections. The agreement marks a significant geopolitical shift in energy trade flows, potentially reducing consumer pain at the pump while raising questions about sanctions policy and the US-Russia relationship. Analysts note the move could dampen diesel price inflation, which has been a key driver of broader goods price pressures in the US economy.",
           "sources": [
             {
@@ -392,6 +428,7 @@
           "date": "2026-10-07",
           "title": "10-Year Treasury Yield Backs Off 24-Year High After Solid Auction; Stocks Retreat From Records",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "The 10-year Treasury yield peaked near 5.35%, its highest since April 2002, before easing after a solid 10-year note auction eased demand fears. The 30-year reached about 5.73%. Stocks dipped from record highs on bond-market jitters, with rising borrowing costs remaining the key risk channel.",
           "sources": [
             {
@@ -413,6 +450,7 @@
           "date": "2026-10-06",
           "title": "S&P 500 and Nasdaq Hit Records as Treasury Yields Retreat From Two-Decade Highs",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "US equities closed at record highs on Oct 6 as long-dated Treasury yields eased from multi-year peaks (30-year around 5.62% after touching a 2002-high 5.70% a day earlier; 10-year around 5.28% after briefly topping 5.3%) and oil fell more than 2%. A softer September jobs report cut expectations for near-term Fed hikes: CME FedWatch showed ~78% odds of a hold at the Oct 28 meeting, though a December hike remained largely priced in. The bond-equity divergence keeps rate-driven stress in focus.",
           "sources": [
             {
@@ -434,6 +472,7 @@
           "date": "2026-10-03",
           "title": "US Oil Prices Drop 5% in Sharp Single-Session Decline",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "US oil prices fell sharply by approximately 5% in a significant single-session decline, marking one of the steeper intraday moves in recent months. The drop raises concerns about weakening demand expectations across global energy markets and may signal broader economic softening. Falling oil prices add to the composite recession risk picture, as sustained declines historically correlate with reduced industrial activity and investment.",
           "sources": [
             {
@@ -449,6 +488,7 @@
           "date": "2026-10-02",
           "title": "Global Equities Mixed as Bond Sell-Off Deepens Ahead of US Jobs Data",
           "type": "market",
+          "typeId": "economy.finance",
           "detail": "Global equity markets traded mixed on October 2 following a deepening bond market sell-off, with investors adopting a cautious stance ahead of the upcoming US non-farm payrolls report. The jobs data is expected to be a key determinant of Federal Reserve rate policy, adding to uncertainty across risk assets. Rising yields weighed on equities in several regions as markets priced in the possibility that strong employment figures could reduce the Fed's appetite for rate cuts.",
           "sources": [
             {
@@ -464,6 +504,7 @@
           "date": "2026-10-02",
           "title": "US Payrolls Rise Just 29,000 in September; Unemployment Ticks Up to 4.2%",
           "type": "economic",
+          "typeId": "economy.finance",
           "detail": "The US economy added 29,000 nonfarm jobs in September versus a consensus of about 84,000, and the unemployment rate rose to 4.2% (forecast 4.1%). July was revised to a loss of 10,000 and August down to 133,000, cutting prior counts by 60,000 combined. Private payrolls rose 46,000 while government shed 17,000; participation edged up to 61.8%.",
           "sources": [
             {
@@ -485,6 +526,7 @@
           "date": "2026-09-30",
           "title": "August PCE Inflation Cools to 3.4% (Core 3.0%), Below Forecasts; October Fed Hike Odds Fall to ~35%",
           "type": "economic",
+          "typeId": "economy.finance",
           "detail": "The BEA's August Personal Consumption Expenditures report, released Sept 30, showed headline PCE up 0.3% m/m and 3.4% y/y (vs 3.7% in July and ~3.7% expected), and core PCE up 0.2% m/m and 3.0% y/y (vs 3.3% prior and 3.3% expected). CME FedWatch moved to roughly 65% odds that the Fed holds in October versus ~35% for another 25bp hike, after the Fed's first hike in three years on Sept 16. Treasury yields fell and US equity futures rose about 0.3% on the soft print, though inflation remains well above the Fed's 2% target.",
           "sources": [
             {
@@ -512,6 +554,7 @@
           "date": "2026-09-24",
           "title": "Trump and Xi Hold Cordial Washington Summit With Few Concrete Deals; Markets Flat as Traders Weigh Fed and Oil",
           "type": "political",
+          "typeId": "politics",
           "detail": "President Trump hosted Chinese President Xi Jinping for a state visit and summit in Washington, DC, the two leaders' first in-person meeting of the term. Trump called it a 'great meeting' and said he discussed the Iran war with Xi, adding 'I think we're going to do great' without elaborating; Xi's three-day visit covered AI, tariffs, critical minerals, Taiwan and the Iran conflict. Beyond the previously announced Busan Agreement truce extension to January 10, 2027, the summit produced few new concrete agreements — CBS and Al Jazeera both characterized it as light on deliverables, with Chinese analysts quoted saying the bilateral relationship 'appears as strained as ever' despite the cordial public tone. US equities were little moved: the S&P 500 slipped 1.90 points to 7,704.13, the Dow fell 161.61 points (-0.3%) to 51,349.98, while the Nasdaq edged up 3.34 points to 26,939.37, as pressure from a bond-market selloff offset any summit optimism. Stocks bounced off session lows on revived hopes for a deal to reopen the Strait of Hormuz.",
           "sources": [
             {
@@ -539,6 +582,7 @@
           "date": "2026-09-23",
           "title": "OECD Raises 2026 Global Growth Forecast to 2.9%, Says World Economy Absorbed Middle East Energy Shock Better Than Expected",
           "type": "economic",
+          "typeId": "economy.finance",
           "detail": "The OECD's September Interim Economic Outlook raised its 2026 global GDP growth projection to 2.9% (up 0.1 point from June) and forecast 3.0% for 2027, concluding the world economy 'has weathered the energy supply shock triggered by the conflict in the Middle East better than expected' thanks to government support measures, alternative energy supply from outside the Gulf, drawdowns of oil reserves, and continued AI-driven investment. Country-level detail: US growth was revised up 0.2 points to 2.2%, the eurozone up 0.2 points to 1.0%, and China held steady at 4.5%; G20 headline inflation is projected at 4.1% for the year. OECD Secretary-General Mathias Cormann and Chief Economist Stefano Scarpetta, presenting the outlook, flagged three key downside risks: a prolonged Middle East conflict, weather-related supply shocks from a strong El Niño, and AI investment returns that fail to meet expectations — plus rising long-term sovereign bond yields straining public finances in heavily indebted economies.",
           "sources": [
             {
@@ -560,6 +604,7 @@
           "date": "2026-09-23",
           "title": "Bessent Says US and China Extend 'Busan Agreement' Trade Truce to January 10, 2027, Ahead of Xi's Washington Visit",
           "type": "trade",
+          "typeId": "economy.trade",
           "detail": "Treasury Secretary Scott Bessent announced the US and China agreed to extend the 'Busan Agreement' — the trade détente reached at the October 30, 2025 Busan summit — by roughly two months, from its original November 10, 2026 expiration to January 10, 2027. The framework had reduced the average US tariff rate on Chinese imports from 57% to 47% (with fentanyl-linked punitive tariffs cut from 20% to 10%), suspended retaliatory Chinese tariffs and rare-earth/high-tech export controls for a year, and secured Chinese agricultural purchase commitments. The extension came a day after Bessent and USTR Jamieson Greer held 'successful' pre-summit talks in New York with Chinese Vice Premier He Lifeng on AI, tariffs and critical minerals, and just ahead of Xi Jinping's state visit to Washington for a summit with President Trump. Bessent indicated some Chinese compliance with existing terms still needed improvement, and floated further expansion into agricultural purchases, financial services, consumer goods, energy and medical devices, plus a new bilateral AI-safety notification mechanism.",
           "sources": [
             {
@@ -572,33 +617,6 @@
               "name": "U.S. News — US, China Agree to Extend 'The Busan Agreement' Until January, Bessent Says",
               "tier": 2,
               "url": "https://www.usnews.com/news/top-news/articles/2026-09-23/us-china-agree-to-extend-the-busan-agreement-until-january-bessent-says",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "fed-barr-collins-october-hike-signal-pmi-record-sept22-2026",
-          "date": "2026-09-22",
-          "title": "Fed's Barr and Collins Open Door to October Hike as Flash PMI Hits 5-Year High; Richmond Fed Manufacturing Contracts",
-          "type": "policy",
-          "detail": "Federal Reserve Governor Michael Barr told a housing conference in Chicago that 'further policy adjustments are likely to be needed to ensure inflation comes down to target in a timely fashion,' putting an October rate hike squarely on the table barely a week after the Fed's September 16 quarter-point increase. Boston Fed President Susan Collins separately said she backed the September hike and anticipates one additional increase by December. The hawkish signals landed the same morning S&P Global's flash PMI showed US business activity expanding at its fastest pace in more than five years — the composite index jumped to 58.4 (from 56 in August, beating the 55.2 forecast), with services at a near-five-year high of 58.7 and manufacturing output at 56.7, both the strongest since 2022. The strong-growth-plus-hawkish-Fed combination pushed Treasury yields higher and stocks lower. Separately, the Richmond Fed's regional manufacturing index fell to -2 in September from +4 in August as new orders and shipments both contracted, a discordant regional signal against the national PMI strength. Oil eased as Saudi Arabia restarted its East-West pipeline, running a low-rate test flow toward its 4 million bpd capacity after the September 11 drone attack shut it down; Brent dipped over $2 to a two-week low near $98 and WTI fell below $92 on the news, though full pipeline restoration was still described as weeks away.",
-          "sources": [
-            {
-              "name": "Bloomberg — Fed's Collins Says Rate Hike Will Help Return Inflation to Goal",
-              "tier": 2,
-              "url": "https://www.bloomberg.com/news/articles/2026-09-22/fed-s-collins-says-rate-hike-will-help-return-inflation-to-goal",
-              "pole": "western"
-            },
-            {
-              "name": "The Hill — Fed's Barr Says Future Interest Rate Hikes 'Likely' Needed to Tame Inflation",
-              "tier": 2,
-              "url": "https://thehill.com/business/6107670-fed-governor-barr-rate-hike/",
-              "pole": "western"
-            },
-            {
-              "name": "U.S. News — Saudi Arabia Restarts East-West Oil Pipeline, to Resume Exports From Yanbu, Sources Say",
-              "tier": 2,
-              "url": "https://www.usnews.com/news/world/articles/2026-09-22/saudi-arabia-restarts-east-west-oil-pipeline-to-resume-exports-from-yanbu-sources-say",
               "pole": "western"
             }
           ]
@@ -822,6 +840,7 @@
           "date": "2026-12-11",
           "title": "Sheinbaum disapproves of Morena reform on Supreme Court presidency",
           "type": "political",
+          "typeId": "politics",
           "detail": "El Financiero reported on 11 December 2026 that President Claudia Sheinbaum disapproved of a reform proposed by Morena on the presidency of Mexico's Supreme Court. The source is a Google News link that could not be resolved to the original El Financiero article, so the wording rests on the feed summary and the details of the reform are not confirmed.",
           "sources": [
             {
@@ -837,6 +856,7 @@
           "date": "2026-11-17",
           "title": "Sheinbaum meets Xi Jinping in Shenzhen, calls it a 'new era' for Mexico-China ties",
           "type": "political",
+          "typeId": "politics",
           "detail": "On Nov 17 Sheinbaum met Xi Jinping in Shenzhen ahead of the APEC Leaders' Meeting. They discussed cooperation in science, technology, clean energy, water, health, agriculture and tourism, and expanding Mexican exports to China. Official statements did not mention Mexico's recent tariffs on Chinese goods. Sheinbaum said she would not let the meeting hinder trade talks with Washington, and told Xi Mexico hosts APEC in 2028.",
           "sources": [
             {
@@ -858,6 +878,7 @@
           "date": "2026-11-16",
           "title": "Sheinbaum lands in Shenzhen on a commercial flight for the APEC summit",
           "type": "political",
+          "typeId": "politics",
           "detail": "Sheinbaum arrived in Shenzhen on Nov 16 at about 11:30 local time after leaving Mexico City on Nov 14 and flying from Tijuana on a China Southern commercial flight. Her first event was a meeting with Mexicans living in China. Her delegation includes Ebrard, González, Kershenobich, Bárcena and Ruiz. On Nov 17 she was scheduled to address the APEC Business Advisory Council on Plan México and to meet Xi Jinping and Canada's Mark Carney. She plans to return by Nov 20. No outcome of the Xi meeting had been reported when this entry was written.",
           "sources": [
             {
@@ -879,6 +900,7 @@
           "date": "2026-11-05",
           "title": "Sheinbaum confirms APEC trip to China and a bilateral meeting with Xi; Trump meeting uncertain",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Nov 5 conference Sheinbaum said she will travel to China on Nov 15 for the APEC summit in Shenzhen (Nov 18–19), returning around Nov 20, and confirmed a bilateral meeting with Xi Jinping; agenda details are still pending. A meeting with Trump depends on whether he attends. She also said US immigration raids 'very likely' cost Republicans Latino votes in the midterms.",
           "sources": [
             {
@@ -900,6 +922,7 @@
           "date": "2026-11-05",
           "title": "Banxico unexpectedly cuts policy rate 25bp to 6.25% on a split 3-2 vote",
           "type": "economic",
+          "typeId": "economy.finance",
           "detail": "Banxico's Governing Board cut its benchmark rate from 6.50% to 6.25% on Nov 5, defying consensus for a hold. Jonathan Heath and Galia Borja dissented. The bank called it a one-time adjustment, signalled the rate could be held for an extended period, and raised its Q4 headline inflation forecast to 3.7%.",
           "sources": [
             {
@@ -927,6 +950,7 @@
           "date": "2026-10-30",
           "title": "Sheinbaum flags two-firm concentration of electoral material contracts, says 2027 vote not at risk",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 30 conference Sheinbaum said two companies have held INE and state electoral-body (OPLE) material contracts for over two decades, and ruled out that the probe endangers the 2027 elections. She also confirmed she will attend a Bellas Artes tribute to Cuauhtémoc Cárdenas, and the conference was announced as suspended on Nov 2 for Day of the Dead (resuming Nov 3).",
           "sources": [
             {
@@ -948,6 +972,7 @@
           "date": "2026-10-28",
           "title": "Sheinbaum and Jalisco governor announce Guadalajara water aqueducts",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 28 conference, with Jalisco governor Pablo Lemus present, Sheinbaum discussed water supply and quality for the Guadalajara metro area. UnoTV reported two planned aqueducts (Chapala-Guadalajara and Calderón-San Gaspar) and a follow-up commission; investment figures differed between outlets.",
           "sources": [
             {
@@ -969,6 +994,7 @@
           "date": "2026-10-21",
           "title": "Ex-Prosecutor Charged With Treason in Mexico Over US Drug Raid",
           "type": "political",
+          "typeId": "politics",
           "detail": "BBC reported on Oct 21, 2026 that a former prosecutor has been charged with treason in Mexico in connection with a US drug raid. This follows the Oct 19 detention of ex-Chihuahua prosecutor César Jáuregui and the FGR treason probe tied to CIA agents in Mexico.",
           "sources": [
             {
@@ -984,6 +1010,7 @@
           "date": "2026-10-21",
           "title": "Sheinbaum: federal funds for Jalisco water works; no deal to buy more US gas",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 21 conference Sheinbaum said the federal government will contribute to water projects in Jalisco after meeting Conagua's director, seeking funding that avoids new debt. She said there is no agreement or commitment to buy more natural gas from the US, an idea raised in the context of the trade deficit. Coverage also noted Pemex debt reduction and the fiscal huachicol crackdown.",
           "sources": [
             {
@@ -1005,6 +1032,7 @@
           "date": "2026-10-19",
           "title": "Sheinbaum Says She Refused Trump Request on Pemex Assets; Ex-Chihuahua Prosecutor Detained",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 19 conference Sheinbaum said Trump told her organized crime governs Mexico, which she disputed, and that she rejected a proposal to hand over Pemex assets because the law prohibits it. Ex-Chihuahua prosecutor César Jáuregui was detained on a state warrant and the FGR opened a treason probe tied to CIA agents in Mexico. Becas Bienestar reached 19.6 million beneficiaries (136.9 billion pesos in 2026); INEGI reported manufacturing up 4.1% in August; authorities removed about 1,800 pages tied to forced recruitment. A Mexican national died in ICE detention and the SRE will file a complaint.",
           "sources": [
             {
@@ -1020,6 +1048,7 @@
           "date": "2026-10-16",
           "title": "Sheinbaum Hands Ex-Durazo Estate to Education Project, Warns of Hurricane Trudy",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 16 conference the SMN said Hurricane Trudy is Category 3 and strengthening, expected near Colima and Jalisco early Sunday. INDEP is transferring the 6-hectare Casa Tlalpan, once held by Arturo Durazo, for a Rosario Castellanos university campus (4,800 places from March 2027) and a technical high school for 1,200 students; investment about 150 million pesos. Bienestar will assist Ensenada and San Quintín after Rachel damaged at least 1,500 homes. Sheinbaum said she will attend APEC in China for two days, and that a Sonora gas liquefaction plant is suspended by an amparo.",
           "sources": [
             {
@@ -1035,6 +1064,7 @@
           "date": "2026-10-15",
           "title": "Sheinbaum Touts 1.4% H1 GDP Growth and Tourism Data, Orders Probe of CDMX Police at Oct 2 March",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 15 conference Sheinbaum said GDP grew 1.4% in the first half, citing construction and AI-driven electronics demand, and that talks with the US remain good despite tariffs because most exports fall under USMCA. Tourism data: 32.7 million international tourists Jan-Aug (+3.9%). The non-resident fee will be 75 pesos, half the initial proposal. She called for investigating CDMX police over alleged abuses at the Oct 2 march, said the CNDH is investigating the repression of Jalisco protesters, discussed a security plan for Cuautla, Morelos after the mayor's arrest, and asked IMSS to improve its wage offer to health workers.",
           "sources": [
             {
@@ -1050,6 +1080,7 @@
           "date": "2026-10-12",
           "title": "Sheinbaum Criticizes Jalisco Protest Repression, Says USMCA Not Being Terminated as Simón Nears Sinaloa",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 12 conference Sheinbaum said she disagrees with the repression of Sunday's protests over contaminated water in Jalisco and asked the state government to clarify detentions; she said Mexico will not back any proposal that privatizes water. Responding to Trump's remarks, she said USMCA is not being terminated because all three legislatures approved it. The SMN said Hurricane Simón (category 3) was expected to weaken and make landfall near Mazatlán, Sinaloa around Oct 15; one death was reported in Guerrero. She also defended the 'Ley Antimemes' as targeting only fraudulent use of government logos, and Profeco reported 87.4% of stations selling diesel below 27 pesos per liter.",
           "sources": [
             {
@@ -1065,6 +1096,7 @@
           "date": "2026-10-09",
           "title": "Sheinbaum Presents Decree Protecting Minors Online; Hurricane Simón Threatens Jalisco-Colima Coast",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 9 conference the government presented a decree requiring digital platforms to remove violent or harmful content, offer parental supervision tools and classify content by age, to be published in the Diario Oficial by Oct 13; Sheinbaum said a law would follow if platforms do not comply. Civil Protection said Hurricane Simón could make landfall between Jalisco and Colima as a category 3 or 4, with CFE deploying 2,316 workers. Sheinbaum announced a tour of IMSS-Bienestar hospitals in the 24 states where it operates through December, starting in Hidalgo, and reported a meeting with US ambassador Ronald Johnson on economic issues and a further $1 billion Nestlé investment.",
           "sources": [
             {
@@ -1086,6 +1118,7 @@
           "date": "2026-10-08",
           "title": "Sheinbaum Deflects 2030 Talk on García Harfuch; Mexicana de Aviación Reports Progress",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 8 conference Sheinbaum answered Senator Manuel Velasco's proposal of security secretary Omar García Harfuch for 2030, saying he is dedicated full time to security and that no one in her cabinet is thinking of political aspirations. Mexicana de Aviación's director said the airline has raised seat supply 83% since June, carried over 1.2 million passengers and expects break-even from 2030. Sheinbaum also said the security cabinet is investigating a video of alleged Mexican cartel members in the Ukraine war, with no official confirmation of identities.",
           "sources": [
             {
@@ -1107,6 +1140,7 @@
           "date": "2026-10-07",
           "title": "Sheinbaum Signs Decree Barring Dual Nationals from Presidency and Governorships from 2028",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 7 conference Sheinbaum signed the decree implementing the constitutional reform that bars people with dual nationality from running for president or governor starting in 2028; the reform passed both chambers and 22 state congresses, and publication in the Diario Oficial was expected that evening. CFE presented the Chicoasén II hydroelectric project and a plan to end blackouts on the Yucatán Peninsula. She also marked Morena's anniversary, saying governors of the movement should uphold honesty.",
           "sources": [
             {
@@ -1128,6 +1162,7 @@
           "date": "2026-10-06",
           "title": "Sheinbaum: Querétaro Police Academy Not Authorized; Asks U.S. for Evidence on Coast Guard Shots",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 6 conference Sheinbaum said the Querétaro police academy involving U.S. agencies was not among nine collaboration projects approved by the High-Level Security Group and that it must obtain federal authorization, calling her remarks a warning to Governor Mauricio Kuri's government. She said Mexico has no evidence of shots fired from Mexico at a U.S. Coast Guard vessel and asked Washington for proof. She announced more than 12,700 SUS clinics tied to IMSS-Bienestar, said the Banco de México should review lifetime pensions of former officials, and ruled out changes to the alcohol IEPS tax.",
           "sources": [
             {
@@ -1155,6 +1190,7 @@
           "date": "2026-10-05",
           "title": "Sheinbaum Questions Binational Police Training Academy in Querétaro",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 5 morning conference Sheinbaum said the federal government was not informed of an 'International Police Training Academy' in Querétaro involving Governor Mauricio Kuri and U.S. Ambassador Ronald Johnson. She said any foreign institution training in Mexico must go through the Foreign Ministry and comply with the national security law, and that a state cannot set up an international academy without federal authorization. She said she would direct the Foreign Ministry to contact Johnson and Kuri. Asked about Brazil's runoff, she declined to comment.",
           "sources": [
             {
@@ -1170,6 +1206,7 @@
           "date": "2026-10-02",
           "title": "Sheinbaum Announces Decree on Social Media Violence Content After Torreón School Attack; Marks Tlatelolco Anniversary",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 2 morning conference Sheinbaum addressed an attack at a secondary school in Torreón, Coahuila, and said the government is preparing a decree obliging digital platforms to detect, report and promptly remove posts and comments that directly incite violence, alongside strengthened school wellness efforts such as 'El ABC de las emociones'. On the 58th anniversary of the 1968 Tlatelolco massacre she remembered the victims and ruled out repression. Culture Secretary Claudia Curiel presented a two-year results report, citing 32% growth in cultural offerings and 520,000 activities across all 32 states.",
           "sources": [
             {
@@ -1191,6 +1228,7 @@
           "date": "2026-10-01",
           "title": "Sheinbaum Condemns Decapitation of Calderón Statue at Los Pinos on Two-Year Anniversary",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Oct 1 morning conference, marking two years in office, Sheinbaum said she disagreed with former Luz y Fuerza del Centro workers decapitating the statue of Felipe Calderón at Los Pinos and with how they entered, rejecting any act of violence. She also criticised Calderón's participation in the Free Americas Forum, said AMLO's video presenting his new book was emotional and thanked him, and explained the scope and timing of the constitutional reform on nationality requirements for gubernatorial candidates.",
           "sources": [
             {
@@ -1212,6 +1250,7 @@
           "date": "2026-09-30",
           "title": "Sheinbaum Says Interpol Dropped Red Notices for Gómez Mont and Álvarez Puga; Mocks Calderón Forum",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Sept 30 morning conference, Sheinbaum said Interpol no longer lists red notices for Inés Gómez Mont and Víctor Manuel Álvarez Puga, and questioned the decision. She also ironically dismissed a Free Americas Forum of Latin American center-right parties to be attended by former president Felipe Calderón. Her government denied that the copyright reform is an 'anti-memes law', and she criticised opaque digital-platform algorithms.",
           "sources": [
             {
@@ -1233,6 +1272,7 @@
           "date": "2026-09-29",
           "title": "New Suspects Identified in Ayotzinapa Case, Le Monde Reports",
           "type": "political",
+          "typeId": "politics",
           "detail": "French newspaper Le Monde reports that new suspects have been identified in the Ayotzinapa case involving the 2014 forced disappearance of 43 normalista students, signaling an advance in Mexico's ongoing investigation. The case — a long-standing human rights priority — gained renewed attention ahead of the 12th anniversary of the tragedy. President Sheinbaum had stated on September 28 that the investigation remains open.",
           "sources": [
             {
@@ -1248,6 +1288,7 @@
           "date": "2026-09-28",
           "title": "Day 727 — Sheinbaum Says Ayotzinapa Case 'Not Closed,' Announces New Report Ahead of 12th Anniversary; Warns of Hurricane Polo",
           "type": "political",
+          "typeId": "politics",
           "detail": "At her Monday mañanera on September 28, 2026 (Day 727), President Sheinbaum said the investigation into the 2014 disappearance of the 43 Ayotzinapa students is \"not closed\" and announced a new report, to be presented by Deputy Interior Minister Arturo Medina and special prosecutor Mauricio Pazarán, on new investigative methodologies and lines of inquiry ahead of the 12th anniversary. She also warned of Category 3 Hurricane Polo, forecast to make landfall in Comondú, Baja California Sur, in the afternoon, and said employment had grown by roughly 1.2–1.3 million people to 60.7 million. She criticised the UN's absence on international conflicts and anticipated a mandatory labour certificate for avocado exports.",
           "sources": [
             {
@@ -1269,181 +1310,71 @@
               "url": "https://www.razon.com.mx/mexico/2026/09/28/mananera-de-sheinbaum-28-de-septiembre-del-2026/"
             }
           ]
-        },
-        {
-          "id": "sheinbaum-zocalo-cierre-gira-segundo-informe-sep27-2026",
-          "date": "2026-09-27",
-          "title": "Day 726 — Sheinbaum Closes 32-State Accountability Tour With Zócalo Message Warning Against Foreign 'Injerencia,' Citing 850,000 Attendees",
-          "type": "political",
-          "detail": "President Sheinbaum closed her national \"Honestidad y Resultados\" accountability tour with a message from the Zócalo in Mexico City on September 27, 2026 (Day 726, Sunday), marking the end of a tour that covered all 32 states following her September 1 Second Government Report; her office estimated roughly 850,000 people attended the tour's assemblies in total. Speaking on the 205th anniversary of the Consumación de la Independencia, Sheinbaum said \"soberanía quiere decir que solo el pueblo determina el destino de México\" and \"México debe defender su soberanía frente a cualquier injerencia extranjera,\" framing the message amid ongoing US-Mexico security talks over American military presence on Mexican soil. She invoked Independence, Reform and Revolution as historical processes that etched sovereignty, liberty, social justice and democracy \"grabadas con sangre y fuego,\" declared \"no hay divorcio entre pueblo y gobierno, que gobierno y pueblo unidos, jamás seremos vencidos,\" and listed tour-cited accomplishments including the 40-hour workweek push, above-inflation wage increases, universal pensions for older adults and people with disabilities, education scholarships, housing and healthcare framed as rights, and a ban on nepotism in public office.",
-          "sources": [
-            {
-              "name": "Infobae",
-              "tier": 2,
-              "pole": "western",
-              "url": "https://www.infobae.com/mexico/2026/09/27/cierre-de-gira-y-rendicion-de-cuentas-de-claudia-sheinbaum-en-el-zocalo/"
-            },
-            {
-              "name": "El Universal",
-              "tier": 2,
-              "pole": "western",
-              "url": "https://www.eluniversal.com.mx/nacion/entre-gritos-de-no-estas-sola-sheinbaum-cierra-gira-en-el-zocalo-por-segundo-informe-llama-a-rechazar-intervencionismo/"
-            },
-            {
-              "name": "Expansión Política",
-              "tier": 2,
-              "pole": "western",
-              "url": "https://politica.expansion.mx/mexico/2026/09/27/sheinbaum-zocalo-cierre-gira-segundo-informe-gobierno"
-            }
-          ]
-        },
-        {
-          "id": "sheinbaum-sonora-hermosillo-segundo-informe-sep26-2026",
-          "date": "2026-09-26",
-          "title": "Day 725 — Sonora Tour Stop: Sheinbaum Presents Second Government Report in Hermosillo, Announces Guaymas Port and Highway Projects",
-          "type": "political",
-          "detail": "President Sheinbaum presented her Second Government Report results at the Centro de Usos Múltiples in Hermosillo, Sonora, on September 26, 2026 (Day 725, Saturday) — one of the final stops of her nationwide \"Honestidad y Resultados\" accountability tour — alongside Governor Alfonso Durazo. Federal officials cited more than 20 billion pesos in Welfare Program spending in Sonora this year, with one in three Sonorans receiving federal benefits and 343,192 older adults receiving pensions. Sheinbaum highlighted joint federal-state infrastructure projects including modernization of the Port of Guaymas, the Guaymas–Chihuahua highway to improve connectivity toward Ciudad Juárez and the Arizona/Texas border crossings, an upgraded well-based water supply solution for Hermosillo (replacing an earlier dam proposal), and modernization of the Sonoyta–Puerto Peñasco highway. The government also announced action on Cananea labor disputes, an Integral Plan for Environmental and Social Justice for Cananea and the Río Sonora, and the restitution of 45,794 hectares of land to the Yaqui people.",
-          "sources": [
-            {
-              "name": "INFOSON",
-              "tier": 2,
-              "pole": "western",
-              "url": "https://infoson.com.mx/2026/09/26/claudia-sheinbaum-presenta-este-sabado-en-hermosillo-resultados-de-su-gobierno-y-obras-para-sonora/"
-            },
-            {
-              "name": "Proyecto Puente",
-              "tier": 2,
-              "pole": "western",
-              "url": "https://proyectopuente.com.mx/2026/09/26/lorenia-valles-destaca-politica-social-de-sheinbaum-y-mas-de-20-mil-mdp-destinados-a-sonora"
-            },
-            {
-              "name": "PorEsto",
-              "tier": 2,
-              "pole": "western",
-              "url": "https://www.poresto.com/mexico/2026/9/26/presidenta-sheinbaum-encabeza-honestidad-y-resultados-en-sonora-en-la-recta-final-de-su-gira-nacional-en-vivo.html"
-            }
-          ]
         }
       ]
     },
     "trump-presidencies": {
       "events": [
         {
+          "id": "trump-to-lam-sign-trade-agreement-g20-miami-dec-14",
+          "date": "2026-12-14",
+          "title": "Trump and Vietnam's To Lam sign trade agreement on sidelines of G20 in Miami",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "President Trump and Vietnamese President To Lam signed a trade agreement on the sidelines of the G20 summit in Miami on 14 December 2026, according to a Reuters post on Bluesky. The post text could not be retrieved, so the terms are not confirmed. It follows the 13 December report that Vietnam would cut tariffs on US industrial goods to zero.",
+          "sources": [
+            {
+              "name": "Reuters (Bluesky post)",
+              "tier": 4,
+              "url": "https://bsky.app/profile/reuters.com/post/3n4ntmcej222g",
+              "pole": "western"
+            }
+          ]
+        },
+        {
+          "id": "trump-announces-india-us-trade-deal-ahead-modi-meeting-dec-14",
+          "date": "2026-12-14",
+          "title": "Trump announces India-US trade deal ahead of meeting with Modi",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "Donald Trump announced an India-US trade deal on 14 December 2026, ahead of a meeting with Indian Prime Minister Narendra Modi, the Indian Express reported. The article could not be opened, so the deal's terms, tariff levels and timing are not confirmed.",
+          "sources": [
+            {
+              "name": "The Indian Express",
+              "tier": 2,
+              "url": "https://indianexpress.com/article/india/donald-trump-announces-india-us-trade-deal-narendra-modi-meeting-11005739/",
+              "pole": "eastern"
+            }
+          ]
+        },
+        {
+          "id": "vietnam-to-cut-tariffs-us-industrial-goods-zero-dec-13",
+          "date": "2026-12-13",
+          "title": "US trade chief says Vietnam will cut tariffs on US industrial goods to zero",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "The US trade chief said Vietnam will cut tariffs on US industrial goods to zero, according to a Reuters post on Bluesky on 13 December 2026. The post text could not be retrieved, so the timing, scope of goods and any reciprocal US commitments are not confirmed.",
+          "sources": [
+            {
+              "name": "Reuters (Bluesky post)",
+              "tier": 4,
+              "url": "https://bsky.app/profile/reuters.com/post/3n4ks5apn5k2b",
+              "pole": "western"
+            }
+          ]
+        },
+        {
           "id": "trump-300-percent-tariff-threat-factories-2026-12-05",
           "date": "2026-12-05",
           "title": "Trump warns of 300% tariffs on companies not building U.S. factories",
           "type": "trade",
+          "typeId": "economy.trade",
           "detail": "Trump warned of tariffs as high as 300% on companies that do not build factories in the United States. Reported via a Google News aggregator link; the outlet, exact wording and any implementing order are not confirmed.",
           "sources": [
             {
               "name": "Google News",
               "tier": 4,
               "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmlTU2lmbnFHS09XcE5Zc0dJQWtLX3hQaFJrNFdVNml6Mk1ITm03QTFDdFZkbUoxS2tTNkxSOEdYWmE1UXExcllLSW5NT2ZWdkJlUUhSVE1KR1FfZW51cnVDaTlyVkRLeDBIN1hLX25DWHplRXR1Q3NiUTIzWVRWUUMyVE8?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "japan-partners-reject-tariff-hikes-2026-11-27",
-          "date": "2026-11-27",
-          "title": "Japan and partners reject Trump's new tariff hikes",
-          "type": "trade",
-          "detail": "Per a Google News-aggregated headline, Japan and other partners rejected Trump's new tariff increases. Which partners, the tariff rates and any retaliation not confirmed in the feed.",
-          "sources": [
-            {
-              "name": "Google News (aggregated report)",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kNVYtM1dnT1B3OFp2MVU5Ym5pcldsekVXNFZkekxDMHpTeVYtb19KLVJUS1RzdzlRTVFHamJTMnJTeGVzYy11cXVpNkhVWW9IYmF2S2dTNHpmNEpVd3Rsc3Y4VzR0QzVFNUZicDlDbXg3YVRacGNJamxB?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "gop-senators-open-to-challenging-tariffs-2026-11-27",
-          "date": "2026-11-27",
-          "title": "Several GOP senators open to challenging Trump's tariffs amid voter price anger",
-          "type": "trade",
-          "detail": "Per a Google News-aggregated headline, several Republican senators say they are open to challenging Trump's tariffs as voter anger over prices grows. Names, specific measures and vote timing not confirmed in the feed.",
-          "sources": [
-            {
-              "name": "Google News (aggregated report)",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZndXbkNJMXRkUGFhMFpxXzVjZ2s0SnZpbkx1ajItRDFuNHBDQTlqdklBXzI5UXZOOWFKWi1DenV1MTF6MFFPYmxNS0IwZHByaG81WXFGWGlXSXBOSVpaaTk5UEdMWnpseE4temJUN2JNVFVpUl9DZlNDZ3p0UEpURDNJTnZra3hoR3RxYXpIWkJnSnlSLVBxRXlkLWliTWduU09rMm94T01HZEU0U0J2b29MWDlYSk1SNnc?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "overcapacity-tariffs-14-partners-2026-11-25",
-          "date": "2026-11-25",
-          "title": "Administration announces new tariffs on 14 trading partners over industrial overcapacity",
-          "type": "trade",
-          "detail": "Per a Google News-aggregated report, the Trump administration announced new tariffs on 14 trading partners, including China, Japan, Singapore and some EU members, citing industrial overcapacity. The proposal reportedly retains a 15% cap for Korea, Japan and the EU. The EU rejected the case for the tariffs. Rates and effective dates not confirmed in the feed.",
-          "sources": [
-            {
-              "name": "Google News (aggregated report)",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU3FnamwtTXpFa0hPcDhhc1dodGc3bXNmYnJYZXcyaEVrMkl3WmRaRXRSeDl1X1Q0aWhUTlVaSWxxOVRTanZPelpkWVY1akhzY2xrdzRNTEFYM01UQWRRSTk2NzQwWXFkdFdQdUlwSTh2aUFTcUs3U1hLbkhHUEFzQg?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "overcapacity-probe-tariffs-expected-2026-11-24",
-          "date": "2026-11-24",
-          "title": "Trump administration set to unveil new tariffs on EU, China and others after excess-capacity probe",
-          "type": "trade",
-          "detail": "Reuters and Politico, as aggregated via Google News, report the Trump administration is set to unveil new tariffs on the EU, China and other economies following an investigation into excess factory capacity. Rates and timing not confirmed in the feed; no official announcement yet.",
-          "sources": [
-            {
-              "name": "Google News (aggregated Reuters/Politico report)",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNklFaE54bEV6OGdKT29ScUxHUlZwRDNyREJ0MzBSZzZGdnptTkVxaXNHeWx2WjFWYVMzMzdMeU92dC1PVmYyZ1BTT3lCTWVRVnJ5ODFEb0NXYWpDd1ZQUlg4bkZ5QVAyck9KQUhMbldjY2FqMmtsZGs3MTFUY0xLZm9wMWRRTFAyS3VvZUZ6Wnk0VzlxTjR3VS1GSkJ1S3VCU2xmZ09FX1E5dUVjTUhfR21wMG1pcktxdGc?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "section-301-digital-regulation-probe-weighed-2026-11-23",
-          "date": "2026-11-23",
-          "title": "Trump administration weighs Section 301 probe into digital regulations in South Korea, EU and Australia",
-          "type": "trade",
-          "detail": "The Trump administration is weighing a Section 301 investigation into digital regulations in South Korea, the EU and Australia, per a news report aggregated via Google News (single report; outlet not identified in the feed, no official confirmation).",
-          "sources": [
-            {
-              "name": "Google News (aggregated report)",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80WExxZlRhTWxrZHJTbFpnR1k4dXlydlkwQ1I2eWpzQXNqbkd6ampWWXF0WkdJQVNqVXY5WkNtb3JhaEp2eG1TTWRFNzNOYzdUQWJLcE1vTElaOTlhdmpGSFJBbTM?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "trump-threatens-mexico-double-tariffs-migrant-caravan-2026-11-12",
-          "date": "2026-11-12",
-          "title": "Trump threatens Mexico with double tariffs amid reports of a migrant caravan",
-          "type": "trade",
-          "detail": "Trump threatened to double tariffs on Mexico amid reports of a large migrant caravan, per a Google News-aggregated headline. Original outlet and details not identified; unverified.",
-          "sources": [
-            {
-              "name": "Google News",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0J0SmJGNllTUDUwMVE3dmR1Zkc5M1JtVWpEUlhwT0NJQUNycHNHSFNjOW9vam43WjZESjhldmltOGgzQzBNcmE5NzNmTm5RUW9hSVlVUnZZRXZ0QXVxblBzWExqdm1HcFNVTWpiWDdvZE9Jd1N5RkZHWG8ySE51cEpnc201MTNFZ1FCay1BRGxsZjhaX3o3N2xxOUV6VmFBRGs0ZWJYREoxa1ZnZzhTNlFJN0UxYlU?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "white-house-tariffs-despite-midterm-losses-2026-11-11",
-          "date": "2026-11-11",
-          "title": "White House vows to press ahead with tariffs despite midterm losses",
-          "type": "trade",
-          "detail": "The White House said it will continue its tariff agenda despite Republican losses in the November 3 midterms, per a Google News-aggregated headline. Original outlet and details not identified; unverified.",
-          "sources": [
-            {
-              "name": "Google News",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUWhIVkxFWmJuMXdOdGl0bTZDRXVtRHNwSWxvdUhyTjFSbENhdGFSR2tFcjJxUWRFUmZna2JKbEVXdzM1RjhGYWhuc1dmT2dRYkU1ZmZHLXVpQUU4WUhHUnpnVG5VbXEtX2IyeFdXMDh1dTVIbThTRlRUYUJwa1JNQUNaTFBTeXEwLU8tSU5VWkJLd05MQXQzYXFqYjViM25KNUVDaA?oc=5&hl=en-US&gl=US&ceid=US:en",
               "pole": "western"
             }
           ]
@@ -1457,6 +1388,7 @@
           "date": "2026-07-23",
           "title": "US Imposes New 10% Section 301 Tariff on Mexico Over Forced-Labor Import Enforcement Gaps",
           "type": "economic",
+          "typeId": "economy.finance",
           "detail": "The Office of the US Trade Representative announced the results of a Section 301 forced-labor investigation covering 60 economies, imposing new ad valorem tariffs effective July 24–25, 2026. Mexico was placed in the more favorable 10% tier (rather than the 12.5% tier applied to countries with no forced-labor import prohibition at all) because USTR determined it has import bans on the books but has failed to effectively enforce them against goods transiting its supply chains. Crucially, Mexican goods that qualify for duty-free treatment under USMCA rules of origin remain exempt from the new tariff, so the measure primarily affects the roughly 11-16% of Mexico-US trade that does not claim USMCA preference. The action landed in the middle of the ongoing USMCA joint-review negotiations and added a new friction point alongside earlier tariff threats on autos, steel, aluminum, and copper.",
           "sources": [
             {
@@ -1484,6 +1416,7 @@
           "date": "2026-07-12",
           "title": "Trump Threatens 30% Reciprocal Tariff on Mexico Starting August 1",
           "type": "economic",
+          "typeId": "economy.finance",
           "detail": "President Trump announced that reciprocal tariffs on Mexican goods would rise to 30% effective August 1, 2026, escalating pressure during the ongoing USMCA joint review process. The threat came roughly two weeks after the US declined to renew USMCA on its current 16-year terms at the July 1 joint review, and as bilateral negotiating rounds on automotive rules of origin, steel, and aluminum continued. As of mid-July, USMCA-qualifying goods (an estimated 89% of Mexico-US trade) continued to enter under the existing 0% preferential rate, with the 30% threat aimed at non-qualifying goods and intended as leverage ahead of the next negotiating round scheduled for the week of July 20.",
           "sources": [
             {
@@ -1505,6 +1438,7 @@
           "date": "2026-06-25",
           "title": "Banxico Holds Benchmark Rate at 6.5% in Unanimous Vote, Signals End of Easing Cycle",
           "type": "economic",
+          "typeId": "economy.finance",
           "detail": "The Bank of Mexico's governing board unanimously voted to hold its benchmark interest rate at 6.5% at its June 25, 2026 meeting, confirming the two-year easing cycle that began in March 2024 has concluded. Headline inflation continued to ease, falling from 4.45% in April to 3.55% by mid-June, within Banxico's target tolerance range. Policymakers signaled they will likely keep the rate at this level going forward, citing upside risks from trade disruptions tied to the ongoing USMCA review, geopolitical tensions, persistent core inflation, and possible peso depreciation.",
           "sources": [
             {
