@@ -1,13 +1,13 @@
 {
-  "ultima_actualizacion": "2026-12-15",
+  "ultima_actualizacion": "2026-12-16",
   "fuentes": {
     "tipo_cambio": "Banxico SIE SF43718 - Tipo de cambio FIX",
     "tasa_objetivo": "Banxico SIE SF61745 - Tasa objetivo",
     "inflacion": "Banxico SIE SP1 (INPC general) · SP74625 (subyacente) · SP74627 (no subyacente)"
   },
   "tipo_cambio": {
-    "actual": "19.8735",
-    "fecha": "2026-12-14",
+    "actual": "19.8737",
+    "fecha": "2026-12-15",
     "historico_mensual": [
       {
         "mes": "1994-01",
@@ -1591,7 +1591,7 @@
       },
       {
         "mes": "2026-12",
-        "valor": 19.8735
+        "valor": 19.8737
       }
     ]
   },
@@ -1600,7 +1600,7 @@
     "fecha": "2026-11-06",
     "historico": [
       {
-        "fecha": "2024-12-15",
+        "fecha": "2024-12-16",
         "valor": 10.25
       },
       {
@@ -2745,8 +2745,8 @@
   },
   "mercado": {
     "reservas_internacionales": {
-      "actual": 256232.5,
-      "fecha": "2026-12-04",
+      "actual": 256644.2,
+      "fecha": "2026-12-11",
       "historico": [
         {
           "fecha": "2025-12-19",
@@ -2951,6 +2951,10 @@
         {
           "fecha": "2026-12-04",
           "valor": 256232.5
+        },
+        {
+          "fecha": "2026-12-11",
+          "valor": 256644.2
         }
       ]
     },
@@ -4289,8 +4293,8 @@
       ]
     },
     "cetes_28d": {
-      "actual": 6.2,
-      "fecha": "2026-12-08",
+      "actual": 6.21,
+      "fecha": "2026-12-15",
       "historico": [
         {
           "fecha": "2024-12-17",
@@ -4707,12 +4711,16 @@
         {
           "fecha": "2026-12-08",
           "valor": 6.2
+        },
+        {
+          "fecha": "2026-12-15",
+          "valor": 6.21
         }
       ]
     },
     "udis": {
-      "actual": 8.98347,
-      "fecha": "2026-12-15"
+      "actual": 8.984004,
+      "fecha": "2026-12-16"
     },
     "salario_minimo": {
       "actual": 315.04,
@@ -5460,8 +5468,8 @@
       "fecha": "2026-11-06"
     },
     "tasa_real_cetes": {
-      "actual": 2.32,
-      "fecha": "2026-12-08"
+      "actual": 2.33,
+      "fecha": "2026-12-15"
     }
   },
   "credito": {
