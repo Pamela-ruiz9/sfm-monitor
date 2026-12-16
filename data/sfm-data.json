@@ -6,8 +6,8 @@
     "inflacion": "Banxico SIE SP1 (INPC general) · SP74625 (subyacente) · SP74627 (no subyacente)"
   },
   "tipo_cambio": {
-    "actual": "19.8737",
-    "fecha": "2026-12-15",
+    "actual": "19.9660",
+    "fecha": "2026-12-16",
     "historico_mensual": [
       {
         "mes": "1994-01",
@@ -1591,7 +1591,7 @@
       },
       {
         "mes": "2026-12",
-        "valor": 19.8737
+        "valor": 19.966
       }
     ]
   },
