@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:47:47Z",
+  "updated": "2026-12-18T18:34:14Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
@@ -1282,39 +1282,27 @@
               "pole": "western"
             }
           ]
-        },
-        {
-          "id": "mananera-ayotzinapa-polo-empleo-sep28-2026",
-          "date": "2026-09-28",
-          "title": "Day 727 — Sheinbaum Says Ayotzinapa Case 'Not Closed,' Announces New Report Ahead of 12th Anniversary; Warns of Hurricane Polo",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Monday mañanera on September 28, 2026 (Day 727), President Sheinbaum said the investigation into the 2014 disappearance of the 43 Ayotzinapa students is \"not closed\" and announced a new report, to be presented by Deputy Interior Minister Arturo Medina and special prosecutor Mauricio Pazarán, on new investigative methodologies and lines of inquiry ahead of the 12th anniversary. She also warned of Category 3 Hurricane Polo, forecast to make landfall in Comondú, Baja California Sur, in the afternoon, and said employment had grown by roughly 1.2–1.3 million people to 60.7 million. She criticised the UN's absence on international conflicts and anticipated a mandatory labour certificate for avocado exports.",
-          "sources": [
-            {
-              "name": "Mexico News Daily",
-              "tier": 2,
-              "pole": "western",
-              "url": "https://mexiconewsdaily.com/politics/sheinbaum-report-ayotzinapa-mananera-monday/"
-            },
-            {
-              "name": "Infobae",
-              "tier": 2,
-              "pole": "western",
-              "url": "https://www.infobae.com/mexico/2026/09/28/la-mananera-de-la-presidenta-claudia-sheinbaum-hoy-lunes-28-de-septiembre/"
-            },
-            {
-              "name": "La Razón de México",
-              "tier": 2,
-              "pole": "western",
-              "url": "https://www.razon.com.mx/mexico/2026/09/28/mananera-de-sheinbaum-28-de-septiembre-del-2026/"
-            }
-          ]
         }
       ]
     },
     "trump-presidencies": {
       "events": [
+        {
+          "id": "us-colombia-trade-deal-eases-tariffs",
+          "date": "2026-12-17",
+          "title": "US and Colombia agree trade deal easing tariffs on key Colombian exports",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "The US and Colombia agreed a trade deal easing tariffs on key Colombian exports, according to a Reuters post on Bluesky on 17 December 2026 headlined 'US, Colombia tie up trade deal easing tariffs on key exports'. Which exports, the new tariff rates and the effective date were not confirmed: the linked Reuters article (reut.rs/4gaE1Dm) was not read.",
+          "sources": [
+            {
+              "name": "Reuters (Bluesky post)",
+              "tier": 4,
+              "url": "https://bsky.app/profile/reuters.com/post/3n4tngp65gx2f",
+              "pole": "western"
+            }
+          ]
+        },
         {
           "id": "trump-to-lam-sign-trade-agreement-g20-miami-dec-14",
           "date": "2026-12-14",
@@ -1359,22 +1347,6 @@
               "name": "Reuters (Bluesky post)",
               "tier": 4,
               "url": "https://bsky.app/profile/reuters.com/post/3n4ks5apn5k2b",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "trump-300-percent-tariff-threat-factories-2026-12-05",
-          "date": "2026-12-05",
-          "title": "Trump warns of 300% tariffs on companies not building U.S. factories",
-          "type": "trade",
-          "typeId": "economy.trade",
-          "detail": "Trump warned of tariffs as high as 300% on companies that do not build factories in the United States. Reported via a Google News aggregator link; the outlet, exact wording and any implementing order are not confirmed.",
-          "sources": [
-            {
-              "name": "Google News",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmlTU2lmbnFHS09XcE5Zc0dJQWtLX3hQaFJrNFdVNml6Mk1ITm03QTFDdFZkbUoxS2tTNkxSOEdYWmE1UXExcllLSW5NT2ZWdkJlUUhSVE1KR1FfZW51cnVDaTlyVkRLeDBIN1hLX25DWHplRXR1Q3NiUTIzWVRWUUMyVE8?oc=5&hl=en-US&gl=US&ceid=US:en",
               "pole": "western"
             }
           ]
