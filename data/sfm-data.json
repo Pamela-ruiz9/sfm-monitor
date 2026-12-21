@@ -1,13 +1,13 @@
 {
-  "ultima_actualizacion": "2026-12-18",
+  "ultima_actualizacion": "2026-12-21",
   "fuentes": {
     "tipo_cambio": "Banxico SIE SF43718 - Tipo de cambio FIX",
     "tasa_objetivo": "Banxico SIE SF61745 - Tasa objetivo",
     "inflacion": "Banxico SIE SP1 (INPC general) · SP74625 (subyacente) · SP74627 (no subyacente)"
   },
   "tipo_cambio": {
-    "actual": "20.0927",
-    "fecha": "2026-12-18",
+    "actual": "19.9452",
+    "fecha": "2026-12-21",
     "historico_mensual": [
       {
         "mes": "1994-01",
@@ -1591,7 +1591,7 @@
       },
       {
         "mes": "2026-12",
-        "valor": 20.0927
+        "valor": 19.9452
       }
     ]
   },
@@ -1600,11 +1600,7 @@
     "fecha": "2026-11-06",
     "historico": [
       {
-        "fecha": "2024-12-18",
-        "valor": 10.25
-      },
-      {
-        "fecha": "2024-12-20",
+        "fecha": "2024-12-21",
         "valor": 10.0
       },
       {
@@ -2749,10 +2745,6 @@
       "fecha": "2026-12-11",
       "historico": [
         {
-          "fecha": "2025-12-19",
-          "valor": 251237.7
-        },
-        {
           "fecha": "2025-12-26",
           "valor": 252129.6
         },
@@ -2959,21 +2951,9 @@
       ]
     },
     "tiie_fondeo": {
-      "actual": 6.4946,
-      "fecha": "2026-12-18",
+      "actual": 6.5047,
+      "fecha": "2026-12-21",
       "historico": [
-        {
-          "fecha": "2024-12-18",
-          "valor": 10.4188
-        },
-        {
-          "fecha": "2024-12-19",
-          "valor": 10.415
-        },
-        {
-          "fecha": "2024-12-20",
-          "valor": 10.425
-        },
         {
           "fecha": "2024-12-23",
           "valor": 10.2244
@@ -4289,6 +4269,10 @@
         {
           "fecha": "2026-12-18",
           "valor": 6.4946
+        },
+        {
+          "fecha": "2026-12-21",
+          "valor": 6.5047
         }
       ]
     },
@@ -4715,8 +4699,8 @@
       ]
     },
     "udis": {
-      "actual": 8.985071,
-      "fecha": "2026-12-18"
+      "actual": 8.986672,
+      "fecha": "2026-12-21"
     },
     "salario_minimo": {
       "actual": 315.04,
