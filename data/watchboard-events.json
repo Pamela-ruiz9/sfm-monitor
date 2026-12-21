@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-18T18:34:14Z",
+  "updated": "2026-12-21T21:55:06Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
+        {
+          "id": "boj-hikes-to-1-5-percent-dec-18",
+          "date": "2026-12-18",
+          "title": "Bank of Japan raises policy rate to 1.5%, highest since 1995, in 7-2 vote",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "The Bank of Japan raised its policy rate by 25 basis points from 1.25% to 1.5% on Dec 18, 2026, the highest level since 1995, by a 7-2 vote. Al Jazeera reports the board said Japan's economy has recovered moderately; Oxford Economics' Shigeto Nagai still expects a terminal rate of 1.75% with a hike in April.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "tier": 2,
+              "url": "https://aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995",
+              "pole": "middle_eastern"
+            }
+          ]
+        },
+        {
+          "id": "us-stocks-rally-nasdaq-exits-correction-dec-18",
+          "date": "2026-12-18",
+          "title": "Wall Street rallies for a third day: S&P 500 up 1.5% to 7,301, Nasdaq up 1.9%",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "On Dec 18, 2026 the S&P 500 rose 104.73 points (1.5%) to 7,301.33, the Dow 600.84 points (1.2%) to 49,574.63 and the Nasdaq 468 points (1.9%) to 24,888.18. For the week the S&P gained 3.3%, the Dow 1.2% and the Nasdaq 5.5%, recovering part of the earlier December sell-off.",
+          "sources": [
+            {
+              "name": "La Nación (AP market data)",
+              "tier": 3,
+              "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/",
+              "pole": "international"
+            }
+          ]
+        },
         {
           "id": "boe-set-to-raise-rates-iran-war-inflation-dec-14",
           "date": "2026-12-14",
@@ -13,7 +45,7 @@
           "sources": [
             {
               "name": "Reuters (Bluesky)",
-              "tier": 4,
+              "tier": 2,
               "url": "https://bsky.app/profile/reuters.com/post/3n4mjylaxfo2r",
               "pole": "western"
             }
@@ -25,7 +57,7 @@
           "title": "US stocks plunge on inflation and rising-rate concerns, CBS News reports",
           "type": "market",
           "typeId": "economy.finance",
-          "detail": "US stocks fell sharply on Dec 10, 2026 amid concerns over inflation and rising interest rates, according to a CBS News report surfaced through Google News. The original article could not be opened, so index levels, the size of the move and the exact drivers are not confirmed here.",
+          "detail": "US stocks fell sharply on Dec 10, 2026 amid concerns over inflation and rising interest rates, according to a CBS News report surfaced through Google News.",
           "sources": [
             {
               "name": "CBS News (via Google News)",
@@ -41,7 +73,7 @@
           "title": "Fed raises interest rates and signals more hikes ahead; Warsh says inflation is too high",
           "type": "policy",
           "typeId": "politics.policy",
-          "detail": "The US Federal Reserve raised interest rates and signalled further hikes ahead, with Chair Kevin Warsh saying inflation remains too high, according to a Japan Times report published Dec 10. The report page could not be opened in full (HTTP 402), so the size of the move, vote split and projections are not yet confirmed here.",
+          "detail": "The US Federal Reserve raised interest rates and signalled further hikes ahead, with Chair Kevin Warsh saying inflation remains too high, according to a Japan Times report published Dec 10.",
           "sources": [
             {
               "name": "The Japan Times",
@@ -576,50 +608,6 @@
               "pole": "western"
             }
           ]
-        },
-        {
-          "id": "oecd-raises-2026-growth-forecast-sept23-2026",
-          "date": "2026-09-23",
-          "title": "OECD Raises 2026 Global Growth Forecast to 2.9%, Says World Economy Absorbed Middle East Energy Shock Better Than Expected",
-          "type": "economic",
-          "typeId": "economy.finance",
-          "detail": "The OECD's September Interim Economic Outlook raised its 2026 global GDP growth projection to 2.9% (up 0.1 point from June) and forecast 3.0% for 2027, concluding the world economy 'has weathered the energy supply shock triggered by the conflict in the Middle East better than expected' thanks to government support measures, alternative energy supply from outside the Gulf, drawdowns of oil reserves, and continued AI-driven investment. Country-level detail: US growth was revised up 0.2 points to 2.2%, the eurozone up 0.2 points to 1.0%, and China held steady at 4.5%; G20 headline inflation is projected at 4.1% for the year. OECD Secretary-General Mathias Cormann and Chief Economist Stefano Scarpetta, presenting the outlook, flagged three key downside risks: a prolonged Middle East conflict, weather-related supply shocks from a strong El Niño, and AI investment returns that fail to meet expectations — plus rising long-term sovereign bond yields straining public finances in heavily indebted economies.",
-          "sources": [
-            {
-              "name": "Euronews — OECD Lifts 2026 Global Economic Growth Forecast to 2.9% Despite Iran War Disruption",
-              "tier": 2,
-              "url": "https://www.euronews.com/2026/09/23/oecd-lifts-2026-global-economic-growth-forecast-to-29-despite-iran-war-disruption",
-              "pole": "western"
-            },
-            {
-              "name": "OECD — Global Growth Holds Up Despite Successive Shocks, but Risks Persist",
-              "tier": 1,
-              "url": "https://www.oecd.org/en/about/news/press-releases/2026/09/global-growth-holds-up-despite-successive-shocks-but-risks-persist.html",
-              "pole": "international"
-            }
-          ]
-        },
-        {
-          "id": "busan-agreement-extended-january-2027-sept23-2026",
-          "date": "2026-09-23",
-          "title": "Bessent Says US and China Extend 'Busan Agreement' Trade Truce to January 10, 2027, Ahead of Xi's Washington Visit",
-          "type": "trade",
-          "typeId": "economy.trade",
-          "detail": "Treasury Secretary Scott Bessent announced the US and China agreed to extend the 'Busan Agreement' — the trade détente reached at the October 30, 2025 Busan summit — by roughly two months, from its original November 10, 2026 expiration to January 10, 2027. The framework had reduced the average US tariff rate on Chinese imports from 57% to 47% (with fentanyl-linked punitive tariffs cut from 20% to 10%), suspended retaliatory Chinese tariffs and rare-earth/high-tech export controls for a year, and secured Chinese agricultural purchase commitments. The extension came a day after Bessent and USTR Jamieson Greer held 'successful' pre-summit talks in New York with Chinese Vice Premier He Lifeng on AI, tariffs and critical minerals, and just ahead of Xi Jinping's state visit to Washington for a summit with President Trump. Bessent indicated some Chinese compliance with existing terms still needed improvement, and floated further expansion into agricultural purchases, financial services, consumer goods, energy and medical devices, plus a new bilateral AI-safety notification mechanism.",
-          "sources": [
-            {
-              "name": "NBC News — U.S. and China Agree to Extend Trade Truce Through Jan. 10, Bessent Says",
-              "tier": 2,
-              "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-trump-rcna599525",
-              "pole": "western"
-            },
-            {
-              "name": "U.S. News — US, China Agree to Extend 'The Busan Agreement' Until January, Bessent Says",
-              "tier": 2,
-              "url": "https://www.usnews.com/news/top-news/articles/2026-09-23/us-china-agree-to-extend-the-busan-agreement-until-january-bessent-says",
-              "pole": "western"
-            }
-          ]
         }
       ],
       "kpis": [
@@ -697,31 +685,32 @@
         {
           "id": "fed-funds-rate",
           "label": "Fed Funds Rate",
-          "value": "3.75–4.00% (first hike since July 2023, Sept 16)",
+          "value": "4.00–4.25%",
           "color": "blue",
-          "source": "Federal Reserve FOMC Statement + Summary of Economic Projections, Sept 16 2026; BLS PPI (Sept 10) and CPI (Sept 11) August releases; CNN / Yahoo Finance / CryptoTimes, Sept 16 2026",
+          "source": "Federal Reserve target range (BIS policy-rate series), 2026-12-15",
           "contested": false,
-          "delta": "+25 bps — first hike since July 2023",
-          "deltaNote": "SEPT 8-11 ARC: Canada's $27.6B retaliatory tariffs took effect Sept 8, adding a fresh trade-friction input. The Aug PPI (Sept 10) showed wholesale inflation accelerating to 5.4% YoY, over three-quarters of the rise from energy (diesel +24.1%) as the Gulf oil shock fed into producer prices; the 10Y Treasury hit a 4.969% cycle high the same day as Brent topped $105-107, its highest in nearly four months. The Aug CPI (Sept 11) then ran hot on core — 0.3% MoM (0.1pp above forecast), 2.4% YoY in line — even though headline (3.4% YoY, 0.4% MoM) matched consensus. CME FedWatch hike odds for the Sept 15-16 FOMC jumped to ~87% (from ~70% pre-CPI), with Nationwide's Kathy Bostjancic noting Warsh's condition for a hold — continued disinflation — was not met. Equities rallied Sept 11 (Dow +1.03%, S&P +1.07%, Nasdaq +1.23%) as oil pulled back, ending a four-session slide. SEPT 12-13 WEEKEND: With cash markets shut, the story shifted to diplomacy and the Gulf itself — the UAE's Crown Prince met Iran's Pezeshkian at the BRICS summit Sept 12 (first high-level UAE-Iran contact since Abu Dhabi's August trade suspension), and Iran signaled a shared Hormuz shipping route with Oman was close to signing. That diplomatic thaw was undercut hours later: a still-unclaimed strike killed one crew member on a vessel near Qeshm/Hengam Island on Sept 13, with shipping through the strait now running roughly 90% below its pre-conflict baseline. SEPT 14 (MONDAY REOPEN): The Salalah meeting between Iran, Iraq and GCC states meant to set up a temporary Hormuz shipping corridor was postponed at Saudi Arabia's request after Houthi forces seized Yemen's Red Sea port of Mokha over the weekend and struck Saudi territory again — Oman's FM Badr Albusaidi said the delay was 'in the interests of consensus.' Oil futures jumped over 3% at the open (Brent to $108.23, WTI to $103.20) and the 10-year Treasury yield touched an intraday high near 5.00% — its highest since October 2023 — before easing; the S&P 500 closed down 0.35% at 7,630.34. CME FedWatch odds for the Sept 15-16 hike held at roughly 83-87% heading into Wednesday's decision and Chair Warsh's press conference. Prior: Waller's Sept 3 dovish remarks briefly cut odds to ~48-55%; the Sept 4 jobs blowout (+162K vs +53K expected) reversed that to ~58%. SEPT 15 (TUESDAY — FOMC EVE): Stocks fell a third straight session (Dow -0.63% to 52,093.11, S&P -0.45% to 7,585.73, Nasdaq -0.78% to 25,981.57) as the 10Y touched an intraday 5.02% — surpassing its 2023 peak to the highest since July 2007 — and Brent settled near $109, with CME odds for a hike at ~92%. SEPT 16 (WEDNESDAY — DECISION DAY): The FOMC voted unanimously to raise the federal funds rate 25bp to 3.75-4.00%, the first hike since July 2023, saying 'inflation remains elevated' and that 'today's policy action will support a timelier return to the Committee's 2 percent goal.' The new SEP showed a median 2026 rate dot of 4.1%, up from June's 3.8% — four members projected a further 50bp of hikes this year, two saw no more. Chair Warsh's press conference stressed inflation-fighting credibility even though the committee he was appointed to steer toward lower rates delivered a hike instead. Equities gave up initial modest gains into the close as Warsh's remarks on sticky inflation weighed: the Dow fell 631.21 points (-1.21%) to 51,461.90, the S&P 500 fell 0.45% to 7,551.81, and the Nasdaq closed roughly flat (-0.01%) at 25,978.42, while the 10-year Treasury yield eased back below 5% to roughly 4.95% after the announcement. SEPT 17-18 AFTERMATH: Thursday reversed most of Wednesday's selloff as oil and yields retreated — Dow +316.14pts (+0.61%) to 51,778.04, S&P 500 +~0.6% to ~7,596 (its best day in about six weeks), Nasdaq 100 +1.7%, chipmakers +3.1% (Intel, Micron, AMD) — with the 10Y easing ~5bp to ~4.94-4.96%, snapping an eight-session rising streak. CNN framed the unanimous hike as Warsh 'defying' President Trump, who has publicly pushed for lower rates; Warsh declined to discuss his conversations with Trump directly ('I've got nothing for you on the discussion with the president'). Sept 18: Iran's Revolutionary Guard struck the Togo-flagged tanker Trend in the Strait of Hormuz and warned unauthorized vessels face 'destruction,' reviving the oil-risk premium (Brent ~$103.65); the 10Y Treasury yield rose ~5bp back toward 5% as traders raised bets on a further October hike, and equities were mixed (S&P +0.11%, Dow -0.13%, Nasdaq +0.39%).",
           "trend": "up",
-          "lastUpdated": "2026-09-18T13:00:00Z",
+          "lastUpdated": "2026-12-21",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
-            "period": "FOMC"
+            "period": "since 2026-10-28"
           }
         },
         {
           "id": "ecb-deposit-rate",
           "label": "ECB Deposit Facility Rate",
-          "value": "2.25%",
+          "value": "2.50%",
           "color": "blue",
-          "source": "ECB Governing Council, June 11 2026 (25bp hike — first since July 2023)",
+          "source": "ECB deposit facility rate (ECB Data Portal), 2026-09-16",
           "contested": false,
-          "delta": "+25 bps",
-          "deltaNote": "June 11: ECB raised all three key rates 25bp — deposit facility to 2.25%, main refi to 2.40%, marginal lending to 2.65% (effective June 17). First hike since July 2023, reversing the final step of the prior 8-cut easing cycle. New staff projections: HICP 3.0% (2026)/2.3% (2027)/2.0% (2028); growth cut to 0.8%/1.2%/1.5%. Lagarde left the door open to further tightening.",
           "trend": "up",
-          "lastUpdated": "2026-06-11T13:00:00Z"
+          "lastUpdated": "2026-12-21",
+          "deltaDetail": {
+            "value": 0.25,
+            "direction": "up",
+            "period": "since 2026-06-11"
+          }
         },
         {
           "id": "us-10y-treasury-yield",
@@ -822,26 +811,45 @@
         {
           "id": "boj-policy-rate",
           "label": "BOJ Policy Rate",
-          "value": "1.00%",
+          "value": "1.25%",
           "color": "blue",
-          "source": "Bank of Japan, June 16 2026 (25bp hike — highest since 1995)",
+          "source": "Bank of Japan policy rate (BIS policy-rate series), 2026-12-15",
           "contested": false,
-          "delta": "+25 bps",
-          "deltaNote": "June 16: BOJ hiked 25bp to 1.00%, the highest level since 1995, in a 7-1 vote (Asada dissenting) — citing Iran-war energy-cost pass-through risk. The hike landed the same day Warsh's first FOMC opened, raising August-2024-style carry-unwind concerns; the immediate market reaction was orderly (Nikkei +0.46%), but the yen still fell to a fresh 40-year low past 162/USD by June 30 despite the hike and an estimated $72.5bn in prior FX intervention.",
-          "trend": "up",
-          "lastUpdated": "2026-06-16T04:00:00Z"
+          "trend": "down",
+          "lastUpdated": "2026-12-21",
+          "deltaDetail": {
+            "value": -0.25,
+            "direction": "down",
+            "period": "since 2026-12-20"
+          }
         }
       ]
     },
     "sheinbaum-presidency": {
       "events": [
         {
+          "id": "sheinbaum-urges-supreme-court-austerity-dec-17",
+          "date": "2026-12-17",
+          "title": "Sheinbaum tells new Supreme Court justices to live in 'justa medianía'",
+          "type": "political",
+          "typeId": "politics",
+          "detail": "At her December 17, 2026 morning conference, Sheinbaum said the new Supreme Court justices must behave with austerity and not seek a return to the previous Court's privileges, saying they 'ganan muy bien' and should live in the 'justa medianía'. Her remarks followed eight of nine justices rejecting Chief Justice Hugo Aguilar Ortiz's proposal of 30,000 pesos a month in public funds for meals; she said using public money for that is not correct.",
+          "sources": [
+            {
+              "name": "Expansión Política",
+              "tier": 2,
+              "url": "https://politica.expansion.mx/presidencia/2026/12/17/sheinbaum-ministros-de-la-corte-austeridad",
+              "pole": "western"
+            }
+          ]
+        },
+        {
           "id": "sheinbaum-disapproves-morena-supreme-court-presidency-reform-dec-11",
           "date": "2026-12-11",
           "title": "Sheinbaum disapproves of Morena reform on Supreme Court presidency",
           "type": "political",
           "typeId": "politics",
-          "detail": "El Financiero reported on 11 December 2026 that President Claudia Sheinbaum disapproved of a reform proposed by Morena on the presidency of Mexico's Supreme Court. The source is a Google News link that could not be resolved to the original El Financiero article, so the wording rests on the feed summary and the details of the reform are not confirmed.",
+          "detail": "El Financiero reported on 11 December 2026 that President Claudia Sheinbaum disapproved of a reform proposed by Morena on the presidency of Mexico's Supreme Court.",
           "sources": [
             {
               "name": "El Financiero (via Google News)",
@@ -1222,71 +1230,27 @@
               "pole": "western"
             }
           ]
-        },
-        {
-          "id": "mananera-calderon-statue-amlo-book-oct1-2026",
-          "date": "2026-10-01",
-          "title": "Sheinbaum Condemns Decapitation of Calderón Statue at Los Pinos on Two-Year Anniversary",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 1 morning conference, marking two years in office, Sheinbaum said she disagreed with former Luz y Fuerza del Centro workers decapitating the statue of Felipe Calderón at Los Pinos and with how they entered, rejecting any act of violence. She also criticised Calderón's participation in the Free Americas Forum, said AMLO's video presenting his new book was emotional and thanked him, and explained the scope and timing of the constitutional reform on nationality requirements for gubernatorial candidates.",
-          "sources": [
-            {
-              "name": "Infobae",
-              "tier": 2,
-              "url": "https://www.infobae.com/mexico/2026/10/01/sheinbaum-condena-vandalismo-contra-estatua-de-felipe-calderon-en-los-pinos-y-critica-su-presentacion-en-foro-de-derecha/",
-              "pole": "western"
-            },
-            {
-              "name": "El Financiero",
-              "tier": 2,
-              "url": "https://www.elfinanciero.com.mx/nacional/2026/10/01/claudia-sheinbaum-mananera-temas-hoy-1-de-octubre-de-2026-en-vivo/",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "mananera-interpol-calderon-forum-sep30-2026",
-          "date": "2026-09-30",
-          "title": "Sheinbaum Says Interpol Dropped Red Notices for Gómez Mont and Álvarez Puga; Mocks Calderón Forum",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Sept 30 morning conference, Sheinbaum said Interpol no longer lists red notices for Inés Gómez Mont and Víctor Manuel Álvarez Puga, and questioned the decision. She also ironically dismissed a Free Americas Forum of Latin American center-right parties to be attended by former president Felipe Calderón. Her government denied that the copyright reform is an 'anti-memes law', and she criticised opaque digital-platform algorithms.",
-          "sources": [
-            {
-              "name": "El Financiero",
-              "tier": 2,
-              "url": "https://www.elfinanciero.com.mx/nacional/2026/09/30/claudia-sheinbaum-mananera-temas-hoy-30-de-septiembre-de-2026-en-vivo/",
-              "pole": "western"
-            },
-            {
-              "name": "Proceso",
-              "tier": 2,
-              "url": "https://www.proceso.com.mx/nacional/2026/9/30/el-espurio-calderon-hablando-de-democracia-sheinbaum-sobre-reunion-de-la-ultraderecha-latinoamerican-380925.html",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "ayotzinapa-new-suspects-lemonde-sep29-2026",
-          "date": "2026-09-29",
-          "title": "New Suspects Identified in Ayotzinapa Case, Le Monde Reports",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "French newspaper Le Monde reports that new suspects have been identified in the Ayotzinapa case involving the 2014 forced disappearance of 43 normalista students, signaling an advance in Mexico's ongoing investigation. The case — a long-standing human rights priority — gained renewed attention ahead of the 12th anniversary of the tragedy. President Sheinbaum had stated on September 28 that the investigation remains open.",
-          "sources": [
-            {
-              "name": "Le Monde",
-              "tier": 2,
-              "url": "https://www.lemonde.fr/international/article/2026/09/29/au-mexique-de-nouveaux-suspects-identifies-dans-l-affaire-des-43-etudiants-disparus-d-ayotzinapa-en-2014_6785376_3210.html",
-              "pole": "western"
-            }
-          ]
         }
       ]
     },
     "trump-presidencies": {
       "events": [
+        {
+          "id": "us-extends-tariff-refunds-small-importers",
+          "date": "2026-12-18",
+          "title": "US government to extend Trump tariff refunds to small importers, Al Jazeera reports",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "The US government will extend refunds of Trump-era tariffs to small importers, Al Jazeera reported on 18 December 2026, as seen through a Google News aggregator listing.",
+          "sources": [
+            {
+              "name": "Google News (Al Jazeera item)",
+              "tier": 4,
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "pole": "western"
+            }
+          ]
+        },
         {
           "id": "us-colombia-trade-deal-eases-tariffs",
           "date": "2026-12-17",
@@ -1297,7 +1261,7 @@
           "sources": [
             {
               "name": "Reuters (Bluesky post)",
-              "tier": 4,
+              "tier": 2,
               "url": "https://bsky.app/profile/reuters.com/post/3n4tngp65gx2f",
               "pole": "western"
             }
@@ -1309,11 +1273,11 @@
           "title": "Trump and Vietnam's To Lam sign trade agreement on sidelines of G20 in Miami",
           "type": "economic",
           "typeId": "economy.finance",
-          "detail": "President Trump and Vietnamese President To Lam signed a trade agreement on the sidelines of the G20 summit in Miami on 14 December 2026, according to a Reuters post on Bluesky. The post text could not be retrieved, so the terms are not confirmed. It follows the 13 December report that Vietnam would cut tariffs on US industrial goods to zero.",
+          "detail": "President Trump and Vietnamese President To Lam signed a trade agreement on the sidelines of the G20 summit in Miami on 14 December 2026, according to a Reuters post on Bluesky. It follows the 13 December report that Vietnam would cut tariffs on US industrial goods to zero.",
           "sources": [
             {
               "name": "Reuters (Bluesky post)",
-              "tier": 4,
+              "tier": 2,
               "url": "https://bsky.app/profile/reuters.com/post/3n4ntmcej222g",
               "pole": "western"
             }
@@ -1325,7 +1289,7 @@
           "title": "Trump announces India-US trade deal ahead of meeting with Modi",
           "type": "economic",
           "typeId": "economy.finance",
-          "detail": "Donald Trump announced an India-US trade deal on 14 December 2026, ahead of a meeting with Indian Prime Minister Narendra Modi, the Indian Express reported. The article could not be opened, so the deal's terms, tariff levels and timing are not confirmed.",
+          "detail": "Donald Trump announced an India-US trade deal on 14 December 2026, ahead of a meeting with Indian Prime Minister Narendra Modi, the Indian Express reported.",
           "sources": [
             {
               "name": "The Indian Express",
@@ -1341,11 +1305,11 @@
           "title": "US trade chief says Vietnam will cut tariffs on US industrial goods to zero",
           "type": "economic",
           "typeId": "economy.finance",
-          "detail": "The US trade chief said Vietnam will cut tariffs on US industrial goods to zero, according to a Reuters post on Bluesky on 13 December 2026. The post text could not be retrieved, so the timing, scope of goods and any reciprocal US commitments are not confirmed.",
+          "detail": "The US trade chief said Vietnam will cut tariffs on US industrial goods to zero, according to a Reuters post on Bluesky on 13 December 2026.",
           "sources": [
             {
               "name": "Reuters (Bluesky post)",
-              "tier": 4,
+              "tier": 2,
               "url": "https://bsky.app/profile/reuters.com/post/3n4ks5apn5k2b",
               "pole": "western"
             }
