@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-21T21:55:06Z",
+  "updated": "2026-12-22T20:07:46Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
+        {
+          "id": "gold-slides-hawkish-fed-hike-odds-dec-22",
+          "date": "2026-12-22",
+          "title": "Gold falls to about $3,532 an ounce as traders price an 85% chance of a January Fed hike",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "Gold fell from about $3,620 on Dec 21 to $3,532.32 an ounce on Dec 22, 2026, extending a slide that began after the Fed's Dec 9 hike. Trading Economics reports the Fed signalled two more quarter-point hikes in 2027, traders price an 85% chance of another in January, and the 10-year Treasury yield is above 5%.",
+          "sources": [
+            {
+              "name": "Trading Economics",
+              "tier": 3,
+              "url": "https://tradingeconomics.com/commodity/gold/news/608908",
+              "pole": "international"
+            }
+          ]
+        },
         {
           "id": "boj-hikes-to-1-5-percent-dec-18",
           "date": "2026-12-18",
@@ -32,6 +48,22 @@
               "tier": 3,
               "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/",
               "pole": "international"
+            }
+          ]
+        },
+        {
+          "id": "nvidia-leads-sp500-rally-dec-17",
+          "date": "2026-12-17",
+          "title": "S&P 500 jumps 3.2% to 7,196.60 as Nvidia surges 11.9%, its second-best day of the year",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "On Dec 17, 2026 the S&P 500 rose 222.52 points (3.2%) to 7,196.60, the Dow 1,057.37 points (2.2%) to 48,973.79 and the Nasdaq 971.68 points (4.1%) to 24,420.18, with Nvidia up 11.9% the biggest single lift. The 10-year Treasury yield rose to 4.99% from 4.90% and Brent gained 4% to $89.66 a barrel. AP notes the index remained within 8% of its record high.",
+          "sources": [
+            {
+              "name": "Associated Press (via Anchorage Daily News)",
+              "tier": 3,
+              "url": "https://www.adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again/",
+              "pole": "western"
             }
           ]
         },
@@ -552,80 +584,24 @@
               "pole": "western"
             }
           ]
-        },
-        {
-          "id": "us-pce-august-2026-cooler-sep30",
-          "date": "2026-09-30",
-          "title": "August PCE Inflation Cools to 3.4% (Core 3.0%), Below Forecasts; October Fed Hike Odds Fall to ~35%",
-          "type": "economic",
-          "typeId": "economy.finance",
-          "detail": "The BEA's August Personal Consumption Expenditures report, released Sept 30, showed headline PCE up 0.3% m/m and 3.4% y/y (vs 3.7% in July and ~3.7% expected), and core PCE up 0.2% m/m and 3.0% y/y (vs 3.3% prior and 3.3% expected). CME FedWatch moved to roughly 65% odds that the Fed holds in October versus ~35% for another 25bp hike, after the Fed's first hike in three years on Sept 16. Treasury yields fell and US equity futures rose about 0.3% on the soft print, though inflation remains well above the Fed's 2% target.",
-          "sources": [
-            {
-              "name": "Fox Business — August PCE: Fed's favored inflation gauge rose less than expected",
-              "tier": 2,
-              "url": "https://www.foxbusiness.com/economy/august-2026-pce-inflation",
-              "pole": "western"
-            },
-            {
-              "name": "Yahoo Finance — PCE inflation eases to 3.4%, cooling the case for another Fed rate hike",
-              "tier": 4,
-              "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-eases-to-34--cooling-the-case-for-another-fed-rate-hike-125513195.html",
-              "pole": "western"
-            },
-            {
-              "name": "Invezz — US PCE inflation rises 3.4% in August, below expectations",
-              "tier": 3,
-              "url": "https://invezz.com/news/2026/09/30/us-pce-inflation-rises-3-4-in-august-below-expectations-as-economy-stays-resilient/",
-              "pole": "international"
-            }
-          ]
-        },
-        {
-          "id": "trump-xi-summit-washington-sept24-2026",
-          "date": "2026-09-24",
-          "title": "Trump and Xi Hold Cordial Washington Summit With Few Concrete Deals; Markets Flat as Traders Weigh Fed and Oil",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "President Trump hosted Chinese President Xi Jinping for a state visit and summit in Washington, DC, the two leaders' first in-person meeting of the term. Trump called it a 'great meeting' and said he discussed the Iran war with Xi, adding 'I think we're going to do great' without elaborating; Xi's three-day visit covered AI, tariffs, critical minerals, Taiwan and the Iran conflict. Beyond the previously announced Busan Agreement truce extension to January 10, 2027, the summit produced few new concrete agreements — CBS and Al Jazeera both characterized it as light on deliverables, with Chinese analysts quoted saying the bilateral relationship 'appears as strained as ever' despite the cordial public tone. US equities were little moved: the S&P 500 slipped 1.90 points to 7,704.13, the Dow fell 161.61 points (-0.3%) to 51,349.98, while the Nasdaq edged up 3.34 points to 26,939.37, as pressure from a bond-market selloff offset any summit optimism. Stocks bounced off session lows on revived hopes for a deal to reopen the Strait of Hormuz.",
-          "sources": [
-            {
-              "name": "Al Jazeera — Trump-Xi Summit: Four Key Takeaways From the Washington, DC, Meeting",
-              "tier": 2,
-              "url": "https://www.aljazeera.com/news/2026/9/24/trump-xi-summit-four-key-takeaways-from-the-washington-dc-meeting",
-              "pole": "middle_eastern"
-            },
-            {
-              "name": "CBS News — Trump-Xi Visit Wraps Up With Few Achievements Announced",
-              "tier": 2,
-              "url": "https://www.cbsnews.com/live-updates/trump-china-xi-jinping-state-visit-dinner-tariffs-ai/",
-              "pole": "western"
-            },
-            {
-              "name": "NPR — Trump and Xi Strike Cordial Tone at Summit Amid Underlying Tensions",
-              "tier": 2,
-              "url": "https://www.npr.org/2026/09/24/g-s1-144806/trump-xi-summit",
-              "pole": "western"
-            }
-          ]
         }
       ],
       "kpis": [
         {
           "id": "us-gdp-q1-2026-advance",
-          "label": "US GDP Q3 2026 (Advance Estimate)",
-          "value": "+3.4%",
+          "label": "US GDP Q3 2026 (Second Estimate)",
+          "value": "+4.3%",
           "color": "green",
-          "source": "BEA GDP Advance Estimate, Q3 2026 (released October 29, 2026)",
+          "source": "BEA GDP Second Estimate, Q3 2026 (released November 25, 2026)",
           "contested": false,
-          "delta": "+1.2pp vs Q2 (+2.2%)",
-          "deltaNote": "OCT 29: Q3 advance GDP +3.4% annualized vs ~3.2% consensus; Q2 now shown at +2.2%. Next revision Nov 25. Prior: Q2 second estimate +1.5% (Aug 26).",
+          "delta": "+0.9pp vs advance estimate (+3.4%)",
+          "deltaNote": "NOV 25: Q3 second estimate revised up to +4.3% annualized from +3.4% advance, on investment (software) and goods spending; Q2 +2.2%. Third estimate due Dec 23.",
           "trend": "up",
-          "lastUpdated": "2026-10-29T12:30:00Z",
+          "lastUpdated": "2026-12-21",
           "deltaDetail": {
-            "value": 1.2,
+            "value": 0.9,
             "direction": "up",
-            "period": "since Q2 2026"
+            "period": "since advance estimate"
           }
         },
         {
@@ -690,7 +666,7 @@
           "source": "Federal Reserve target range (BIS policy-rate series), 2026-12-15",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-21",
+          "lastUpdated": "2026-12-22",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
@@ -705,7 +681,7 @@
           "source": "ECB deposit facility rate (ECB Data Portal), 2026-09-16",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-21",
+          "lastUpdated": "2026-12-22",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
@@ -811,16 +787,16 @@
         {
           "id": "boj-policy-rate",
           "label": "BOJ Policy Rate",
-          "value": "1.25%",
+          "value": "1.50%",
           "color": "blue",
-          "source": "Bank of Japan policy rate (BIS policy-rate series), 2026-12-15",
+          "source": "Bank of Japan decision via Al Jazeera, 2026-12-18",
           "contested": false,
-          "trend": "down",
+          "trend": "up",
           "lastUpdated": "2026-12-21",
           "deltaDetail": {
-            "value": -0.25,
-            "direction": "down",
-            "period": "since 2026-12-20"
+            "value": 0.25,
+            "direction": "up",
+            "period": "since 2026-12-18"
           }
         }
       ]
@@ -1189,44 +1165,6 @@
               "name": "La Razón de México",
               "tier": 2,
               "url": "https://www.razon.com.mx/mexico/2026/10/06/mananera-de-sheinbaum-6-de-octubre-del-2026/",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "mananera-queretaro-police-academy-oct5-2026",
-          "date": "2026-10-05",
-          "title": "Sheinbaum Questions Binational Police Training Academy in Querétaro",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 5 morning conference Sheinbaum said the federal government was not informed of an 'International Police Training Academy' in Querétaro involving Governor Mauricio Kuri and U.S. Ambassador Ronald Johnson. She said any foreign institution training in Mexico must go through the Foreign Ministry and comply with the national security law, and that a state cannot set up an international academy without federal authorization. She said she would direct the Foreign Ministry to contact Johnson and Kuri. Asked about Brazil's runoff, she declined to comment.",
-          "sources": [
-            {
-              "name": "Mexico News Daily",
-              "tier": 2,
-              "url": "https://mexiconewsdaily.com/politics/sheinbaum-police-academy-queretaro-mananera-monday/",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "mananera-torreon-school-attack-tlatelolco-oct2-2026",
-          "date": "2026-10-02",
-          "title": "Sheinbaum Announces Decree on Social Media Violence Content After Torreón School Attack; Marks Tlatelolco Anniversary",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 2 morning conference Sheinbaum addressed an attack at a secondary school in Torreón, Coahuila, and said the government is preparing a decree obliging digital platforms to detect, report and promptly remove posts and comments that directly incite violence, alongside strengthened school wellness efforts such as 'El ABC de las emociones'. On the 58th anniversary of the 1968 Tlatelolco massacre she remembered the victims and ruled out repression. Culture Secretary Claudia Curiel presented a two-year results report, citing 32% growth in cultural offerings and 520,000 activities across all 32 states.",
-          "sources": [
-            {
-              "name": "Infobae",
-              "tier": 2,
-              "url": "https://www.infobae.com/mexico/2026/10/02/en-vivo-la-mananera-de-la-presidenta-claudia-sheinbaum-hoy-viernes-2-de-octubre/",
-              "pole": "western"
-            },
-            {
-              "name": "Tribuna",
-              "tier": 2,
-              "url": "https://tribuna.com.mx/mexico/2026/10/02/2-de-octubre-no-se-olvida-en-la-mananera-sheinbaum-recuerda-la-masacre-de-tlatelolco-y-descarta-represion_697062",
               "pole": "western"
             }
           ]
