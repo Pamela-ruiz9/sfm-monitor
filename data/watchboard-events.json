@@ -1,8 +1,46 @@
 {
-  "updated": "2026-12-22T20:07:46Z",
+  "updated": "2026-12-24T19:44:46Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
+        {
+          "id": "ft-high-pce-inflation-reinforces-hawkish-fed-dec-23",
+          "date": "2026-12-23",
+          "title": "High PCE inflation reinforces hawkish Fed stance, FT reports",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "The Financial Times reported on Dec 23, 2026 that headline inflation for November was stronger than expected, reinforcing the Federal Reserve's hawkish stance. CNBC reported that the Personal Consumption Expenditures (PCE) price index rose 3.8% year on year against 3.7% expected, with core at 3.4%, the highest since 2023, and that the Federal Open Market Committee (FOMC) sees at least two more hikes in 2027.",
+          "sources": [
+            {
+              "name": "Financial Times",
+              "tier": 2,
+              "url": "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
+              "pole": "western"
+            },
+            {
+              "name": "CNBC",
+              "tier": 2,
+              "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+              "pole": "western"
+            }
+          ]
+        },
+        {
+          "id": "us-china-extend-trade-truce-to-july-2027-dec-23",
+          "date": "2026-12-23",
+          "title": "US and China extend trade truce six months, to July 10, 2027, AP reports",
+          "type": "trade",
+          "typeId": "economy.trade",
+          "detail": "The Trump administration announced on Wednesday, Dec 23, 2026, that the US and China will extend their trade truce by six months, until July 10, 2027. The announcement came about a week after President Donald Trump met Chinese leader Xi Jinping on the sidelines of the Group of 20 (G20) summit, AP reported.",
+          "sources": [
+            {
+              "name": "AP News",
+              "tier": 2,
+              "url": "https://bsky.app/profile/apnews.com/post/3n5ejfvoqks2g",
+              "pole": "western"
+            }
+          ]
+        },
         {
           "id": "gold-slides-hawkish-fed-hike-odds-dec-22",
           "date": "2026-12-22",
@@ -15,6 +53,22 @@
               "name": "Trading Economics",
               "tier": 3,
               "url": "https://tradingeconomics.com/commodity/gold/news/608908",
+              "pole": "international"
+            }
+          ]
+        },
+        {
+          "id": "wall-street-fourth-gain-10y-above-5-percent-dec-22",
+          "date": "2026-12-22",
+          "title": "Wall Street heads for a fourth straight gain as the 10-year Treasury yield rises to 5.01%",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "At 1:43 p.m. Eastern on Dec 22, 2026 the S&P 500 was up 0.5%, the Dow up 161 points and the Nasdaq up 0.3%, leaving the S&P within 6% of its early-October record. The 10-year yield rose to 5.01% from 4.98% on Friday and Brent crude was $90.37. Fed officials expect to raise rates at least twice next year.",
+          "sources": [
+            {
+              "name": "Korea Times",
+              "tier": 2,
+              "url": "https://www.koreatimes.co.kr/world/20261222/us-stocks-tick-higher-as-wall-street-heads-for-4th-straight-gain",
               "pole": "international"
             }
           ]
@@ -64,6 +118,22 @@
               "tier": 3,
               "url": "https://www.adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again/",
               "pole": "western"
+            }
+          ]
+        },
+        {
+          "id": "ecb-hikes-deposit-rate-to-2-75-percent-dec-17",
+          "date": "2026-12-17",
+          "title": "ECB raises its deposit rate 25 basis points to 2.75% as staff lift inflation forecasts",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "The European Central Bank raised its deposit facility rate from 2.50% to 2.75% on Dec 17, 2026, in line with forecasts, with the main refinancing rate at 2.90% and the marginal lending rate at 3.15%, effective Dec 23. Staff projections put headline inflation at 3.1% in 2026 and 2027 and growth at 1.1% in 2026. The ECB said it is not pre-committing to a particular rate path.",
+          "sources": [
+            {
+              "name": "StockAnalysis",
+              "tier": 3,
+              "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
+              "pole": "international"
             }
           ]
         },
@@ -508,82 +578,6 @@
               "pole": "western"
             }
           ]
-        },
-        {
-          "id": "us-stocks-record-yields-ease-2026-10-06",
-          "date": "2026-10-06",
-          "title": "S&P 500 and Nasdaq Hit Records as Treasury Yields Retreat From Two-Decade Highs",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "US equities closed at record highs on Oct 6 as long-dated Treasury yields eased from multi-year peaks (30-year around 5.62% after touching a 2002-high 5.70% a day earlier; 10-year around 5.28% after briefly topping 5.3%) and oil fell more than 2%. A softer September jobs report cut expectations for near-term Fed hikes: CME FedWatch showed ~78% odds of a hold at the Oct 28 meeting, though a December hike remained largely priced in. The bond-equity divergence keeps rate-driven stress in focus.",
-          "sources": [
-            {
-              "name": "Detroit News (Reuters)",
-              "tier": 2,
-              "url": "https://www.detroitnews.com/story/business/2026/10/06/sp-500-nasdaq-touch-new-peaks-as-treasury-yields-cool-oil-slips/92117491007/",
-              "pole": "western"
-            },
-            {
-              "name": "Yahoo Finance",
-              "tier": 4,
-              "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-oct-6-134418932.html",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "us-oil-prices-drop-5pct-2026-10-03",
-          "date": "2026-10-03",
-          "title": "US Oil Prices Drop 5% in Sharp Single-Session Decline",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "US oil prices fell sharply by approximately 5% in a significant single-session decline, marking one of the steeper intraday moves in recent months. The drop raises concerns about weakening demand expectations across global energy markets and may signal broader economic softening. Falling oil prices add to the composite recession risk picture, as sustained declines historically correlate with reduced industrial activity and investment.",
-          "sources": [
-            {
-              "name": "Insider Paper",
-              "tier": 4,
-              "url": "https://t.me/insiderpaper/44992",
-              "pole": "international"
-            }
-          ]
-        },
-        {
-          "id": "global-equity-bond-selloff-jobs-data-2026-10-02",
-          "date": "2026-10-02",
-          "title": "Global Equities Mixed as Bond Sell-Off Deepens Ahead of US Jobs Data",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "Global equity markets traded mixed on October 2 following a deepening bond market sell-off, with investors adopting a cautious stance ahead of the upcoming US non-farm payrolls report. The jobs data is expected to be a key determinant of Federal Reserve rate policy, adding to uncertainty across risk assets. Rising yields weighed on equities in several regions as markets priced in the possibility that strong employment figures could reduce the Fed's appetite for rate cuts.",
-          "sources": [
-            {
-              "name": "The Hindu Business",
-              "tier": 2,
-              "url": "https://www.thehindu.com/business/markets/world-shares-mixed-after-global-bond-sell-off-deepens-ahead-of-us-jobs-data/article71536631.ece",
-              "pole": "international"
-            }
-          ]
-        },
-        {
-          "id": "us-sept-jobs-report-29k-2026-10-02",
-          "date": "2026-10-02",
-          "title": "US Payrolls Rise Just 29,000 in September; Unemployment Ticks Up to 4.2%",
-          "type": "economic",
-          "typeId": "economy.finance",
-          "detail": "The US economy added 29,000 nonfarm jobs in September versus a consensus of about 84,000, and the unemployment rate rose to 4.2% (forecast 4.1%). July was revised to a loss of 10,000 and August down to 133,000, cutting prior counts by 60,000 combined. Private payrolls rose 46,000 while government shed 17,000; participation edged up to 61.8%.",
-          "sources": [
-            {
-              "name": "CNBC",
-              "tier": 2,
-              "url": "https://www.cnbc.com/2026/10/02/jobs-report-september-2026.html",
-              "pole": "western"
-            },
-            {
-              "name": "Fox Business",
-              "tier": 2,
-              "url": "https://www.foxbusiness.com/economy/us-jobs-report-september-2026",
-              "pole": "western"
-            }
-          ]
         }
       ],
       "kpis": [
@@ -595,9 +589,9 @@
           "source": "BEA GDP Second Estimate, Q3 2026 (released November 25, 2026)",
           "contested": false,
           "delta": "+0.9pp vs advance estimate (+3.4%)",
-          "deltaNote": "NOV 25: Q3 second estimate revised up to +4.3% annualized from +3.4% advance, on investment (software) and goods spending; Q2 +2.2%. Third estimate due Dec 23.",
+          "deltaNote": "NOV 25: Q3 second estimate revised up to +4.3% annualized from +3.4% advance, on investment (software) and goods spending; Q2 +2.2%. Third estimate on Dec 23 left growth at +4.3% (CNBC).",
           "trend": "up",
-          "lastUpdated": "2026-12-21",
+          "lastUpdated": "2026-12-24",
           "deltaDetail": {
             "value": 0.9,
             "direction": "up",
@@ -643,15 +637,15 @@
         },
         {
           "id": "us-core-pce",
-          "label": "US PCE Inflation (August 2026)",
-          "value": "3.1% Core / 3.6% Headline (Sept y/y)",
+          "label": "US PCE Inflation (November 2026)",
+          "value": "3.4% Core / 3.8% Headline (Nov y/y)",
           "color": "amber",
-          "source": "BEA Personal Income and Outlays, September 2026 (Oct 29, 2026)",
+          "source": "CNBC, Dec 23 2026 (BEA November PCE; headline 3.7% expected)",
           "contested": false,
-          "delta": "Core -0.3pp vs July (3.3%); headline -0.3pp vs July (3.7%); both below consensus",
+          "delta": "Core +0.1pp vs October (3.3%); headline -0.1pp vs October (3.9%, revised)",
           "deltaNote": "AUG 2026 (Sept 30): Headline 3.4% y/y (+0.3% m/m), core 3.0% y/y (+0.2% m/m), both below consensus of 3.7%/3.3%. October hike odds fell to ~35%. Prior: July headline 3.7%, core 3.3%. JULY 2026 (released Aug 26): Headline PCE 3.7% YoY (+0.2% MoM), 0.1pp above the Dow Jones consensus. Core PCE 3.3% YoY (+0.2% MoM), matching consensus and flat vs June's 3.3% (down from May's cycle-high 3.4%). Personal income +0.4% MoM; spending +0.2% MoM; saving rate 3.0%. Warsh cited these exact 3.7%/4.1% (12mo/6mo) readings in his Aug 28 Jackson Hole keynote as evidence 'underlying trends have [not] meaningfully improved,' noting 54% of the consumption basket is still rising faster than 3% — a key justification for the hawkish tilt that pushed September hike odds to 57%.",
           "trend": "down",
-          "lastUpdated": "2026-10-29T12:30:00Z",
+          "lastUpdated": "2026-12-24",
           "deltaDetail": {
             "value": 0.1,
             "direction": "up",
@@ -666,7 +660,7 @@
           "source": "Federal Reserve target range (BIS policy-rate series), 2026-12-15",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-22",
+          "lastUpdated": "2026-12-23",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
@@ -676,34 +670,34 @@
         {
           "id": "ecb-deposit-rate",
           "label": "ECB Deposit Facility Rate",
-          "value": "2.50%",
+          "value": "2.75%",
           "color": "blue",
-          "source": "ECB deposit facility rate (ECB Data Portal), 2026-09-16",
+          "source": "ECB deposit facility rate (ECB Data Portal), 2026-12-23",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-22",
+          "lastUpdated": "2026-12-24",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
-            "period": "since 2026-06-11"
+            "period": "since 2026-12-22"
           }
         },
         {
           "id": "us-10y-treasury-yield",
           "label": "US 10Y / 30Y Treasury Yield",
-          "value": "10Y near 5% (Sept 18)",
+          "value": "5.01% (10Y, Dec 22)",
           "color": "red",
-          "source": "CNBC / Federal Reserve H.15 / FRED / Yahoo Finance / TheStreet; July 23 - September 18, 2026",
+          "source": "Korea Times, Dec 22 2026 (10Y 5.01% vs 4.98% Dec 19)",
           "contested": false,
-          "delta": "+~5bp Sept 18 (back toward 5%) after -~5bp Sept 17 (to ~4.94-4.96%, snapping an eight-session rising streak) — a round trip around the Sept 16 FOMC decision",
+          "delta": "+3bp vs Dec 19 close (4.98%)",
           "deltaDetail": {
-            "value": 0.05,
+            "value": 0.03,
             "direction": "up",
-            "period": "24h"
+            "period": "since Dec 19"
           },
           "deltaNote": "SEPT 4-10 ARC: The Sept 4 jobs blowout sent the 10Y back to 4.79%, near its Sept 2 cycle high, as CME hike odds rose to ~58%. Yields kept climbing into the new week: a fourth straight losing session for stocks on Sept 9 came alongside the 10Y touching its highest level since 2023 even after Treasury Secretary Bessent unveiled a $6B bond buyback plan aimed at supporting liquidity. The move culminated Sept 10 when the Aug PPI showed wholesale inflation accelerating to 5.4% YoY (energy +4.2%, diesel +24.1%) on the Gulf conflict's oil shock — the same day Brent topped $105-107/bbl (highest in ~4 months) and diesel hit a record $5.94/gal — sending the 10Y to roughly 4.97%, its firmest level since October 2023. The Sept 11 CPI (core 0.3% MoM, hot) pushed Fed hike odds to ~87%, though yields eased modestly as oil pulled back and stocks rallied. The 30-year's Aug 17 peak of 5.31-5.32% (highest since June 2007) remains the cycle high for that tenor. SEPT 14-16: Monday's postponed Salalah Hormuz talks pushed the 10Y to an intraday ~5.00% (Sept 14); a third losing session for stocks Sept 15 touched an intraday 5.02%, surpassing the 2023 peak to the highest since July 2007, before the Sept 16 FOMC hike itself saw the 10Y ease back below 5% to ~4.95% at the close. SEPT 17-18: The 10Y eased a further ~5bp to ~4.94-4.96% on Sept 17 as oil retreated and stocks rallied, snapping an eight-session rising streak — only to reverse Sept 18 after Iran's Revolutionary Guard struck the Togo-flagged tanker Trend in the Strait of Hormuz and warned unauthorized vessels face 'destruction,' pushing the yield back toward 5% as traders raised bets on a further October Fed hike. National debt concerns (nearing $40T), stubborn above-target inflation, and the unresolved US-Iran Gulf conflict remain the structural floor under long-end yields.",
           "trend": "up",
-          "lastUpdated": "2026-09-18T13:00:00Z"
+          "lastUpdated": "2026-12-23"
         },
         {
           "id": "us-consumer-confidence",
@@ -1058,116 +1052,6 @@
               "pole": "western"
             }
           ]
-        },
-        {
-          "id": "mananera-oct12-2026-simon-jalisco-water-usmca",
-          "date": "2026-10-12",
-          "title": "Sheinbaum Criticizes Jalisco Protest Repression, Says USMCA Not Being Terminated as Simón Nears Sinaloa",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 12 conference Sheinbaum said she disagrees with the repression of Sunday's protests over contaminated water in Jalisco and asked the state government to clarify detentions; she said Mexico will not back any proposal that privatizes water. Responding to Trump's remarks, she said USMCA is not being terminated because all three legislatures approved it. The SMN said Hurricane Simón (category 3) was expected to weaken and make landfall near Mazatlán, Sinaloa around Oct 15; one death was reported in Guerrero. She also defended the 'Ley Antimemes' as targeting only fraudulent use of government logos, and Profeco reported 87.4% of stations selling diesel below 27 pesos per liter.",
-          "sources": [
-            {
-              "name": "UnoTV",
-              "tier": 2,
-              "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-12-de-octubre-de-2026/",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "mananera-oct9-2026-digital-decree-hurricane-simon",
-          "date": "2026-10-09",
-          "title": "Sheinbaum Presents Decree Protecting Minors Online; Hurricane Simón Threatens Jalisco-Colima Coast",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 9 conference the government presented a decree requiring digital platforms to remove violent or harmful content, offer parental supervision tools and classify content by age, to be published in the Diario Oficial by Oct 13; Sheinbaum said a law would follow if platforms do not comply. Civil Protection said Hurricane Simón could make landfall between Jalisco and Colima as a category 3 or 4, with CFE deploying 2,316 workers. Sheinbaum announced a tour of IMSS-Bienestar hospitals in the 24 states where it operates through December, starting in Hidalgo, and reported a meeting with US ambassador Ronald Johnson on economic issues and a further $1 billion Nestlé investment.",
-          "sources": [
-            {
-              "name": "Excélsior",
-              "tier": 2,
-              "url": "https://www.excelsior.com.mx/nacional/mananera-sheinbaum-hoy-temas-conferencia-9-octubre-2026",
-              "pole": "western"
-            },
-            {
-              "name": "UnoTV",
-              "tier": 2,
-              "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-9-de-octubre-de-2026/",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "mananera-oct8-2026-mexicana-harfuch-2030",
-          "date": "2026-10-08",
-          "title": "Sheinbaum Deflects 2030 Talk on García Harfuch; Mexicana de Aviación Reports Progress",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 8 conference Sheinbaum answered Senator Manuel Velasco's proposal of security secretary Omar García Harfuch for 2030, saying he is dedicated full time to security and that no one in her cabinet is thinking of political aspirations. Mexicana de Aviación's director said the airline has raised seat supply 83% since June, carried over 1.2 million passengers and expects break-even from 2030. Sheinbaum also said the security cabinet is investigating a video of alleged Mexican cartel members in the Ukraine war, with no official confirmation of identities.",
-          "sources": [
-            {
-              "name": "Excélsior",
-              "tier": 2,
-              "url": "https://www.excelsior.com.mx/nacional/mananera-sheinbaum-hoy-temas-conferencia-8-octubre-2026",
-              "pole": "western"
-            },
-            {
-              "name": "UnoTV",
-              "tier": 2,
-              "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-8-de-octubre-de-2026/",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "mananera-oct7-2026-dual-nationality-decree",
-          "date": "2026-10-07",
-          "title": "Sheinbaum Signs Decree Barring Dual Nationals from Presidency and Governorships from 2028",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 7 conference Sheinbaum signed the decree implementing the constitutional reform that bars people with dual nationality from running for president or governor starting in 2028; the reform passed both chambers and 22 state congresses, and publication in the Diario Oficial was expected that evening. CFE presented the Chicoasén II hydroelectric project and a plan to end blackouts on the Yucatán Peninsula. She also marked Morena's anniversary, saying governors of the movement should uphold honesty.",
-          "sources": [
-            {
-              "name": "Excélsior",
-              "tier": 2,
-              "url": "https://www.excelsior.com.mx/nacional/mananera-sheinbaum-hoy-temas-conferencia-7-octubre-2026",
-              "pole": "western"
-            },
-            {
-              "name": "UnoTV",
-              "tier": 2,
-              "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-7-de-octubre-de-2026/",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "mananera-oct6-2026-police-academy-coast-guard-sus",
-          "date": "2026-10-06",
-          "title": "Sheinbaum: Querétaro Police Academy Not Authorized; Asks U.S. for Evidence on Coast Guard Shots",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 6 conference Sheinbaum said the Querétaro police academy involving U.S. agencies was not among nine collaboration projects approved by the High-Level Security Group and that it must obtain federal authorization, calling her remarks a warning to Governor Mauricio Kuri's government. She said Mexico has no evidence of shots fired from Mexico at a U.S. Coast Guard vessel and asked Washington for proof. She announced more than 12,700 SUS clinics tied to IMSS-Bienestar, said the Banco de México should review lifetime pensions of former officials, and ruled out changes to the alcohol IEPS tax.",
-          "sources": [
-            {
-              "name": "El Financiero",
-              "tier": 2,
-              "url": "https://www.elfinanciero.com.mx/nacional/2026/10/06/claudia-sheinbaum-mananera-temas-hoy-6-de-octubre-de-2026-en-vivo/",
-              "pole": "western"
-            },
-            {
-              "name": "Infobae",
-              "tier": 2,
-              "url": "https://www.infobae.com/mexico/2026/10/06/en-vivo-la-mananera-de-la-presidenta-claudia-sheinbaum-hoy-martes-6-de-septiembre/",
-              "pole": "western"
-            },
-            {
-              "name": "La Razón de México",
-              "tier": 2,
-              "url": "https://www.razon.com.mx/mexico/2026/10/06/mananera-de-sheinbaum-6-de-octubre-del-2026/",
-              "pole": "western"
-            }
-          ]
         }
       ]
     },
@@ -1303,28 +1187,6 @@
               "name": "Baker Botts Trump Tariff Tracker",
               "tier": 3,
               "url": "https://ourtake.bakerbotts.com/post/102n7tq/trump-tariff-tracker-july-2-2026",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "banxico-holds-rate-6point5-2026-06-25",
-          "date": "2026-06-25",
-          "title": "Banxico Holds Benchmark Rate at 6.5% in Unanimous Vote, Signals End of Easing Cycle",
-          "type": "economic",
-          "typeId": "economy.finance",
-          "detail": "The Bank of Mexico's governing board unanimously voted to hold its benchmark interest rate at 6.5% at its June 25, 2026 meeting, confirming the two-year easing cycle that began in March 2024 has concluded. Headline inflation continued to ease, falling from 4.45% in April to 3.55% by mid-June, within Banxico's target tolerance range. Policymakers signaled they will likely keep the rate at this level going forward, citing upside risks from trade disruptions tied to the ongoing USMCA review, geopolitical tensions, persistent core inflation, and possible peso depreciation.",
-          "sources": [
-            {
-              "name": "Mexico News Daily",
-              "tier": 2,
-              "url": "https://mexiconewsdaily.com/news/mexicos-central-bank-holds-interest-rate-a6-50-while-inflation-continues-decline/",
-              "pole": "western"
-            },
-            {
-              "name": "Bloomberg",
-              "tier": 2,
-              "url": "https://www.bloomberg.com/news/articles/2026-06-25/mexico-holds-key-interest-rate-at-6-5-after-two-years-of-cuts",
               "pole": "western"
             }
           ]
