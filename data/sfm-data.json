@@ -1,13 +1,13 @@
 {
-  "ultima_actualizacion": "2026-12-23",
+  "ultima_actualizacion": "2026-12-24",
   "fuentes": {
     "tipo_cambio": "Banxico SIE SF43718 - Tipo de cambio FIX",
     "tasa_objetivo": "Banxico SIE SF61745 - Tasa objetivo",
     "inflacion": "Banxico SIE SP1 (INPC general) · SP74625 (subyacente) · SP74627 (no subyacente)"
   },
   "tipo_cambio": {
-    "actual": "19.9072",
-    "fecha": "2026-12-23",
+    "actual": "19.8510",
+    "fecha": "2026-12-24",
     "historico_mensual": [
       {
         "mes": "1994-01",
@@ -1591,7 +1591,7 @@
       },
       {
         "mes": "2026-12",
-        "valor": 19.9072
+        "valor": 19.851
       }
     ]
   },
@@ -1600,7 +1600,7 @@
     "fecha": "2026-11-06",
     "historico": [
       {
-        "fecha": "2024-12-23",
+        "fecha": "2024-12-24",
         "valor": 10.0
       },
       {
@@ -2955,13 +2955,9 @@
       ]
     },
     "tiie_fondeo": {
-      "actual": 6.5348,
-      "fecha": "2026-12-23",
+      "actual": 6.6051,
+      "fecha": "2026-12-24",
       "historico": [
-        {
-          "fecha": "2024-12-23",
-          "valor": 10.2244
-        },
         {
           "fecha": "2024-12-24",
           "valor": 10.2344
@@ -4281,6 +4277,10 @@
         {
           "fecha": "2026-12-23",
           "valor": 6.5348
+        },
+        {
+          "fecha": "2026-12-24",
+          "valor": 6.6051
         }
       ]
     },
@@ -4288,10 +4288,6 @@
       "actual": 6.35,
       "fecha": "2026-12-22",
       "historico": [
-        {
-          "fecha": "2024-12-23",
-          "valor": 9.74
-        },
         {
           "fecha": "2024-12-30",
           "valor": 10.04
@@ -4711,8 +4707,8 @@
       ]
     },
     "udis": {
-      "actual": 8.987739,
-      "fecha": "2026-12-23"
+      "actual": 8.988273,
+      "fecha": "2026-12-24"
     },
     "salario_minimo": {
       "actual": 315.04,
@@ -5041,13 +5037,9 @@
       ]
     },
     "desempleo": {
-      "actual": 2.9219,
-      "fecha": "2026-10",
+      "actual": 2.655,
+      "fecha": "2026-11",
       "historico": [
-        {
-          "fecha": "2024-11",
-          "valor": 2.7708
-        },
         {
           "fecha": "2024-12",
           "valor": 2.2079
@@ -5139,17 +5131,17 @@
         {
           "fecha": "2026-10",
           "valor": 2.9219
+        },
+        {
+          "fecha": "2026-11",
+          "valor": 2.655
         }
       ]
     },
     "subocupacion": {
-      "actual": 12.7349,
-      "fecha": "2026-10",
+      "actual": 12.4385,
+      "fecha": "2026-11",
       "historico": [
-        {
-          "fecha": "2024-11",
-          "valor": 13.7935
-        },
         {
           "fecha": "2024-12",
           "valor": 11.9713
@@ -5241,6 +5233,10 @@
         {
           "fecha": "2026-10",
           "valor": 12.7349
+        },
+        {
+          "fecha": "2026-11",
+          "valor": 12.4385
         }
       ]
     },
@@ -5339,13 +5335,9 @@
       ]
     },
     "informalidad": {
-      "actual": 35.0198,
-      "fecha": "2026-10",
+      "actual": 33.9707,
+      "fecha": "2026-11",
       "historico": [
-        {
-          "fecha": "2024-11",
-          "valor": 26.4876
-        },
         {
           "fecha": "2024-12",
           "valor": 27.9462
@@ -5437,6 +5429,10 @@
         {
           "fecha": "2026-10",
           "valor": 35.0198
+        },
+        {
+          "fecha": "2026-11",
+          "valor": 33.9707
         }
       ]
     },
