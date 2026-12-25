@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-24",
+  "ultima_actualizacion": "2026-12-25",
   "fuentes": {
     "tipo_cambio": "Banxico SIE SF43718 - Tipo de cambio FIX",
     "tasa_objetivo": "Banxico SIE SF61745 - Tasa objetivo",
@@ -1600,7 +1600,7 @@
     "fecha": "2026-11-06",
     "historico": [
       {
-        "fecha": "2024-12-24",
+        "fecha": "2024-12-25",
         "valor": 10.0
       },
       {
@@ -2958,10 +2958,6 @@
       "actual": 6.6051,
       "fecha": "2026-12-24",
       "historico": [
-        {
-          "fecha": "2024-12-24",
-          "valor": 10.2344
-        },
         {
           "fecha": "2024-12-26",
           "valor": 10.237
@@ -4707,8 +4703,8 @@
       ]
     },
     "udis": {
-      "actual": 8.988273,
-      "fecha": "2026-12-24"
+      "actual": 8.988807,
+      "fecha": "2026-12-25"
     },
     "salario_minimo": {
       "actual": 315.04,
