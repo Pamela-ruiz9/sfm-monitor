@@ -1,193 +1,407 @@
 {
-  "updated": "2026-12-24T19:44:46Z",
+  "updated": "2026-12-25T19:31:06Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
         {
+          "id": "tokyo-core-inflation-3-1-percent-dec-25",
+          "date": "2026-12-25",
+          "when": "Dec 25, 2026",
+          "title": "Tokyo core inflation reaches 3.1% in December, the fastest since June 2025",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "Core consumer prices in Tokyo, which exclude fresh food, rose 3.1% from a year earlier in December after 2.9% in November, just under the 3.2% forecast. The measure that also strips out fuel rose 2.6%. Reuters reported that the figures strengthen the case for another Bank of Japan rate hike.",
+          "confidence": "high",
+          "confidenceReason": "Read on a tier-3 republication of a Reuters report.",
+          "sources": [
+            {
+              "name": "Reuters (via WTVB)",
+              "tier": 3,
+              "url": "https://wtvbam.com/2026/12/24/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes/",
+              "pole": "western",
+              "publishedAt": "2026-12-24T23:40:00Z",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "wall-street-second-winning-week-dec-24",
+          "date": "2026-12-24",
+          "when": "Dec 24, 2026",
+          "title": "Wall Street ends a second winning week, with the S&P 500 at 7,430.93",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "In a shortened session on Dec 24, 2026 the S&P 500 rose 0.7% to 7,430.93, the Dow 432.69 points to 50,539.15 and the Nasdaq 0.6% to 25,187.15. The S&P had recovered to within 5% of its record after falling nearly 12% below it. Brent crude fell 0.7% to $87.87 a barrel.",
+          "confidence": "high",
+          "sources": [
+            {
+              "name": "Korea Times",
+              "tier": 2,
+              "url": "https://www.koreatimes.co.kr/world/20261225/us-stocks-rise-to-the-finish-of-a-second-straight-winning-week",
+              "pole": "international",
+              "publishedAt": "2026-12-24T16:24:04Z",
+              "linked": true
+            },
+            {
+              "name": "CNBC",
+              "tier": 2,
+              "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+              "pole": "western",
+              "publishedAt": "2026-12-23T23:03:42Z",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "boj-ueda-ai-demand-inflation-dec-24",
+          "date": "2026-12-24",
+          "when": "Dec 24, 2026",
+          "title": "Bank of Japan governor says AI demand is pushing up inflation",
+          "type": "policy",
+          "typeId": "politics.policy",
+          "detail": "Governor Kazuo Ueda said strong global demand linked to AI is pushing up Japan's domestic inflation and will be a key factor in the pace of rate hikes. He warned that AI firms may not earn enough to justify their investment, which could swing asset prices, strain funding and hurt banks.",
+          "confidence": "high",
+          "sources": [
+            {
+              "name": "RTÉ",
+              "tier": 2,
+              "url": "https://www.rte.ie/news/business/2026/1224/1603986-ai-boj-inflation/",
+              "pole": "western",
+              "publishedAt": "2026-12-24T07:53:54Z",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "ccc-junk-spreads-recession-levels-dec-24",
+          "date": "2026-12-24",
+          "when": "Dec 24, 2026",
+          "title": "Riskiest junk-bond spreads reach recession-era levels, and analysts see a false alarm",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "The extra yield on CCC-rated bonds over the high-yield average has climbed to levels seen in the past two US recessions, Bloomberg data show. Boston Consulting Group's Philipp Carlsson-Szlezak does not see a valid recession signal. PIMCO's Lotfi Karoui warns that an AI-driven slowdown could spread the stress to higher ratings.",
+          "confidence": "medium",
+          "confidenceReason": "Read on a tier-3 republication of a Bloomberg report.",
+          "sources": [
+            {
+              "name": "Financial Advisor (Bloomberg)",
+              "tier": 3,
+              "url": "https://www.fa-mag.com/news/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm-89695.html",
+              "pole": "western",
+              "linked": true
+            }
+          ]
+        },
+        {
           "id": "ft-high-pce-inflation-reinforces-hawkish-fed-dec-23",
           "date": "2026-12-23",
-          "title": "High PCE inflation reinforces hawkish Fed stance, FT reports",
+          "when": "Dec 23, 2026",
+          "title": "High PCE inflation reinforces hawkish Fed stance",
           "type": "market",
           "typeId": "economy.finance",
           "detail": "The Financial Times reported on Dec 23, 2026 that headline inflation for November was stronger than expected, reinforcing the Federal Reserve's hawkish stance. CNBC reported that the Personal Consumption Expenditures (PCE) price index rose 3.8% year on year against 3.7% expected, with core at 3.4%, the highest since 2023, and that the Federal Open Market Committee (FOMC) sees at least two more hikes in 2027.",
+          "confidence": "high",
+          "confidenceReason": "The FT page itself could not be opened; the figures come from the CNBC page.",
           "sources": [
             {
               "name": "Financial Times",
               "tier": 2,
               "url": "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
-              "pole": "western"
+              "pole": "western",
+              "publishedAt": "2026-12-23T15:53:20Z",
+              "linked": true
             },
             {
               "name": "CNBC",
               "tier": 2,
               "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-              "pole": "western"
+              "pole": "western",
+              "publishedAt": "2026-12-23T13:33:39Z",
+              "linked": true
             }
           ]
         },
         {
           "id": "us-china-extend-trade-truce-to-july-2027-dec-23",
           "date": "2026-12-23",
-          "title": "US and China extend trade truce six months, to July 10, 2027, AP reports",
+          "when": "Dec 23, 2026",
+          "title": "US and China extend trade truce six months, to July 10, 2027",
           "type": "trade",
           "typeId": "economy.trade",
           "detail": "The Trump administration announced on Wednesday, Dec 23, 2026, that the US and China will extend their trade truce by six months, until July 10, 2027. The announcement came about a week after President Donald Trump met Chinese leader Xi Jinping on the sidelines of the Group of 20 (G20) summit, AP reported.",
+          "confidence": "high",
           "sources": [
             {
               "name": "AP News",
               "tier": 2,
-              "url": "https://bsky.app/profile/apnews.com/post/3n5ejfvoqks2g",
-              "pole": "western"
+              "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061",
+              "pole": "western",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "us-new-home-sales-four-year-low-dec-23",
+          "date": "2026-12-23",
+          "when": "Dec 23, 2026",
+          "title": "US new home sales fall 11.1% in November to the lowest since September 2022",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "Sales of new single-family homes ran at an annual rate of 562,000 in November, well under the 650,000 economists had forecast, data released on Dec 23, 2026 showed. They were 25.8% lower than a year earlier. CNBC reported that higher mortgage rates dampened demand, and supply rose to 10.1 months of sales.",
+          "confidence": "high",
+          "sources": [
+            {
+              "name": "CNBC",
+              "tier": 2,
+              "url": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html",
+              "pole": "western",
+              "publishedAt": "2026-12-23T16:15:06Z",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "us-jobless-claims-hold-181000-dec-23",
+          "date": "2026-12-23",
+          "when": "Dec 23, 2026",
+          "title": "US weekly jobless claims hold at 181,000, below forecasts",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "Initial claims for unemployment benefits were 181,000 in the week to Dec 19, unchanged from the week before and under the 190,000 economists had forecast. Continuing claims fell to 1.652 million. Reuters reported that cyberattacks had hit unemployment systems in at least 17 states.",
+          "confidence": "high",
+          "confidenceReason": "Read on a tier-3 republication of a Reuters report.",
+          "sources": [
+            {
+              "name": "Reuters (via Investing.com)",
+              "tier": 3,
+              "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-unchanged-at-historically-low-levels-5102428",
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "gold-slides-hawkish-fed-hike-odds-dec-22",
           "date": "2026-12-22",
-          "title": "Gold falls to about $3,532 an ounce as traders price an 85% chance of a January Fed hike",
+          "when": "Dec 22, 2026",
+          "title": "Gold hits its lowest since late November as traders price an 85% chance of a January Fed hike",
           "type": "market",
           "typeId": "economy.finance",
-          "detail": "Gold fell from about $3,620 on Dec 21 to $3,532.32 an ounce on Dec 22, 2026, extending a slide that began after the Fed's Dec 9 hike. Trading Economics reports the Fed signalled two more quarter-point hikes in 2027, traders price an 85% chance of another in January, and the 10-year Treasury yield is above 5%.",
+          "detail": "Spot gold fell as low as $3,567.71 an ounce on Dec 22, 2026, its lowest since Nov 27, and traded at $3,592.85, down 0.7%. CNBC reported that traders put about an 85% chance on a quarter-point Fed rate hike in January and about 62% on another in March.",
+          "confidence": "high",
           "sources": [
             {
-              "name": "Trading Economics",
-              "tier": 3,
-              "url": "https://tradingeconomics.com/commodity/gold/news/608908",
-              "pole": "international"
+              "name": "CNBC",
+              "tier": 2,
+              "url": "https://www.cnbc.com/2026/12/22/gold-price-today-federal-reserve-metals.html",
+              "pole": "western",
+              "publishedAt": "2026-12-22T02:44:56Z",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "nasdaq-ends-four-day-rally-chip-slide-dec-22",
+          "date": "2026-12-22",
+          "when": "Dec 22, 2026",
+          "title": "Nasdaq falls 1.1% and ends a four-day rally as chip stocks slide",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "On Dec 22, 2026 the Nasdaq Composite fell 1.08% to 24,745.98, the S&P 500 0.42% to 7,318.07 and the Dow 18.60 points to 49,781.23. AMD dropped more than 5% and Nvidia 4% after S&P Global cut Nvidia's credit rating. Congress had just passed chip export controls aimed at China.",
+          "confidence": "high",
+          "sources": [
+            {
+              "name": "CNBC",
+              "tier": 2,
+              "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+              "pole": "western",
+              "publishedAt": "2026-12-21T23:03:24Z",
+              "linked": true
             }
           ]
         },
         {
           "id": "wall-street-fourth-gain-10y-above-5-percent-dec-22",
-          "date": "2026-12-22",
+          "date": "2026-12-21",
+          "when": "Dec 21, 2026",
           "title": "Wall Street heads for a fourth straight gain as the 10-year Treasury yield rises to 5.01%",
           "type": "market",
           "typeId": "economy.finance",
-          "detail": "At 1:43 p.m. Eastern on Dec 22, 2026 the S&P 500 was up 0.5%, the Dow up 161 points and the Nasdaq up 0.3%, leaving the S&P within 6% of its early-October record. The 10-year yield rose to 5.01% from 4.98% on Friday and Brent crude was $90.37. Fed officials expect to raise rates at least twice next year.",
+          "detail": "At 1:43 p.m. Eastern on Dec 21, 2026 the S&P 500 was up 0.5%, the Dow up 161 points and the Nasdaq up 0.3%, leaving the S&P within 6% of its record. The 10-year yield rose to 5.01% from 4.98% on Friday and Brent crude was $90.37. Fed officials expect to raise rates at least twice next year.",
+          "confidence": "medium",
           "sources": [
             {
               "name": "Korea Times",
               "tier": 2,
               "url": "https://www.koreatimes.co.kr/world/20261222/us-stocks-tick-higher-as-wall-street-heads-for-4th-straight-gain",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "china-holds-lending-rates-19th-month-dec-21",
+          "date": "2026-12-21",
+          "when": "Dec 21, 2026",
+          "title": "China holds its benchmark lending rates for a 19th month despite a slowing economy",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "China kept its one-year loan prime rate at 3.00% and its five-year rate at 3.50% on Dec 21, 2026, as all 26 participants in a Reuters survey expected. Reuters reported that the economy relies increasingly on exports while domestic demand and investment weaken.",
+          "confidence": "high",
+          "confidenceReason": "Read on a tier-3 republication of a Reuters report.",
+          "sources": [
+            {
+              "name": "Reuters (via Investing.com)",
+              "tier": 3,
+              "url": "https://www.investing.com/news/economy-news/china-holds-lending-benchmarks-in-december-for-19th-successive-month-5097391",
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "boj-hikes-to-1-5-percent-dec-18",
           "date": "2026-12-18",
+          "when": "Dec 18, 2026",
           "title": "Bank of Japan raises policy rate to 1.5%, highest since 1995, in 7-2 vote",
           "type": "economic",
           "typeId": "economy.finance",
           "detail": "The Bank of Japan raised its policy rate by 25 basis points from 1.25% to 1.5% on Dec 18, 2026, the highest level since 1995, by a 7-2 vote. Al Jazeera reports the board said Japan's economy has recovered moderately; Oxford Economics' Shigeto Nagai still expects a terminal rate of 1.75% with a hike in April.",
+          "confidence": "high",
           "sources": [
             {
               "name": "Al Jazeera",
               "tier": 2,
               "url": "https://aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995",
-              "pole": "middle_eastern"
+              "pole": "middle_eastern",
+              "linked": true
             }
           ]
         },
         {
           "id": "us-stocks-rally-nasdaq-exits-correction-dec-18",
           "date": "2026-12-18",
+          "when": "Dec 18, 2026",
           "title": "Wall Street rallies for a third day: S&P 500 up 1.5% to 7,301, Nasdaq up 1.9%",
           "type": "market",
           "typeId": "economy.finance",
           "detail": "On Dec 18, 2026 the S&P 500 rose 104.73 points (1.5%) to 7,301.33, the Dow 600.84 points (1.2%) to 49,574.63 and the Nasdaq 468 points (1.9%) to 24,888.18. For the week the S&P gained 3.3%, the Dow 1.2% and the Nasdaq 5.5%, recovering part of the earlier December sell-off.",
+          "confidence": "medium",
+          "confidenceReason": "Closing levels come from one tier-3 republication of market data; no tier 1-2 page was read.",
           "sources": [
             {
               "name": "La Nación (AP market data)",
               "tier": 3,
               "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             }
           ]
         },
         {
           "id": "nvidia-leads-sp500-rally-dec-17",
           "date": "2026-12-17",
+          "when": "Dec 17, 2026",
           "title": "S&P 500 jumps 3.2% to 7,196.60 as Nvidia surges 11.9%, its second-best day of the year",
           "type": "market",
           "typeId": "economy.finance",
           "detail": "On Dec 17, 2026 the S&P 500 rose 222.52 points (3.2%) to 7,196.60, the Dow 1,057.37 points (2.2%) to 48,973.79 and the Nasdaq 971.68 points (4.1%) to 24,420.18, with Nvidia up 11.9% the biggest single lift. The 10-year Treasury yield rose to 4.99% from 4.90% and Brent gained 4% to $89.66 a barrel. AP notes the index remained within 8% of its record high.",
+          "confidence": "medium",
           "sources": [
             {
               "name": "Associated Press (via Anchorage Daily News)",
               "tier": 3,
               "url": "https://www.adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again/",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "ecb-hikes-deposit-rate-to-2-75-percent-dec-17",
           "date": "2026-12-17",
+          "when": "Dec 17, 2026",
           "title": "ECB raises its deposit rate 25 basis points to 2.75% as staff lift inflation forecasts",
           "type": "economic",
           "typeId": "economy.finance",
           "detail": "The European Central Bank raised its deposit facility rate from 2.50% to 2.75% on Dec 17, 2026, in line with forecasts, with the main refinancing rate at 2.90% and the marginal lending rate at 3.15%, effective Dec 23. Staff projections put headline inflation at 3.1% in 2026 and 2027 and growth at 1.1% in 2026. The ECB said it is not pre-committing to a particular rate path.",
+          "status": "unverified",
+          "confidence": "medium",
+          "confidenceReason": "Read on one tier-3 page; the ECB's own release could not be read.",
           "sources": [
             {
               "name": "StockAnalysis",
               "tier": 3,
               "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             }
           ]
         },
         {
           "id": "boe-set-to-raise-rates-iran-war-inflation-dec-14",
           "date": "2026-12-14",
+          "when": "Dec 14, 2026",
           "title": "Bank of England set to raise rates again over Iran-war inflation risks, Reuters reports",
           "type": "policy",
           "typeId": "politics.policy",
           "detail": "Reuters reported on Dec 14, 2026 that the Bank of England is set to raise interest rates again to tackle inflation risks stemming from the Iran war. The report was seen only through Reuters' Bluesky post (08:40 UTC); the full article was not retrieved, so the size and date of the move are not confirmed here.",
+          "confidence": "low",
+          "confidenceReason": "Only a social-media post (tier 4) was available; the Reuters article itself (reut.rs short link) was not opened. Needs a tier 1-2 article URL.",
           "sources": [
             {
-              "name": "Reuters (Bluesky)",
+              "name": "Reuters",
               "tier": 2,
-              "url": "https://bsky.app/profile/reuters.com/post/3n4mjylaxfo2r",
-              "pole": "western"
+              "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/bank-england-set-raise-rates-again-tackle-iran-war-inflation-risks-2026-12-14/",
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "us-stocks-plunge-inflation-rate-fears-dec-10-2026",
           "date": "2026-12-10",
+          "when": "Dec 10, 2026",
           "title": "US stocks plunge on inflation and rising-rate concerns, CBS News reports",
           "type": "market",
           "typeId": "economy.finance",
           "detail": "US stocks fell sharply on Dec 10, 2026 amid concerns over inflation and rising interest rates, according to a CBS News report surfaced through Google News.",
+          "status": "unverified",
+          "confidenceReason": "Only an aggregator link (Google News, tier 4) could be reached; the original CBS News article did not resolve, so no tier 1-2 source or second independent outlet confirms the figures. The original article could not be opened, so index levels, the size of the move and the exact drivers are not confirmed here.",
           "sources": [
             {
               "name": "CBS News (via Google News)",
-              "tier": 4,
+              "tier": 2,
               "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWhINmJERzNFd1hjd0M0dUUxNWZLb1VXZXdja2c0bWJMY2VZRk9lZFNFa2p6U19BTFM1VnZmTG5FUmxyc0MwaWcxeDJfaEVvV3VVYms0cUw1VFNmVlExTWxoUU9qRmREX3Q2Z3lwSk5mR3RyYzh3R0FIUW11akJJYVpkLUp2TTgzUko5bkdQR2ZrdXFwVGlYN0N2QkR1aWFo?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "fed-raises-rates-warsh-signals-more-hikes-dec-2026",
           "date": "2026-12-09",
+          "when": "Dec 9, 2026",
           "title": "Fed raises interest rates and signals more hikes ahead; Warsh says inflation is too high",
           "type": "policy",
           "typeId": "politics.policy",
           "detail": "The US Federal Reserve raised interest rates and signalled further hikes ahead, with Chair Kevin Warsh saying inflation remains too high, according to a Japan Times report published Dec 10.",
+          "status": "unverified",
+          "confidenceReason": "Article body could not be fetched (HTTP 402), so the decision date, rate size and details rest on the triage summary alone; no Fed statement (tier 1) or second outlet cited yet. The report page could not be opened in full (HTTP 402), so the size of the move, vote split and projections are not yet confirmed here.",
           "sources": [
             {
               "name": "The Japan Times",
               "tier": 2,
               "url": "https://www.japantimes.co.jp/business/2026/12/10/economy/fed-rate-hikes-warsh-inflation/",
-              "pole": "eastern"
+              "pole": "eastern",
+              "linked": true
             }
           ]
         },
         {
           "id": "us-stocks-sink-hot-inflation-tariffs-chip-rout-2026-11-25",
           "date": "2026-11-25",
+          "when": "Nov 25, 2026",
           "title": "Wall Street Sinks on Hot Inflation Data and New Trump Tariffs as Chip Rout Continues",
           "type": "market",
           "typeId": "economy.finance",
@@ -197,25 +411,29 @@
               "name": "Google News (aggregated headline)",
               "tier": 4,
               "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUEhyLTdac1NBTVdPT1QyLUJKck4wUUJkNjlXQWFHTG1peDJyeDRqNklFSkVpek9JbmEyQ0gya1R6dGZicmpfbkFIS1BjR3lDeGhFMmpIYU90ajhxZ2lwYW5sLW93TmdZcXR3Q2p3akUxc1JBRVRmbEpVQW5LM3pDaXhNZWx6a0txT19rUTQ3R2xVejJWQkh0TzdSRmlOY0lDa05oNklJOE1fVV9CY1FuRXJMNHJrVG8zQzdTX0pjYmNwanNhd0VJcTVkRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             },
             {
               "name": "Fast Company",
               "tier": 2,
               "url": "https://www.fastcompany.com/91649141/tariffs-inflation-stock-tumble-ai-selloff",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             },
             {
               "name": "Blockonomi",
               "tier": 4,
               "url": "https://blockonomi.com/stock-market-today-nasdaq-slides-3-5-as-inflation-tariffs-and-chip-losses-hit/",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "global-selloff-hk-19-month-low-2026-11-23",
           "date": "2026-11-23",
+          "when": "Nov 23, 2026",
           "title": "AI Selloff Spreads to Asia: Hong Kong Stocks Hit 19-Month Low, Oil Falls on Weak Sentiment",
           "type": "market",
           "typeId": "economy.finance",
@@ -225,19 +443,22 @@
               "name": "Times of India",
               "tier": 2,
               "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-fall-as-global-market-selloff-weighs-on-sentiment-gulf-attacks-limit-losses/articleshow/136088018.cms",
-              "pole": "eastern"
+              "pole": "eastern",
+              "linked": true
             },
             {
               "name": "South China Morning Post",
               "tier": 2,
               "url": "https://www.scmp.com/business/markets/article/3375424/new-19-month-low-hong-kong-stocks-plunge-ai-sell-spreads-asia",
-              "pole": "eastern"
+              "pole": "eastern",
+              "linked": true
             }
           ]
         },
         {
           "id": "stocks-correction-nasdaq-erases-gains-yields-fall-2026-11-20",
           "date": "2026-11-20",
+          "when": "Nov 20, 2026",
           "title": "S&P 500 and Dow Enter Correction, Nasdaq Erases 2026 Gain as AI Selloff Sends Yields Sharply Lower",
           "type": "market",
           "typeId": "economy.finance",
@@ -247,19 +468,22 @@
               "name": "CNBC",
               "tier": 2,
               "url": "https://www.cnbc.com/2026/11/20/treasury-yields-bonds-inflation.html",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             },
             {
               "name": "NBC News",
               "tier": 2,
               "url": "https://nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "fomc-minutes-waller-half-point-2026-11-18",
           "date": "2026-11-18",
+          "when": "Nov 18, 2026",
           "title": "FOMC Minutes Show Near-Consensus for Further Hikes; Waller Says a Half-Point Move May Be Needed",
           "type": "policy",
           "typeId": "politics.policy",
@@ -269,19 +493,22 @@
               "name": "CNBC",
               "tier": 2,
               "url": "https://www.cnbc.com/2026/11/20/treasury-yields-bonds-inflation.html",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             },
             {
               "name": "HDFC Sky",
               "tier": 3,
               "url": "https://hdfcsky.com/news/nasdaq-plunges-8percent-as-hawkish-fed-minutes-and-ai-unwind-erase-2-trillion-in-market-value",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             }
           ]
         },
         {
           "id": "stocks-slide-retail-sales-musalem-four-hikes-2026-11-17",
           "date": "2026-11-17",
+          "when": "Nov 17, 2026",
           "title": "Dow Falls 849 Points as Musalem Flags Up to Four More Hikes; 10-Year Holds Near 5.1%",
           "type": "market",
           "typeId": "economy.finance",
@@ -291,19 +518,22 @@
               "name": "CNBC",
               "tier": 2,
               "url": "https://www.cnbc.com/2026/11/16/stock-market-today-live-updates.html",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             },
             {
               "name": "CNBC",
               "tier": 2,
               "url": "https://www.cnbc.com/2026/11/17/treasury-yields-bonds-inflation.html",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "soft-ppi-eases-fed-50bp-bets-2026-11-13",
           "date": "2026-11-13",
+          "when": "Nov 13, 2026",
           "title": "Softer PPI Eases 50bp Fed Hike Bets; Market Prices ~88% Odds of 25bp in December",
           "type": "market",
           "typeId": "economy.finance",
@@ -313,19 +543,22 @@
               "name": "Newsquawk",
               "tier": 2,
               "url": "https://www.newsquawk.com/headlines/treasury-wrap-t-note-futures-z6-settle-8--ticks-lower-at-105-06",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             },
             {
               "name": "Newsquawk",
               "tier": 2,
               "url": "https://www.newsquawk.com/headlines/market-analysis-fixed-bearish-and-at-fresh-wtd-lows-into-us-ppi",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "hot-october-cpi-yields-5pct-2026-11-10",
           "date": "2026-11-10",
+          "when": "Nov 10, 2026",
           "title": "Hotter October CPI Sends 10-Year Yield Back Toward 5%, Stocks Slide",
           "type": "market",
           "typeId": "economy.finance",
@@ -334,20 +567,16 @@
             {
               "name": "MarketWatch (via Morningstar)",
               "tier": 2,
-              "url": "https://www.morningstar.com/news/marketwatch/2026111076/stocks-fall-as-the-10-year-treasury-yield-reclaims-5",
-              "pole": "western"
-            },
-            {
-              "name": "MarketWatch (via Morningstar)",
-              "tier": 2,
               "url": "https://www.morningstar.com/news/marketwatch/20261110148/stocks-fall-as-the-10-year-treasury-yield-nears-5-mark",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "us-stocks-rebound-ai-rout-2026-11-09",
           "date": "2026-11-09",
+          "when": "Nov 9, 2026",
           "title": "Wall Street Rallies After Last Week's AI Rout as Oil Slides; Nvidia Falls",
           "type": "market",
           "typeId": "economy.finance",
@@ -357,35 +586,41 @@
               "name": "Associated Press (via Star Advertiser)",
               "tier": 2,
               "url": "https://www.staradvertiser.com/2026/11/09/breaking-news/wall-street-rallies-after-last-weeks-ai-rout-nvidia-falls/",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             },
             {
               "name": "TradingNews",
               "tier": 3,
               "url": "https://www.tradingnews.com/news/sp500-hirts-7517-nasdaq-jumps-578-points-dow-climbs-to-52139",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "us-october-jobs-2026-11-06",
           "date": "2026-11-06",
+          "when": "Nov 6, 2026",
           "title": "October Payrolls Beat at +165K, Unemployment 4.1%; Fed December Hike Odds Firm",
           "type": "market",
           "typeId": "economy.finance",
           "detail": "BLS October payrolls rose 165,000 versus ~65-70K expected; September revised to +60K. Unemployment edged down to 4.1% and wages rose 0.4% m/m. The data strengthened expectations of a December Fed hike. Stocks rebounded partially (S&P +0.7%, Nasdaq +1.6%) but remained on track for the worst week since June.",
+          "status": "unverified",
           "sources": [
             {
               "name": "Yahoo Finance",
               "tier": 4,
               "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-6-dow-sp-500-nasdaq-jobs-report-earnings-135953863.html",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "ai-chip-selloff-2026-11-05",
           "date": "2026-11-05",
+          "when": "Nov 5, 2026",
           "title": "Wall Street Plunges: S&P 500 -4.4%, Nasdaq -5.5% in Worst Day Since April 2025",
           "type": "market",
           "typeId": "economy.finance",
@@ -395,19 +630,22 @@
               "name": "Fox Business",
               "tier": 2,
               "url": "https://foxbusiness.com/markets/stocks-nov-5-2026",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             },
             {
               "name": "Yahoo Finance",
               "tier": 4,
               "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-6-dow-sp-500-nasdaq-jobs-report-earnings-135953863.html",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "us-q3-gdp-advance-pce-2026-10-29",
           "date": "2026-10-29",
+          "when": "Oct 29, 2026",
           "title": "US Q3 GDP Advance Estimate Beats at +3.4%; September PCE Inflation Hits 3.6%",
           "type": "economic",
           "typeId": "economy.finance",
@@ -417,165 +655,15 @@
               "name": "BEA",
               "tier": 1,
               "url": "https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             },
             {
               "name": "Kitco",
               "tier": 3,
               "url": "https://www.kitco.com/news/article/2026-10-29/spot-gold-4025oz-us-gdp-growth-rises-34-q3-core-pce-rises-25",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "fed-holds-3-75-4-split-vote-2026-10-28",
-          "date": "2026-10-28",
-          "title": "Fed Holds at 3.75-4.00% in 10-2 Split Vote; Cook and Hammack Dissent in Favor of a Hike",
-          "type": "policy",
-          "typeId": "politics.policy",
-          "detail": "The FOMC held the federal funds target range at 3.75-4.00% on Oct 28, 10-2, with Governor Lisa Cook and Cleveland Fed President Beth Hammack dissenting in favor of another hike. Chair Warsh said politics played no role ahead of the midterms, that inflation remains elevated, and that he does not believe in forward guidance absent a crisis; from 2027 one of the eight annual meetings will be strategy-only with no rate decision. Futures still favor a December hike.",
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "tier": 4,
-              "url": "https://finance.yahoo.com/economy/policy/live/fed-meeting-live-updates-federal-reserve-october-meeting-kevin-warsh-161129201.html",
-              "pole": "western"
-            },
-            {
-              "name": "CNBC",
-              "tier": 2,
-              "url": "https://www.cnbc.com/2026/10/28/fed-meeting-today-live-updates.html",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "10y-yield-back-to-5-pct-ai-worries-2026-10-23",
-          "date": "2026-10-23",
-          "title": "10-Year Treasury Yield Slips Back to About 5% as AI Worries and Oil Drive Haven Demand",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "The 10-year Treasury yield ended the week of Oct 19-23 at about 5.00% (2-year about 4.69%), per ETF Trends' weekly snapshot, after dipping below 5% midweek for the first time in a month, per CNBC. CNBC attributed the move to investors seeking cover from AI-spending worries and higher oil prices. The Fed funds rate is 3.75-4.00% with no change expected at the Oct 27-28 FOMC; futures price a high probability of a quarter-point hike in December. Figures are from summary snippets and may differ slightly across outlets.",
-          "sources": [
-            {
-              "name": "CNBC",
-              "tier": 2,
-              "url": "https://www.cnbc.com/2026/10/23/bonds-yields-us-treasurys.html",
-              "pole": "western"
-            },
-            {
-              "name": "ETF Trends",
-              "tier": 3,
-              "url": "https://www.etftrends.com/fixed-income-content-hub/treasury-yields-snapshot-october-23-2026/",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "nasdaq-worst-week-since-june-hot-cpi-2026-10-16",
-          "date": "2026-10-16",
-          "title": "Nasdaq Posts Worst Week Since June as AI Sell-Off and Oil Hit Stocks After Hot September CPI",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "The S&P 500 fell 1.09% to 7,659.44 and the Nasdaq Composite dropped 2.14% to 26,140.03 on Friday, Oct 16, per CNBC and Yahoo Finance coverage. The S&P lost about 2% on the week and the Nasdaq more than 4%, its worst week since June. Coverage attributes the slide to an AI-related tech sell-off and higher oil prices. September CPI came in above expectations on Wednesday, pushing the 10-year Treasury yield to about 5.25% (peak 5.33%) before it eased to roughly 5.07% by Friday; Bloomberg bond-futures pricing put the odds of an October Fed hike near 15%. Figures vary slightly across outlets.",
-          "sources": [
-            {
-              "name": "CNBC",
-              "tier": 2,
-              "url": "https://www.cnbc.com/2026/10/15/stock-market-today-live-updates.html",
-              "pole": "western"
-            },
-            {
-              "name": "Yahoo Finance",
-              "tier": 4,
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-mixed-amid-volatile-week-112939401.html",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "stocks-sell-off-us-economy-vulnerable-2026-10-15",
-          "date": "2026-10-15",
-          "title": "Stocks Sell Off as Wall Street Worries U.S. Economy Is 'Vulnerable'",
-          "type": "markets",
-          "typeId": "economy.finance",
-          "detail": "U.S. equities sold off on Oct 15 as investors voiced concern that the U.S. economy is 'vulnerable'. Only the headline was available at time of writing; index levels and the specific triggers were not confirmed.",
-          "sources": [
-            {
-              "name": "Google News (aggregated headline)",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Jdk5UNG1NVVJLYzhkR1dqakExQ1J4dDdXRGMtc1dBbndIdGRhQ1BxNW0wQi12M3hsWnpCUGpWM3VIaVBYekxkaWpEZW84Q0VYVEN6N1B5M1BsWFc4a2YxN09PZ0dFZmtVMXBOdnFhSWVuLVpHNkpXZE8tVXg?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "china-yuan-yield-gap-global-role-2026-10-09",
-          "date": "2026-10-09",
-          "title": "China Explores Using Widening US-Yuan Yield Gap to Boost Yuan's Global Role",
-          "type": "econ",
-          "typeId": "economy.finance",
-          "detail": "Analysis published Oct 9 examines how China is exploring the widening yield differential between US dollar and yuan-denominated assets as leverage to expand the renminbi's international footprint. With US Treasury yields elevated and Chinese bond yields comparatively lower, Beijing sees an opportunity to pitch the yuan as a portfolio diversifier and settlement currency, particularly among emerging market partners seeking alternatives to dollar dependency.",
-          "sources": [
-            {
-              "name": "South China Morning Post",
-              "tier": 2,
-              "url": "https://www.scmp.com/business/banking-finance/article/3370252/can-china-use-widening-yield-gap-between-us-dollar-and-yuan-boost-global-role",
-              "pole": "eastern"
-            }
-          ]
-        },
-        {
-          "id": "global-banks-japan-dcm-expansion-2026-10-09",
-          "date": "2026-10-09",
-          "title": "Global Banks Expand Japan Debt Capital Markets Teams as Bond Issuance Surges",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "International banks are staffing up their Japan debt capital markets (DCM) desks as a surge in Japanese corporate and government bond issuance drives deal flow. Rising Japanese yields — a consequence of the Bank of Japan's ongoing normalization — have attracted global fixed-income investors and made yen-denominated bonds more competitive on a hedged basis, prompting firms including European and US banks to add specialists in Tokyo.",
-          "sources": [
-            {
-              "name": "The Japan Times",
-              "tier": 2,
-              "url": "https://www.japantimes.co.jp/business/2026/10/09/companies/global-banks-japan-dcm/",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "trump-russia-diesel-supply-us-markets-2026-10-09",
-          "date": "2026-10-09",
-          "title": "Trump Announces Russia to Supply Diesel to US and Global Markets",
-          "type": "econ",
-          "typeId": "economy.finance",
-          "detail": "President Trump announced that Russia will supply diesel fuel to the United States and the broader global market, a move Reuters reported is aimed at easing domestic fuel price pressures ahead of US midterm elections. The agreement marks a significant geopolitical shift in energy trade flows, potentially reducing consumer pain at the pump while raising questions about sanctions policy and the US-Russia relationship. Analysts note the move could dampen diesel price inflation, which has been a key driver of broader goods price pressures in the US economy.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3RwVkZ4Mkg3Vy1fdGF2T2t4RmRLV3lQaU5LcXdnd3hKd21HRlZqR1dBTDlEbmNheE1MYVNjZldOLVlUd2lpMDdSaDd5c0tSUEpVRWJPLU1rTU9hSVhTYlF3Z2JPUlQydXgyb0VraVpvMUlwdHlFY2RoNEZ3WUE4Y0JjNnlHMV9VakFsdzMzOFFzUnQ3MlE",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "treasury-yields-back-off-24yr-high-auction-2026-10-07",
-          "date": "2026-10-07",
-          "title": "10-Year Treasury Yield Backs Off 24-Year High After Solid Auction; Stocks Retreat From Records",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "The 10-year Treasury yield peaked near 5.35%, its highest since April 2002, before easing after a solid 10-year note auction eased demand fears. The 30-year reached about 5.73%. Stocks dipped from record highs on bond-market jitters, with rising borrowing costs remaining the key risk channel.",
-          "sources": [
-            {
-              "name": "CNBC",
-              "tier": 2,
-              "url": "https://www.cnbc.com/2026/10/07/treasury-yields-auction-fomc-minutes.html",
-              "pole": "western"
-            },
-            {
-              "name": "Yahoo Finance",
-              "tier": 4,
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-october-7-dow-sp-500-nasdaq-080241833.html",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         }
@@ -583,7 +671,7 @@
       "kpis": [
         {
           "id": "us-gdp-q1-2026-advance",
-          "label": "US GDP Q3 2026 (Second Estimate)",
+          "label": "US GDP Growth (Latest Quarter, Annualized)",
           "value": "+4.3%",
           "color": "green",
           "source": "BEA GDP Second Estimate, Q3 2026 (released November 25, 2026)",
@@ -591,192 +679,171 @@
           "delta": "+0.9pp vs advance estimate (+3.4%)",
           "deltaNote": "NOV 25: Q3 second estimate revised up to +4.3% annualized from +3.4% advance, on investment (software) and goods spending; Q2 +2.2%. Third estimate on Dec 23 left growth at +4.3% (CNBC).",
           "trend": "up",
-          "lastUpdated": "2026-12-24",
+          "lastUpdated": "2026-12-25",
           "deltaDetail": {
             "value": 0.9,
             "direction": "up",
             "period": "since advance estimate"
-          }
-        },
-        {
-          "id": "us-gdp-q4-2025",
-          "label": "US GDP Q4 2025",
-          "value": "+0.7%",
-          "color": "amber",
-          "source": "BEA, Mar 13 2026",
-          "contested": false,
-          "delta": "-3.7pp",
-          "deltaNote": "vs Q3 2025 (+4.4%); Q1 2026 advance now shows rebound to +2.0% (Apr 30, 2026)",
-          "trend": "down",
-          "lastUpdated": "2026-03-20T00:00:00Z"
+          },
+          "sourceUrl": "https://www.bea.gov/data/gdp/gross-domestic-product"
         },
         {
           "id": "global-gdp-2026-forecast",
           "label": "Global GDP Forecast 2026",
           "value": "3.1%",
           "color": "red",
-          "source": "IMF WEO April 2026 (released Apr 14, 2026)",
+          "source": "IMF World Economic Outlook, October 2026",
           "contested": true,
-          "contestNote": "Reference scenario 3.1%; adverse scenario (war continuation) 2.5%; severe scenario 2.0%. Headline inflation 4.4% globally. Mid-East & Central Asia region cut 2pp to 1.9%.",
+          "contestNote": "The IMF projects 3.4% growth in 2027 and global headline inflation of 4.7% in 2026.",
           "delta": "-0.2pp",
-          "deltaNote": "From Jan 2026 baseline 3.3%; adverse/severe scenarios -0.8pp to -1.3pp from baseline",
+          "deltaNote": "From the January 2026 forecast of 3.3%",
           "trend": "down",
-          "lastUpdated": "2026-04-18T12:00:00Z"
+          "lastUpdated": "2026-12-25",
+          "sourceUrl": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026"
         },
         {
           "id": "us-unemployment",
           "label": "US Unemployment Rate",
-          "value": "4.1% (October 2026)",
+          "value": "4.0%",
           "color": "amber",
-          "source": "BLS October 2026 Employment Situation (released Nov 6, 2026)",
+          "source": "BLS via Fox Business, Nov 2026",
           "contested": false,
-          "delta": "Payrolls +165K vs ~70K expected",
-          "deltaNote": "NOV 6: October NFP +165,000, well above consensus; September revised to +60,000; wages +0.4% m/m. Reinforces December Fed hike expectations.",
-          "trend": "up",
-          "lastUpdated": "2026-11-06T13:30:00Z"
+          "delta": "-6,000 payrolls in November",
+          "deltaNote": "November payrolls fell 6,000 against about 90,000 expected; September and October were revised down by a combined 78,000; average hourly earnings up 3% year over year",
+          "trend": "down",
+          "lastUpdated": "2026-12-25",
+          "deltaDetail": {
+            "value": -0.1,
+            "direction": "down",
+            "period": "vs Oct 2026"
+          },
+          "sourceUrl": "https://foxbusiness.com/economy/us-jobs-report-november-2026"
         },
         {
           "id": "us-core-pce",
-          "label": "US PCE Inflation (November 2026)",
-          "value": "3.4% Core / 3.8% Headline (Nov y/y)",
+          "label": "US PCE Inflation (Nov 2026, Year on Year)",
+          "value": "3.8% (core 3.4%)",
           "color": "amber",
           "source": "CNBC, Dec 23 2026 (BEA November PCE; headline 3.7% expected)",
           "contested": false,
           "delta": "Core +0.1pp vs October (3.3%); headline -0.1pp vs October (3.9%, revised)",
-          "deltaNote": "AUG 2026 (Sept 30): Headline 3.4% y/y (+0.3% m/m), core 3.0% y/y (+0.2% m/m), both below consensus of 3.7%/3.3%. October hike odds fell to ~35%. Prior: July headline 3.7%, core 3.3%. JULY 2026 (released Aug 26): Headline PCE 3.7% YoY (+0.2% MoM), 0.1pp above the Dow Jones consensus. Core PCE 3.3% YoY (+0.2% MoM), matching consensus and flat vs June's 3.3% (down from May's cycle-high 3.4%). Personal income +0.4% MoM; spending +0.2% MoM; saving rate 3.0%. Warsh cited these exact 3.7%/4.1% (12mo/6mo) readings in his Aug 28 Jackson Hole keynote as evidence 'underlying trends have [not] meaningfully improved,' noting 54% of the consumption basket is still rising faster than 3% — a key justification for the hawkish tilt that pushed September hike odds to 57%.",
-          "trend": "down",
-          "lastUpdated": "2026-12-24",
+          "deltaNote": "Earlier readings: 3.7% in July (core 3.3%) and 3.4% in August (core 3.0%).",
+          "trend": "up",
+          "lastUpdated": "2026-12-25",
           "deltaDetail": {
             "value": 0.1,
             "direction": "up",
             "period": "since previous reading"
-          }
+          },
+          "sourceUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
         },
         {
           "id": "fed-funds-rate",
           "label": "Fed Funds Rate",
           "value": "4.00–4.25%",
           "color": "blue",
-          "source": "Federal Reserve target range (BIS policy-rate series), 2026-12-15",
+          "source": "Federal Reserve target range (BIS policy-rate series), Dec 23, 2026",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-23",
+          "lastUpdated": "2026-12-25",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
-            "period": "since 2026-10-28"
-          }
+            "period": "since Dec 10, 2026"
+          },
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
         },
         {
           "id": "ecb-deposit-rate",
           "label": "ECB Deposit Facility Rate",
           "value": "2.75%",
           "color": "blue",
-          "source": "ECB deposit facility rate (ECB Data Portal), 2026-12-23",
+          "source": "ECB deposit facility rate (ECB Data Portal), Dec 23, 2026",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-24",
+          "lastUpdated": "2026-12-25",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
-            "period": "since 2026-12-22"
-          }
+            "period": "since Dec 23, 2026"
+          },
+          "sourceUrl": "https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.DFR.LEV"
         },
         {
           "id": "us-10y-treasury-yield",
-          "label": "US 10Y / 30Y Treasury Yield",
-          "value": "5.01% (10Y, Dec 22)",
+          "label": "US 10-Year Treasury Yield",
+          "value": "5.04%",
           "color": "red",
-          "source": "Korea Times, Dec 22 2026 (10Y 5.01% vs 4.98% Dec 19)",
+          "source": "U.S. Department of the Treasury, 2026-12-24",
           "contested": false,
-          "delta": "+3bp vs Dec 19 close (4.98%)",
-          "deltaDetail": {
-            "value": 0.03,
-            "direction": "up",
-            "period": "since Dec 19"
-          },
-          "deltaNote": "SEPT 4-10 ARC: The Sept 4 jobs blowout sent the 10Y back to 4.79%, near its Sept 2 cycle high, as CME hike odds rose to ~58%. Yields kept climbing into the new week: a fourth straight losing session for stocks on Sept 9 came alongside the 10Y touching its highest level since 2023 even after Treasury Secretary Bessent unveiled a $6B bond buyback plan aimed at supporting liquidity. The move culminated Sept 10 when the Aug PPI showed wholesale inflation accelerating to 5.4% YoY (energy +4.2%, diesel +24.1%) on the Gulf conflict's oil shock — the same day Brent topped $105-107/bbl (highest in ~4 months) and diesel hit a record $5.94/gal — sending the 10Y to roughly 4.97%, its firmest level since October 2023. The Sept 11 CPI (core 0.3% MoM, hot) pushed Fed hike odds to ~87%, though yields eased modestly as oil pulled back and stocks rallied. The 30-year's Aug 17 peak of 5.31-5.32% (highest since June 2007) remains the cycle high for that tenor. SEPT 14-16: Monday's postponed Salalah Hormuz talks pushed the 10Y to an intraday ~5.00% (Sept 14); a third losing session for stocks Sept 15 touched an intraday 5.02%, surpassing the 2023 peak to the highest since July 2007, before the Sept 16 FOMC hike itself saw the 10Y ease back below 5% to ~4.95% at the close. SEPT 17-18: The 10Y eased a further ~5bp to ~4.94-4.96% on Sept 17 as oil retreated and stocks rallied, snapping an eight-session rising streak — only to reverse Sept 18 after Iran's Revolutionary Guard struck the Togo-flagged tanker Trend in the Strait of Hormuz and warned unauthorized vessels face 'destruction,' pushing the yield back toward 5% as traders raised bets on a further October Fed hike. National debt concerns (nearing $40T), stubborn above-target inflation, and the unresolved US-Iran Gulf conflict remain the structural floor under long-end yields.",
-          "trend": "up",
-          "lastUpdated": "2026-12-23"
+          "delta": "+0.01 pp since Dec 23, +0.13 pp in 30 days, -0.13 pp in 90 days",
+          "lastUpdated": "2026-12-25",
+          "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
         },
         {
           "id": "us-consumer-confidence",
-          "label": "US Consumer Confidence (CB Index)",
-          "value": "93.1 (May 2026)",
+          "label": "US Consumer Confidence (Conference Board)",
+          "value": "92.2",
           "color": "red",
-          "source": "Conference Board, May 2026 (released May 26, 2026)",
+          "source": "Conference Board (Dec 22, 2026)",
           "contested": false,
-          "delta": "+0.3 from Apr 2026 revised (beat 91.9 forecast; first monthly decline vs revised level)",
-          "deltaNote": "May 2026: CB 93.1 (beat ~91.9 forecast; released May 26) — Present Situation Index 121.2 (down 3.2 pts); Expectations Index 74.4 (16th consecutive month below 80 recession-warning threshold). Two-thirds of consumers cutting spending due to inflation (highest proportion outside official recession). Michigan Final May 44.8 (all-time record low in 70+ year survey history).",
-          "trend": "up",
-          "lastUpdated": "2026-05-26T15:00:00Z"
+          "trend": "down",
+          "lastUpdated": "2026-12-25",
+          "sourceUrl": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/",
+          "deltaDetail": {
+            "value": -10.2,
+            "direction": "down",
+            "period": "since Nov 2026"
+          }
         },
         {
           "id": "michigan-consumer-sentiment",
-          "label": "Michigan Consumer Sentiment (August 2026 Final)",
-          "value": "51.7",
+          "label": "US Consumer Sentiment (University of Michigan)",
+          "value": "56.4",
           "color": "red",
-          "source": "University of Michigan, August 28 2026 (Final Release)",
+          "source": "University of Michigan, final December (Dec 18, 2026)",
           "contested": false,
-          "delta": "+0.7 vs preliminary (51.0); still -6.3% vs July final (55.2)",
-          "deltaNote": "AUG 2026 FINAL (released Aug 28): 51.7, revised up from the 51.0 preliminary but still down 6.3% from July's final 55.2 and roughly 11% below a year ago. Current Economic Conditions fell 5.3% to 51.9; Consumer Expectations fell 7.0% to 51.5. One-year inflation expectations eased to 4.0% (from 4.2% preliminary); long-run expectations held at 3.3% for a third straight month. Sentiment fell across all political groups, sharpest among Republicans, older consumers, and lower/middle-income households. Still well above May 2026's all-time record low of 44.8, but the reading — alongside July retail sales' steepest drop in over a year — underscores the crack in the 'resilient consumer' narrative that Warsh's same-day hawkish Jackson Hole keynote did nothing to ease.",
-          "trend": "down",
-          "lastUpdated": "2026-08-28T14:00:00Z"
+          "trend": "up",
+          "lastUpdated": "2026-12-25",
+          "sourceUrl": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/",
+          "deltaDetail": {
+            "value": 4.9,
+            "direction": "up",
+            "period": "since Nov 2026"
+          }
         },
         {
           "id": "vix-fear-gauge",
-          "label": "S&P 500 / Market Risk Gauge",
-          "value": "S&P 500 at 7,630.34 (Sept 14 close)",
+          "label": "S&P 500 Index",
+          "value": "7,430.93",
           "color": "amber",
-          "source": "AP / Yahoo Finance / CNBC / TheStreet / Federal Reserve; July 23 – September 14, 2026",
+          "source": "AP via The Korea Times (Dec 24, 2026 close)",
           "contested": false,
-          "delta": "-42.46 vs Sept 11 close (7,672.80 → 7,630.34), -0.55%, as the Oman Hormuz talks collapsed and oil/yields resumed their climb into FOMC week",
-          "deltaDetail": {
-            "value": -42.46,
-            "direction": "down",
-            "period": "since Sept 11"
-          },
-          "deltaNote": "SEPT 4-11 ARC: The Sept 4 jobs blowout left the S&P 500 at 7,718.60, within ~1% of its record high. From there, a synchronized rise in oil (Brent toward $105-107 by Sept 10, highest in ~4 months) and Treasury yields (10Y to a fresh ~4.97% cycle high) drove a four-session slide into Sept 10, when the S&P closed around 7,592 (Dow ~52,064, Nasdaq ~26,082), down roughly 0.6% each on the day. The Aug PPI (Sept 10, +5.4% YoY) compounded the pressure. Sept 11 reversed the slide sharply: the Aug CPI's headline (3.4% YoY, 0.4% MoM) matched consensus even though core ran hot, and — combined with oil pulling back from its Sept 10 high — stocks rallied hard: Dow +1.03% to 52,602.74, S&P 500 +1.07% to 7,672.80, Nasdaq +1.23% to 26,403.77. The net effect: CME Fed hike odds for Sept 15-16 surged to ~87%, yet equities read the week as resolving uncertainty rather than raising it, closing essentially flat for the week despite the intraweek volatility. SEPT 14 (MONDAY REOPEN): The Salalah talks meant to set up a temporary Hormuz shipping corridor were postponed at Saudi Arabia's request after a weekend of renewed Houthi attacks on Saudi territory and the seizure of Yemen's Red Sea port of Mokha. Oil jumped over 3% at the open and the 10-year Treasury yield touched an intraday high near 5.00%, its highest since October 2023. Tech shares faced additional pressure after Anthropic CEO Dario Amodei's weekend essay urging AI labs to slow model development reignited AI-safety jitters. Stocks closed only modestly lower — Dow 52,467.90 (-0.20%), S&P 500 7,630.34 (-0.35%), Nasdaq 26,251.76 (-0.31%) — with CME hike odds for Wednesday's FOMC decision holding near 83-87%.",
-          "trend": "down",
-          "lastUpdated": "2026-09-14T19:15:00Z"
-        },
-        {
-          "id": "us-effective-tariff-rate",
-          "label": "US Avg Effective Tariff Rate",
-          "value": "Canada's $27.6B retaliatory tariffs (15-50%) in effect since Sept 8",
-          "color": "red",
-          "source": "USTR / Canada Department of Finance / CNBC / Global Trade Alert; July 24 - September 8, 2026",
-          "contested": true,
-          "contestNote": "Canada's counter-tariffs on roughly $27.6B of US goods took effect at 12:01am Sept 8, tiered at 15%/25%/50% by product (steel, aluminum, furniture, clothing at 50%; dairy, seafood, appliances at 25%; other industrial goods at 15%), largely matching the corresponding US Section 338 rate. This confirms the Aug 25 announcement is now live, not just threatened. The Section 338 tariffs themselves (50% on ~$20B of Canadian autos, alcohol, and dairy) have been in force since Aug 22, after US-Canada trade talks collapsed. Trump's Aug 24 threat of additional 50% tariffs on Canadian autos, auto parts, and steel from Jan 1, 2027 remains outstanding. Separately, the Section 122/Section 301 transition (60 economies, 10-12.5%) that resolved July 24 remains in force; USMCA-qualifying goods stay exempt from Section 301.",
-          "delta": "Announced tariffs (Aug 25) became operative Sept 8 — status moved from threat to enforced two-way trade barrier",
-          "deltaNote": "SEPT 8: Canada's retaliatory tariffs took effect exactly as announced Aug 25, with no last-minute deal reached. Goods already in transit on Sept 8 are exempt.",
+          "delta": "+52.49 points on Dec 24",
           "trend": "up",
-          "lastUpdated": "2026-09-08T04:00:00Z"
+          "lastUpdated": "2026-12-25",
+          "deltaDetail": {
+            "value": 52.49,
+            "direction": "up",
+            "period": "24h"
+          },
+          "sourceUrl": "https://www.koreatimes.co.kr/world/20261225/us-stocks-rise-to-the-finish-of-a-second-straight-winning-week"
         },
         {
           "id": "china-gdp-2025",
-          "label": "China GDP Q2 2026 (actual); August Trade Data Mixed (Sept 8)",
-          "value": "4.3% (Q2 2026)",
+          "label": "China GDP Growth (Q3 2026, Year on Year)",
+          "value": "+4.5%",
           "color": "red",
-          "source": "China NBS (Jul 14 / Aug 17 / Sept 8, 2026) / IMF WEO Jul 2026 / Reuters / CNBC",
+          "source": "National Bureau of Statistics of China (Oct 21, 2026)",
           "contested": true,
-          "contestNote": "Q2 2026 missed forecast (4.3% vs 4.5% expected), down from 5.0% in Q1 — slowest pace in roughly 3.5 years. July activity data (Aug 17) extended the slowdown: industrial output +4.5% YoY (missed forecast); retail sales +0.6% (missed forecast); Jan-Jul fixed-asset investment -6.7%. August trade data (Sept 8) is a mixed signal for the recovery debate: exports jumped 25% YoY to $401.44B (autos +43%, semiconductors +129.8%) on AI-driven global demand, pushing the trade surplus to a record $119.09B, but imports rose only 28.2% YoY versus a ~30% forecast — evidence domestic demand remains soft even as exports do the heavy lifting. Beijing's late-July Politburo pledge of 'targeted stimulus' has yet to translate into major new measures.",
-          "delta": "-0.7pp vs Q1 2026 GDP; August trade surplus widened to a record $119.09B (from $112.5B in July) on export strength, but import growth missed forecast",
-          "deltaNote": "Q1 2026: 5.0% (front-loaded exports). Q2 2026: 4.3% — Iran war demand destruction and property-sector drag materializing as expected. July's across-the-board activity miss (Aug 17) reinforced the structural-slowdown case. Sept 8 trade data shows exports remain the primary growth engine (redirected increasingly to Southeast Asia, Latin America, and Africa to offset US tariffs) while the import miss confirms household demand has not recovered, keeping pressure on Beijing for stronger H2 fiscal support.",
-          "trend": "down",
-          "lastUpdated": "2026-09-08T03:00:00Z"
-        },
-        {
-          "id": "global-policy-uncertainty",
-          "label": "Global Policy Uncertainty / Recession Risk",
-          "value": "Oman-hosted Hormuz talks collapsed (Sept 14); oil above $108",
-          "color": "red",
-          "source": "Federal Reserve / BLS / CME FedWatch / China NBS / Canada Dept. of Finance / UKMTO / Oman MOFA / Al Jazeera; July 17 – September 14, 2026",
-          "contested": false,
-          "delta": "SEPT 14 ARC: The Salalah meeting meant to set up a temporary Hormuz shipping corridor was postponed at Saudi Arabia's request after fresh Houthi attacks and the seizure of Yemen's Red Sea port of Mokha; oil jumped over 3% and the 10Y touched ~5.00% intraday, its highest since October 2023, two days before the Sept 15-16 FOMC, where hike odds remain ~83-87%.",
-          "deltaNote": "SEPT 13 RECESSION RISK SNAPSHOT: The week's three risk channels (trade, inflation/Fed, oil/yields — see Sept 11 snapshot) carried into the weekend largely unresolved. DIPLOMACY VS. VIOLENCE: The BRICS summit in New Delhi produced the highest-level UAE-Iran contact since Abu Dhabi's August trade suspension (Sept 12), plus a bloc-wide declaration calling for protected energy flows through Hormuz, and Iran signaled a shared shipping-route deal with Oman was near signing — the most concrete de-escalation signal in weeks. That was undercut within a day: an unclaimed strike killed one crew member on a vessel near Qeshm/Hengam Island (Sept 13), with strait shipping now running roughly 90% below its pre-conflict baseline. OIL: WTI had pulled back to $100.05 (-2.4%) and Brent to ~$104.60 on Sept 11 as the VIX plunged 11.2% to 15.84, but the Sept 13 attack reopens the case for a fresh leg higher when futures resume Monday, just as the Fed enters its blackout-adjacent final stretch before Sept 15-16. NET: with cash equities and Treasuries closed over the weekend, the dominant channel into the FOMC decision is now the Gulf itself rather than incremental US data — recession-risk estimates stay elevated on the same 'no landing' logic (above-trend growth signals plus above-target, oil-driven inflation) flagged since June. SEPT 14 (MONDAY REOPEN): Futures markets confirmed the weekend's tilt toward renewed disruption rather than de-escalation. Houthi forces seized Yemen's Red Sea port of Mokha and struck Saudi territory again over the weekend, prompting Saudi Arabia to request the postponement of Monday's Salalah meeting (Iran, Iraq, GCC states minus Bahrain) that was meant to establish a temporary Hormuz shipping corridor — Oman's foreign minister Badr Albusaidi framed the delay as being 'in the interests of consensus.' Brent rose to $108.23 (+3.46%) and WTI to $103.20 (+3.15%) at the open; the 10-year Treasury yield touched an intraday high near 5.00%, its highest since October 2023, before easing. Equities closed only modestly lower (S&P 500 -0.35%), with tech shares under additional pressure from a weekend essay by Anthropic CEO Dario Amodei urging AI labs to slow model development. CME hike odds for the Sept 15-16 FOMC held near 83-87% — the oil/diplomacy channel and the rate-decision channel are now converging on the same 48-hour window.",
-          "trend": "down",
-          "lastUpdated": "2026-09-14T19:15:00Z"
+          "trend": "up",
+          "lastUpdated": "2026-12-25",
+          "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/202610/t20261021_1965671.html",
+          "deltaDetail": {
+            "value": 0.2,
+            "direction": "up",
+            "period": "vs Q2 2026"
+          }
         },
         {
           "id": "boj-policy-rate",
@@ -786,12 +853,32 @@
           "source": "Bank of Japan decision via Al Jazeera, 2026-12-18",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-21",
+          "lastUpdated": "2026-12-25",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
-            "period": "since 2026-12-18"
-          }
+            "period": "since Dec 21, 2026"
+          },
+          "sourceUrl": "https://aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"
+        },
+        {
+          "id": "us-gdp-q4-2025",
+          "label": "US GDP Q4 2025",
+          "value": "+0.5%",
+          "color": "amber",
+          "source": "BEA, Apr 30, 2026",
+          "contested": false,
+          "delta": "-3.9pp",
+          "deltaNote": "vs Q3 2025 (+4.4%); Q1 2026 advance now shows rebound to +2.0% (Apr 30, 2026)",
+          "trend": "down",
+          "lastUpdated": "2026-12-25",
+          "static": true,
+          "deltaDetail": {
+            "value": -3.9,
+            "direction": "down",
+            "period": "vs Q3 2025"
+          },
+          "sourceUrl": "https://www.bea.gov/news/2026/gdp-advance-estimate-1st-quarter-2026"
         }
       ]
     },
@@ -800,38 +887,47 @@
         {
           "id": "sheinbaum-urges-supreme-court-austerity-dec-17",
           "date": "2026-12-17",
+          "when": "Dec 17, 2026",
           "title": "Sheinbaum tells new Supreme Court justices to live in 'justa medianía'",
           "type": "political",
           "typeId": "politics",
           "detail": "At her December 17, 2026 morning conference, Sheinbaum said the new Supreme Court justices must behave with austerity and not seek a return to the previous Court's privileges, saying they 'ganan muy bien' and should live in the 'justa medianía'. Her remarks followed eight of nine justices rejecting Chief Justice Hugo Aguilar Ortiz's proposal of 30,000 pesos a month in public funds for meals; she said using public money for that is not correct.",
+          "confidence": "high",
           "sources": [
             {
               "name": "Expansión Política",
               "tier": 2,
               "url": "https://politica.expansion.mx/presidencia/2026/12/17/sheinbaum-ministros-de-la-corte-austeridad",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "sheinbaum-disapproves-morena-supreme-court-presidency-reform-dec-11",
           "date": "2026-12-11",
+          "when": "Dec 11, 2026",
           "title": "Sheinbaum disapproves of Morena reform on Supreme Court presidency",
           "type": "political",
           "typeId": "politics",
           "detail": "El Financiero reported on 11 December 2026 that President Claudia Sheinbaum disapproved of a reform proposed by Morena on the presidency of Mexico's Supreme Court.",
+          "status": "unverified",
+          "confidence": "low",
+          "confidenceReason": "Only an aggregator link (tier 4) could be cited; the original El Financiero article could not be opened to confirm date and wording. The source is a Google News link that could not be resolved to the original El Financiero article, so the wording rests on the feed summary and the details of the reform are not confirmed.",
           "sources": [
             {
               "name": "El Financiero (via Google News)",
-              "tier": 4,
+              "tier": 2,
               "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWFRvSjcwNUFmNC1MU3k5NERRZWp6aEx5c2tLb2tEbEtSWTlJdDVEMi1NMVdJZkwwT3VJdUQxUk9GNDVmSC1lMGl3RWNkLXpxTlVOVXBKVjU2Z2xCZmpWYm5jQlQ1TGhsVTkzcks3Q3lVRHU5cldxRkpXWmV2VV9URnpmQlcwMzBGUG81VWNEbUxPcG9EUUpBWGM2NWNUTE9ZMERyQ0wzZ3lQaFRTdnB6NzlnUHBSeVBjZkhIMHZBOHQ5SEdJMlpDYnZTcl9yTzRHZXFJ?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "sheinbaum-xi-meeting-shenzhen-nov17-2026",
           "date": "2026-11-17",
+          "when": "Nov 17, 2026",
           "title": "Sheinbaum meets Xi Jinping in Shenzhen, calls it a 'new era' for Mexico-China ties",
           "type": "political",
           "typeId": "politics",
@@ -841,41 +937,47 @@
               "name": "Mexico News Daily",
               "tier": 2,
               "url": "https://mexiconewsdaily.com/politics/sheinbaum-xi-meet-shenzhen-mexico-china-relations/",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             },
             {
               "name": "Chinese Embassy in the US (official readout)",
               "tier": 1,
               "url": "https://us.china-embassy.gov.cn/eng/zgyw/202611/t20261117_12061358.htm",
-              "pole": "eastern"
+              "pole": "eastern",
+              "linked": true
             }
           ]
         },
         {
           "id": "sheinbaum-lands-shenzhen-apec-nov16-2026",
           "date": "2026-11-16",
+          "when": "Nov 16, 2026",
           "title": "Sheinbaum lands in Shenzhen on a commercial flight for the APEC summit",
           "type": "political",
           "typeId": "politics",
-          "detail": "Sheinbaum arrived in Shenzhen on Nov 16 at about 11:30 local time after leaving Mexico City on Nov 14 and flying from Tijuana on a China Southern commercial flight. Her first event was a meeting with Mexicans living in China. Her delegation includes Ebrard, González, Kershenobich, Bárcena and Ruiz. On Nov 17 she was scheduled to address the APEC Business Advisory Council on Plan México and to meet Xi Jinping and Canada's Mark Carney. She plans to return by Nov 20. No outcome of the Xi meeting had been reported when this entry was written.",
+          "detail": "Sheinbaum arrived in Shenzhen on Nov 16 at about 11:30 local time after leaving Mexico City on Nov 14 and flying from Tijuana on a China Southern commercial flight. Her first event was a meeting with Mexicans living in China. Her delegation includes Ebrard, González, Kershenobich, Bárcena and Ruiz. On Nov 17 she was scheduled to address the APEC Business Advisory Council on Plan México and to meet Xi Jinping and Canada's Mark Carney. She plans to return by Nov 20.",
           "sources": [
             {
               "name": "Mexico News Daily",
               "tier": 2,
               "url": "https://mexiconewsdaily.com/news/apec-summit-sheinbaum-meets-mexicans-china/",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             },
             {
               "name": "teleSUR",
               "tier": 2,
               "url": "https://www.telesurtv.net/presidenta-mexico-llega-shenzhen-china-participar-cumbre-apec/",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             }
           ]
         },
         {
           "id": "mananera-nov5-2026-apec-xi-meeting",
           "date": "2026-11-05",
+          "when": "Nov 5, 2026",
           "title": "Sheinbaum confirms APEC trip to China and a bilateral meeting with Xi; Trump meeting uncertain",
           "type": "political",
           "typeId": "politics",
@@ -885,19 +987,22 @@
               "name": "Mexico News Daily",
               "tier": 2,
               "url": "https://mexiconewsdaily.com/politics/sheinbaum-ice-immigration-raids-us-midterms-latino-votes-november-5-mananera/",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             },
             {
               "name": "Por Esto",
               "tier": 2,
               "url": "https://www.poresto.com/mexico/2026/11/5/presidenta-mexico-viajara-china-noviembre-confirma-reunion-xi-jinping-busca-encuentro-trump.html",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             }
           ]
         },
         {
           "id": "banxico-surprise-cut-6-25-nov5-2026",
           "date": "2026-11-05",
+          "when": "Nov 5, 2026",
           "title": "Banxico unexpectedly cuts policy rate 25bp to 6.25% on a split 3-2 vote",
           "type": "economic",
           "typeId": "economy.finance",
@@ -907,25 +1012,29 @@
               "name": "Mexico News Daily",
               "tier": 2,
               "url": "https://mexiconewsdaily.com/business/bucking-expectations-banxico-lowers-interest-rate-despite-some-inflation-concerns/",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             },
             {
               "name": "Por Esto",
               "tier": 2,
               "url": "https://www.poresto.com/mexico/2026/11/5/banxico-sorprende-baja-tasa-interes-mexico-preve-mantenerla-periodo-prolongado.amp.html",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             },
             {
               "name": "N+",
               "tier": 2,
               "url": "https://www.nmas.com.mx/economia/banxico-reduce-tasa-de-interes-la-coloca-en-625/",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             }
           ]
         },
         {
           "id": "mananera-oct30-2026-electoral-contracts",
           "date": "2026-10-30",
+          "when": "Oct 30, 2026",
           "title": "Sheinbaum flags two-firm concentration of electoral material contracts, says 2027 vote not at risk",
           "type": "political",
           "typeId": "politics",
@@ -935,19 +1044,22 @@
               "name": "Excélsior",
               "tier": 2,
               "url": "https://www.excelsior.com.mx/nacional/mananera-sheinbaum-hoy-temas-conferencia-30-octubre-2026",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             },
             {
               "name": "UnoTV",
               "tier": 2,
               "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-30-de-octubre-de-2026/",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             }
           ]
         },
         {
           "id": "mananera-oct28-2026-guadalajara-water",
           "date": "2026-10-28",
+          "when": "Oct 28, 2026",
           "title": "Sheinbaum and Jalisco governor announce Guadalajara water aqueducts",
           "type": "political",
           "typeId": "politics",
@@ -957,19 +1069,22 @@
               "name": "UnoTV",
               "tier": 2,
               "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-28-de-octubre-de-2026/",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             },
             {
               "name": "Excélsior",
               "tier": 2,
               "url": "https://www.excelsior.com.mx/nacional/mananera-sheinbaum-vivo-temas-conferencia-hoy-28-octubre-2026",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             }
           ]
         },
         {
           "id": "jauregui-treason-charge-oct21-2026",
           "date": "2026-10-21",
+          "when": "Oct 21, 2026",
           "title": "Ex-Prosecutor Charged With Treason in Mexico Over US Drug Raid",
           "type": "political",
           "typeId": "politics",
@@ -979,13 +1094,15 @@
               "name": "BBC News",
               "tier": 2,
               "url": "https://www.bbc.co.uk/news/articles/ckx2qpw4rjd7o",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "mananera-oct21-2026-jalisco-water-gas",
           "date": "2026-10-21",
+          "when": "Oct 21, 2026",
           "title": "Sheinbaum: federal funds for Jalisco water works; no deal to buy more US gas",
           "type": "political",
           "typeId": "politics",
@@ -995,61 +1112,15 @@
               "name": "Infobae",
               "tier": 2,
               "url": "https://www.infobae.com/mexico/2026/10/21/la-mananera-de-la-presidenta-claudia-sheinbaum-hoy-miercoles-21-de-octubre/",
-              "pole": "international"
+              "pole": "international",
+              "linked": true
             },
             {
               "name": "UnoTV",
               "tier": 2,
               "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-21-de-octubre-de-2026/",
-              "pole": "international"
-            }
-          ]
-        },
-        {
-          "id": "mananera-oct19-2026-trump-pemex-jauregui",
-          "date": "2026-10-19",
-          "title": "Sheinbaum Says She Refused Trump Request on Pemex Assets; Ex-Chihuahua Prosecutor Detained",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 19 conference Sheinbaum said Trump told her organized crime governs Mexico, which she disputed, and that she rejected a proposal to hand over Pemex assets because the law prohibits it. Ex-Chihuahua prosecutor César Jáuregui was detained on a state warrant and the FGR opened a treason probe tied to CIA agents in Mexico. Becas Bienestar reached 19.6 million beneficiaries (136.9 billion pesos in 2026); INEGI reported manufacturing up 4.1% in August; authorities removed about 1,800 pages tied to forced recruitment. A Mexican national died in ICE detention and the SRE will file a complaint.",
-          "sources": [
-            {
-              "name": "UnoTV",
-              "tier": 2,
-              "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-19-de-octubre-de-2026/",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "mananera-oct16-2026-trudy-casa-tlalpan",
-          "date": "2026-10-16",
-          "title": "Sheinbaum Hands Ex-Durazo Estate to Education Project, Warns of Hurricane Trudy",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 16 conference the SMN said Hurricane Trudy is Category 3 and strengthening, expected near Colima and Jalisco early Sunday. INDEP is transferring the 6-hectare Casa Tlalpan, once held by Arturo Durazo, for a Rosario Castellanos university campus (4,800 places from March 2027) and a technical high school for 1,200 students; investment about 150 million pesos. Bienestar will assist Ensenada and San Quintín after Rachel damaged at least 1,500 homes. Sheinbaum said she will attend APEC in China for two days, and that a Sonora gas liquefaction plant is suspended by an amparo.",
-          "sources": [
-            {
-              "name": "UnoTV",
-              "tier": 2,
-              "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-16-de-octubre-de-2026/",
-              "pole": "western"
-            }
-          ]
-        },
-        {
-          "id": "mananera-oct15-2026-tourism-morelos-jalisco-imss",
-          "date": "2026-10-15",
-          "title": "Sheinbaum Touts 1.4% H1 GDP Growth and Tourism Data, Orders Probe of CDMX Police at Oct 2 March",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 15 conference Sheinbaum said GDP grew 1.4% in the first half, citing construction and AI-driven electronics demand, and that talks with the US remain good despite tariffs because most exports fall under USMCA. Tourism data: 32.7 million international tourists Jan-Aug (+3.9%). The non-resident fee will be 75 pesos, half the initial proposal. She called for investigating CDMX police over alleged abuses at the Oct 2 march, said the CNDH is investigating the repression of Jalisco protesters, discussed a security plan for Cuautla, Morelos after the mayor's arrest, and asked IMSS to improve its wage offer to health workers.",
-          "sources": [
-            {
-              "name": "UnoTV",
-              "tier": 2,
-              "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-15-de-octubre-de-2026/",
-              "pole": "western"
+              "pole": "international",
+              "linked": true
             }
           ]
         }
@@ -1060,80 +1131,76 @@
         {
           "id": "us-extends-tariff-refunds-small-importers",
           "date": "2026-12-18",
-          "title": "US government to extend Trump tariff refunds to small importers, Al Jazeera reports",
+          "when": "Dec 18, 2026",
+          "title": "US agrees to open tariff refunds to smaller importers that never sued",
           "type": "economic",
           "typeId": "economy.finance",
-          "detail": "The US government will extend refunds of Trump-era tariffs to small importers, Al Jazeera reported on 18 December 2026, as seen through a Google News aggregator listing.",
+          "detail": "The US government agreed in a court filing on December 18 to open its tariff refund system to smaller importers that had been left out, including those that never sued, Al Jazeera reported. It has 60 days to update the system. The smaller firms could recover as much as $30 billion. The Supreme Court ruled the tariffs illegal in February, and Judge Richard Eaton oversees the refund litigation.",
           "sources": [
             {
-              "name": "Google News (Al Jazeera item)",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western"
+              "name": "Al Jazeera",
+              "tier": 2,
+              "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers",
+              "pole": "middle_eastern",
+              "linked": true
             }
           ]
         },
         {
           "id": "us-colombia-trade-deal-eases-tariffs",
           "date": "2026-12-17",
+          "when": "Dec 17, 2026",
           "title": "US and Colombia agree trade deal easing tariffs on key Colombian exports",
           "type": "economic",
           "typeId": "economy.finance",
           "detail": "The US and Colombia agreed a trade deal easing tariffs on key Colombian exports, according to a Reuters post on Bluesky on 17 December 2026 headlined 'US, Colombia tie up trade deal easing tariffs on key exports'. Which exports, the new tariff rates and the effective date were not confirmed: the linked Reuters article (reut.rs/4gaE1Dm) was not read.",
+          "confidenceReason": "Only source is a social-media post (tier 4); the Reuters article itself was not opened. Needs a tier 1-2 article URL.",
           "sources": [
             {
-              "name": "Reuters (Bluesky post)",
+              "name": "Reuters",
               "tier": 2,
-              "url": "https://bsky.app/profile/reuters.com/post/3n4tngp65gx2f",
-              "pole": "western"
+              "url": "https://www.reuters.com/business/autos-transportation/us-colombia-tie-up-trade-deal-easing-tariffs-key-exports-2026-12-16/",
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "trump-to-lam-sign-trade-agreement-g20-miami-dec-14",
           "date": "2026-12-14",
+          "when": "Dec 14, 2026",
           "title": "Trump and Vietnam's To Lam sign trade agreement on sidelines of G20 in Miami",
           "type": "economic",
           "typeId": "economy.finance",
           "detail": "President Trump and Vietnamese President To Lam signed a trade agreement on the sidelines of the G20 summit in Miami on 14 December 2026, according to a Reuters post on Bluesky. It follows the 13 December report that Vietnam would cut tariffs on US industrial goods to zero.",
+          "confidenceReason": "Only a social media post (tier 4) relaying Reuters; the Reuters article was not opened and no second independent source exists. The post text could not be retrieved, so the terms are not confirmed.",
           "sources": [
             {
-              "name": "Reuters (Bluesky post)",
+              "name": "Reuters",
               "tier": 2,
-              "url": "https://bsky.app/profile/reuters.com/post/3n4ntmcej222g",
-              "pole": "western"
+              "url": "https://www.reuters.com/live/g20-summit-live-trump-hosts-world-leaders-miami-talks-trade-ai-ukraine-2026-12-14/",
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
           "id": "trump-announces-india-us-trade-deal-ahead-modi-meeting-dec-14",
           "date": "2026-12-14",
+          "when": "Dec 14, 2026",
           "title": "Trump announces India-US trade deal ahead of meeting with Modi",
           "type": "economic",
           "typeId": "economy.finance",
           "detail": "Donald Trump announced an India-US trade deal on 14 December 2026, ahead of a meeting with Indian Prime Minister Narendra Modi, the Indian Express reported.",
+          "status": "unverified",
+          "confidenceReason": "Single tier 2 source whose article could not be fetched to confirm content; no second independent outlet. The article could not be opened, so the deal's terms, tariff levels and timing are not confirmed.",
           "sources": [
             {
               "name": "The Indian Express",
               "tier": 2,
               "url": "https://indianexpress.com/article/india/donald-trump-announces-india-us-trade-deal-narendra-modi-meeting-11005739/",
-              "pole": "eastern"
-            }
-          ]
-        },
-        {
-          "id": "vietnam-to-cut-tariffs-us-industrial-goods-zero-dec-13",
-          "date": "2026-12-13",
-          "title": "US trade chief says Vietnam will cut tariffs on US industrial goods to zero",
-          "type": "economic",
-          "typeId": "economy.finance",
-          "detail": "The US trade chief said Vietnam will cut tariffs on US industrial goods to zero, according to a Reuters post on Bluesky on 13 December 2026.",
-          "sources": [
-            {
-              "name": "Reuters (Bluesky post)",
-              "tier": 2,
-              "url": "https://bsky.app/profile/reuters.com/post/3n4ks5apn5k2b",
-              "pole": "western"
+              "pole": "eastern",
+              "linked": true
             }
           ]
         }
@@ -1144,6 +1211,7 @@
         {
           "id": "ustr-section-301-forced-labor-tariff-mexico-2026-07-23",
           "date": "2026-07-23",
+          "when": "Jul 23, 2026",
           "title": "US Imposes New 10% Section 301 Tariff on Mexico Over Forced-Labor Import Enforcement Gaps",
           "type": "economic",
           "typeId": "economy.finance",
@@ -1153,41 +1221,47 @@
               "name": "Office of the United States Trade Representative",
               "tier": 1,
               "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ustr-takes-action-forced-labor-section-301-investigations",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             },
             {
               "name": "TIME",
               "tier": 2,
               "url": "https://time.com/article/2026/07/24/trump-tariffs-forced-labor-explainer/",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             },
             {
               "name": "Holland & Knight",
               "tier": 3,
               "url": "https://www.hklaw.com/en/insights/publications/2026/07/and-the-tariff-beat-goes-on",
-              "pole": "western"
+              "pole": "western",
+              "linked": true
             }
           ]
         },
         {
-          "id": "trump-30pct-tariff-threat-mexico-2026-07-12",
-          "date": "2026-07-12",
-          "title": "Trump Threatens 30% Reciprocal Tariff on Mexico Starting August 1",
+          "id": "banxico-holds-rate-6point5-2026-06-25",
+          "date": "2026-06-25",
+          "when": "Jun 25, 2026",
+          "title": "Banxico Holds Benchmark Rate at 6.5% in Unanimous Vote, Signals End of Easing Cycle",
           "type": "economic",
           "typeId": "economy.finance",
-          "detail": "President Trump announced that reciprocal tariffs on Mexican goods would rise to 30% effective August 1, 2026, escalating pressure during the ongoing USMCA joint review process. The threat came roughly two weeks after the US declined to renew USMCA on its current 16-year terms at the July 1 joint review, and as bilateral negotiating rounds on automotive rules of origin, steel, and aluminum continued. As of mid-July, USMCA-qualifying goods (an estimated 89% of Mexico-US trade) continued to enter under the existing 0% preferential rate, with the 30% threat aimed at non-qualifying goods and intended as leverage ahead of the next negotiating round scheduled for the week of July 20.",
+          "detail": "The Bank of Mexico's governing board unanimously voted to hold its benchmark interest rate at 6.5% at its June 25, 2026 meeting, confirming the two-year easing cycle that began in March 2024 has concluded. Headline inflation continued to ease, falling from 4.45% in April to 3.55% by mid-June, within Banxico's target tolerance range. Policymakers signaled they will likely keep the rate at this level going forward, citing upside risks from trade disruptions tied to the ongoing USMCA review, geopolitical tensions, persistent core inflation, and possible peso depreciation.",
           "sources": [
             {
-              "name": "Tax Foundation",
-              "tier": 3,
-              "url": "https://taxfoundation.org/research/all/federal/trump-tariffs-trade-war/",
-              "pole": "western"
+              "name": "Mexico News Daily",
+              "tier": 2,
+              "url": "https://mexiconewsdaily.com/news/mexicos-central-bank-holds-interest-rate-a6-50-while-inflation-continues-decline/",
+              "pole": "western",
+              "linked": true
             },
             {
-              "name": "Baker Botts Trump Tariff Tracker",
-              "tier": 3,
-              "url": "https://ourtake.bakerbotts.com/post/102n7tq/trump-tariff-tracker-july-2-2026",
-              "pole": "western"
+              "name": "Bloomberg",
+              "tier": 2,
+              "url": "https://www.bloomberg.com/news/articles/2026-06-25/mexico-holds-key-interest-rate-at-6-5-after-two-years-of-cuts",
+              "pole": "western",
+              "linked": true
             }
           ]
         }
