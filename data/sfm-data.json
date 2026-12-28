@@ -1,13 +1,13 @@
 {
-  "ultima_actualizacion": "2026-12-25",
+  "ultima_actualizacion": "2026-12-28",
   "fuentes": {
     "tipo_cambio": "Banxico SIE SF43718 - Tipo de cambio FIX",
     "tasa_objetivo": "Banxico SIE SF61745 - Tasa objetivo",
     "inflacion": "Banxico SIE SP1 (INPC general) · SP74625 (subyacente) · SP74627 (no subyacente)"
   },
   "tipo_cambio": {
-    "actual": "19.8510",
-    "fecha": "2026-12-24",
+    "actual": "19.9152",
+    "fecha": "2026-12-28",
     "historico_mensual": [
       {
         "mes": "1994-01",
@@ -1591,7 +1591,7 @@
       },
       {
         "mes": "2026-12",
-        "valor": 19.851
+        "valor": 19.9152
       }
     ]
   },
@@ -1600,7 +1600,7 @@
     "fecha": "2026-11-06",
     "historico": [
       {
-        "fecha": "2024-12-25",
+        "fecha": "2024-12-28",
         "valor": 10.0
       },
       {
@@ -2745,10 +2745,6 @@
       "fecha": "2026-12-18",
       "historico": [
         {
-          "fecha": "2025-12-26",
-          "valor": 252129.6
-        },
-        {
           "fecha": "2026-01-02",
           "valor": 251827.6
         },
@@ -2955,17 +2951,9 @@
       ]
     },
     "tiie_fondeo": {
-      "actual": 6.6051,
-      "fecha": "2026-12-24",
+      "actual": 6.5348,
+      "fecha": "2026-12-28",
       "historico": [
-        {
-          "fecha": "2024-12-26",
-          "valor": 10.237
-        },
-        {
-          "fecha": "2024-12-27",
-          "valor": 10.2422
-        },
         {
           "fecha": "2024-12-30",
           "valor": 10.2429
@@ -4277,6 +4265,10 @@
         {
           "fecha": "2026-12-24",
           "valor": 6.6051
+        },
+        {
+          "fecha": "2026-12-28",
+          "valor": 6.5348
         }
       ]
     },
@@ -4703,8 +4695,8 @@
       ]
     },
     "udis": {
-      "actual": 8.988807,
-      "fecha": "2026-12-25"
+      "actual": 9.005926,
+      "fecha": "2026-12-28"
     },
     "salario_minimo": {
       "actual": 315.04,
