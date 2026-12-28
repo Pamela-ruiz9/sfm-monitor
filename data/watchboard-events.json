@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:31:06Z",
+  "updated": "2026-12-28T23:36:34Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
@@ -761,7 +761,7 @@
           "source": "ECB deposit facility rate (ECB Data Portal), Dec 23, 2026",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-25",
+          "lastUpdated": "2026-12-28",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
@@ -1080,49 +1080,6 @@
               "linked": true
             }
           ]
-        },
-        {
-          "id": "jauregui-treason-charge-oct21-2026",
-          "date": "2026-10-21",
-          "when": "Oct 21, 2026",
-          "title": "Ex-Prosecutor Charged With Treason in Mexico Over US Drug Raid",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "BBC reported on Oct 21, 2026 that a former prosecutor has been charged with treason in Mexico in connection with a US drug raid. This follows the Oct 19 detention of ex-Chihuahua prosecutor César Jáuregui and the FGR treason probe tied to CIA agents in Mexico.",
-          "sources": [
-            {
-              "name": "BBC News",
-              "tier": 2,
-              "url": "https://www.bbc.co.uk/news/articles/ckx2qpw4rjd7o",
-              "pole": "western",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "mananera-oct21-2026-jalisco-water-gas",
-          "date": "2026-10-21",
-          "when": "Oct 21, 2026",
-          "title": "Sheinbaum: federal funds for Jalisco water works; no deal to buy more US gas",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 21 conference Sheinbaum said the federal government will contribute to water projects in Jalisco after meeting Conagua's director, seeking funding that avoids new debt. She said there is no agreement or commitment to buy more natural gas from the US, an idea raised in the context of the trade deficit. Coverage also noted Pemex debt reduction and the fiscal huachicol crackdown.",
-          "sources": [
-            {
-              "name": "Infobae",
-              "tier": 2,
-              "url": "https://www.infobae.com/mexico/2026/10/21/la-mananera-de-la-presidenta-claudia-sheinbaum-hoy-miercoles-21-de-octubre/",
-              "pole": "international",
-              "linked": true
-            },
-            {
-              "name": "UnoTV",
-              "tier": 2,
-              "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-21-de-octubre-de-2026/",
-              "pole": "international",
-              "linked": true
-            }
-          ]
         }
       ]
     },
@@ -1161,45 +1118,6 @@
               "tier": 2,
               "url": "https://www.reuters.com/business/autos-transportation/us-colombia-tie-up-trade-deal-easing-tariffs-key-exports-2026-12-16/",
               "pole": "western",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "trump-to-lam-sign-trade-agreement-g20-miami-dec-14",
-          "date": "2026-12-14",
-          "when": "Dec 14, 2026",
-          "title": "Trump and Vietnam's To Lam sign trade agreement on sidelines of G20 in Miami",
-          "type": "economic",
-          "typeId": "economy.finance",
-          "detail": "President Trump and Vietnamese President To Lam signed a trade agreement on the sidelines of the G20 summit in Miami on 14 December 2026, according to a Reuters post on Bluesky. It follows the 13 December report that Vietnam would cut tariffs on US industrial goods to zero.",
-          "confidenceReason": "Only a social media post (tier 4) relaying Reuters; the Reuters article was not opened and no second independent source exists. The post text could not be retrieved, so the terms are not confirmed.",
-          "sources": [
-            {
-              "name": "Reuters",
-              "tier": 2,
-              "url": "https://www.reuters.com/live/g20-summit-live-trump-hosts-world-leaders-miami-talks-trade-ai-ukraine-2026-12-14/",
-              "pole": "western",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "trump-announces-india-us-trade-deal-ahead-modi-meeting-dec-14",
-          "date": "2026-12-14",
-          "when": "Dec 14, 2026",
-          "title": "Trump announces India-US trade deal ahead of meeting with Modi",
-          "type": "economic",
-          "typeId": "economy.finance",
-          "detail": "Donald Trump announced an India-US trade deal on 14 December 2026, ahead of a meeting with Indian Prime Minister Narendra Modi, the Indian Express reported.",
-          "status": "unverified",
-          "confidenceReason": "Single tier 2 source whose article could not be fetched to confirm content; no second independent outlet. The article could not be opened, so the deal's terms, tariff levels and timing are not confirmed.",
-          "sources": [
-            {
-              "name": "The Indian Express",
-              "tier": 2,
-              "url": "https://indianexpress.com/article/india/donald-trump-announces-india-us-trade-deal-narendra-modi-meeting-11005739/",
-              "pole": "eastern",
               "linked": true
             }
           ]
