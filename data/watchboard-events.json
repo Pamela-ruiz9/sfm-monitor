@@ -1,8 +1,135 @@
 {
-  "updated": "2026-12-28T23:36:34Z",
+  "updated": "2026-12-29T21:01:05Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
+        {
+          "id": "us-10y-yield-rises-january-hike-bets-dec-29",
+          "date": "2026-12-29",
+          "when": "Dec 29, 2026",
+          "title": "US 10-year yield rises to 5.06% as traders expect a January rate hike",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "The 10-year US Treasury yield rose 3 basis points to 5.06% during trading on Tuesday, Dec 29, and Nasdaq 100 futures slipped 0.2%. Markets expect the Federal Reserve to raise rates by a quarter point in January and at least twice more after that, Bloomberg reported.",
+          "confidence": "medium",
+          "confidenceReason": "Read on a tier-3 republication of a Bloomberg report; intraday figures.",
+          "sources": [
+            {
+              "name": "Swissinfo (Bloomberg)",
+              "tier": 3,
+              "url": "https://www.swissinfo.ch/eng/treasuries-fall,-stocks-waver-as-crude-oil-rises:-markets-wrap/92608019",
+              "pole": "western",
+              "publishedAt": "2026-12-29T13:26:49Z",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "wall-street-slips-chips-cuba-strike-dec-28",
+          "date": "2026-12-28",
+          "when": "Dec 28, 2026",
+          "title": "Wall Street slips as chip stocks fall and the US strike on Cuba weighs",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "On Monday, Dec 28, the S&P 500 fell 0.16% to 7,418.97, the Nasdaq Composite 0.38% to 25,090.63 and the Dow 57.23 points to 50,481.92. Chip stocks such as Micron and Qualcomm fell, and the US strike on Cuba also weighed on sentiment, CNBC reported. Brent crude settled 0.7% lower.",
+          "confidence": "high",
+          "sources": [
+            {
+              "name": "CNBC",
+              "tier": 2,
+              "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+              "pole": "western",
+              "publishedAt": "2026-12-27T23:06:38Z",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "us-municipal-bonds-worst-december-since-1981-dec-28",
+          "date": "2026-12-28",
+          "when": "Dec 28, 2026",
+          "title": "US municipal bonds are having their worst December since 1981",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "The Bloomberg Municipal Bond Index has lost about 2.2% this month, against about 0.3% or less for Treasuries and corporate bonds. Investors have pulled about $4 billion from municipal bond funds. Bloomberg cites year-end tax selling, record supply and a hawkish Federal Reserve.",
+          "confidence": "high",
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "tier": 2,
+              "url": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
+              "pole": "western",
+              "linked": true
+            },
+            {
+              "name": "Yahoo Finance (Bloomberg)",
+              "tier": 4,
+              "url": "https://finance.yahoo.com/markets/stocks/articles/worst-december-since-1981-hits-181339556.html",
+              "pole": "western",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "texas-manufacturing-index-turns-negative-dec-28",
+          "date": "2026-12-28",
+          "when": "Dec 28, 2026",
+          "title": "Texas factory business index turns negative in December as output speeds up",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "The Federal Reserve Bank of Dallas general business activity index for Texas manufacturing fell to -1.9 in December from 6.8 in November, data released on Dec 28 showed. The production index rose to 20.2 from 4.4, and the raw materials price index to 45.8 from 41.7.",
+          "confidence": "high",
+          "confidenceReason": "Single source: the Dallas Fed's own survey release.",
+          "sources": [
+            {
+              "name": "Federal Reserve Bank of Dallas",
+              "tier": 3,
+              "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
+              "pole": "western",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "trump-calls-fed-most-dangerous-enemy-dec-27",
+          "date": "2026-12-27",
+          "when": "Dec 27, 2026",
+          "title": "Trump calls the Federal Reserve a more dangerous enemy than China or Russia",
+          "type": "statement",
+          "typeId": "diplomacy.statement",
+          "detail": "In a social media post on Sunday, Dec 27, President Donald Trump demanded lower interest rates and called the Federal Reserve the country's \"biggest and most dangerous enemy\", above China or Russia. The Fed declined to comment. It raised its rate to 4.00–4.25% earlier in December, citing inflation above its 2% target.",
+          "confidence": "high",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "tier": 2,
+              "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia",
+              "pole": "middle_eastern",
+              "publishedAt": "2026-12-28T03:55:21Z",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "china-industrial-profit-growth-slows-november-dec-27",
+          "date": "2026-12-27",
+          "when": "Dec 27, 2026",
+          "title": "China's industrial profit growth slows to 4.9% in November",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "Profits at China's industrial firms rose 4.9% from a year earlier in November, down from 20.1% in October, data released on Dec 27 showed. January to November profits were up 14.8% at 7.45 trillion yuan. Over that period electronics makers' profits rose 103.1% and automakers' fell 28.5%, Reuters reported.",
+          "confidence": "high",
+          "sources": [
+            {
+              "name": "Reuters (via Free Malaysia Today)",
+              "tier": 2,
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november",
+              "pole": "western",
+              "publishedAt": "2026-12-27T02:49:37Z",
+              "linked": true
+            }
+          ]
+        },
         {
           "id": "tokyo-core-inflation-3-1-percent-dec-25",
           "date": "2026-12-25",
@@ -529,143 +656,6 @@
               "linked": true
             }
           ]
-        },
-        {
-          "id": "soft-ppi-eases-fed-50bp-bets-2026-11-13",
-          "date": "2026-11-13",
-          "when": "Nov 13, 2026",
-          "title": "Softer PPI Eases 50bp Fed Hike Bets; Market Prices ~88% Odds of 25bp in December",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "A softer-than-expected US PPI pulled front-end Treasury yields lower and steepened the curve, after Waller's 50bp-hike signal and the hot October CPI earlier in the week. Pricing before the release implied roughly 88% odds of a 25bp December hike versus 12% for 50bp. Bank of America expects 25bp hikes in December, January and March. Retail sales and FOMC minutes are the next key releases.",
-          "sources": [
-            {
-              "name": "Newsquawk",
-              "tier": 2,
-              "url": "https://www.newsquawk.com/headlines/treasury-wrap-t-note-futures-z6-settle-8--ticks-lower-at-105-06",
-              "pole": "western",
-              "linked": true
-            },
-            {
-              "name": "Newsquawk",
-              "tier": 2,
-              "url": "https://www.newsquawk.com/headlines/market-analysis-fixed-bearish-and-at-fresh-wtd-lows-into-us-ppi",
-              "pole": "western",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "hot-october-cpi-yields-5pct-2026-11-10",
-          "date": "2026-11-10",
-          "when": "Nov 10, 2026",
-          "title": "Hotter October CPI Sends 10-Year Yield Back Toward 5%, Stocks Slide",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "US consumer prices rose 0.4% in October versus a 0.3% forecast, with core CPI up 0.3% against 0.2% expected. Treasury yields jumped, with the 10-year reclaiming the 5% mark during the session and stocks falling, reversing part of Monday's rebound. The data reinforced expectations of a Fed rate hike in December.",
-          "sources": [
-            {
-              "name": "MarketWatch (via Morningstar)",
-              "tier": 2,
-              "url": "https://www.morningstar.com/news/marketwatch/20261110148/stocks-fall-as-the-10-year-treasury-yield-nears-5-mark",
-              "pole": "western",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "us-stocks-rebound-ai-rout-2026-11-09",
-          "date": "2026-11-09",
-          "when": "Nov 9, 2026",
-          "title": "Wall Street Rallies After Last Week's AI Rout as Oil Slides; Nvidia Falls",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "The S&P 500 rose about 1.9% to ~7,517 in morning trade Nov 9, clawing back part of the prior week's AI/semiconductor sell-off as oil prices swung lower. Nvidia bucked the rally, gapping ~8% lower after its board opened an independent investigation into CEO Jensen Huang. Markets are also watching a CPI release that analysts expect to be cooler but probably not enough to stop a December Fed hike.",
-          "sources": [
-            {
-              "name": "Associated Press (via Star Advertiser)",
-              "tier": 2,
-              "url": "https://www.staradvertiser.com/2026/11/09/breaking-news/wall-street-rallies-after-last-weeks-ai-rout-nvidia-falls/",
-              "pole": "western",
-              "linked": true
-            },
-            {
-              "name": "TradingNews",
-              "tier": 3,
-              "url": "https://www.tradingnews.com/news/sp500-hirts-7517-nasdaq-jumps-578-points-dow-climbs-to-52139",
-              "pole": "western",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "us-october-jobs-2026-11-06",
-          "date": "2026-11-06",
-          "when": "Nov 6, 2026",
-          "title": "October Payrolls Beat at +165K, Unemployment 4.1%; Fed December Hike Odds Firm",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "BLS October payrolls rose 165,000 versus ~65-70K expected; September revised to +60K. Unemployment edged down to 4.1% and wages rose 0.4% m/m. The data strengthened expectations of a December Fed hike. Stocks rebounded partially (S&P +0.7%, Nasdaq +1.6%) but remained on track for the worst week since June.",
-          "status": "unverified",
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "tier": 4,
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-6-dow-sp-500-nasdaq-jobs-report-earnings-135953863.html",
-              "pole": "western",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "ai-chip-selloff-2026-11-05",
-          "date": "2026-11-05",
-          "when": "Nov 5, 2026",
-          "title": "Wall Street Plunges: S&P 500 -4.4%, Nasdaq -5.5% in Worst Day Since April 2025",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "A sharp AI and semiconductor sell-off hit US equities. The Dow fell 1,833 points (3.44%), the S&P 500 4.36% and the Nasdaq 5.52%, entering correction territory. The Philadelphia Semiconductor Index fell over 12% and Nvidia about 9%. Investors cited fears that Democratic midterm wins could bring restrictions on data center buildout and AI spending.",
-          "sources": [
-            {
-              "name": "Fox Business",
-              "tier": 2,
-              "url": "https://foxbusiness.com/markets/stocks-nov-5-2026",
-              "pole": "western",
-              "linked": true
-            },
-            {
-              "name": "Yahoo Finance",
-              "tier": 4,
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-6-dow-sp-500-nasdaq-jobs-report-earnings-135953863.html",
-              "pole": "western",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "us-q3-gdp-advance-pce-2026-10-29",
-          "date": "2026-10-29",
-          "when": "Oct 29, 2026",
-          "title": "US Q3 GDP Advance Estimate Beats at +3.4%; September PCE Inflation Hits 3.6%",
-          "type": "economic",
-          "typeId": "economy.finance",
-          "detail": "BEA's advance estimate put Q3 2026 real GDP growth at 3.4% annualized, up from 2.2% in Q2 and above the ~3.2% forecast. The quarterly PCE price index rose 2.1% (core 2.5%), down from 5.0% and 3.3% in Q2. September monthly data showed headline PCE +0.5% m/m and 3.6% y/y, core +0.3% m/m and 3.1% y/y, keeping a December Fed hike in focus after the Oct 28 hold.",
-          "sources": [
-            {
-              "name": "BEA",
-              "tier": 1,
-              "url": "https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026",
-              "pole": "western",
-              "linked": true
-            },
-            {
-              "name": "Kitco",
-              "tier": 3,
-              "url": "https://www.kitco.com/news/article/2026-10-29/spot-gold-4025oz-us-gdp-growth-rises-34-q3-core-pce-rises-25",
-              "pole": "western",
-              "linked": true
-            }
-          ]
         }
       ],
       "kpis": [
@@ -679,7 +669,7 @@
           "delta": "+0.9pp vs advance estimate (+3.4%)",
           "deltaNote": "NOV 25: Q3 second estimate revised up to +4.3% annualized from +3.4% advance, on investment (software) and goods spending; Q2 +2.2%. Third estimate on Dec 23 left growth at +4.3% (CNBC).",
           "trend": "up",
-          "lastUpdated": "2026-12-25",
+          "lastUpdated": "2026-12-29",
           "deltaDetail": {
             "value": 0.9,
             "direction": "up",
@@ -698,7 +688,7 @@
           "delta": "-0.2pp",
           "deltaNote": "From the January 2026 forecast of 3.3%",
           "trend": "down",
-          "lastUpdated": "2026-12-25",
+          "lastUpdated": "2026-12-29",
           "sourceUrl": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026"
         },
         {
@@ -711,7 +701,7 @@
           "delta": "-6,000 payrolls in November",
           "deltaNote": "November payrolls fell 6,000 against about 90,000 expected; September and October were revised down by a combined 78,000; average hourly earnings up 3% year over year",
           "trend": "down",
-          "lastUpdated": "2026-12-25",
+          "lastUpdated": "2026-12-29",
           "deltaDetail": {
             "value": -0.1,
             "direction": "down",
@@ -729,7 +719,7 @@
           "delta": "Core +0.1pp vs October (3.3%); headline -0.1pp vs October (3.9%, revised)",
           "deltaNote": "Earlier readings: 3.7% in July (core 3.3%) and 3.4% in August (core 3.0%).",
           "trend": "up",
-          "lastUpdated": "2026-12-25",
+          "lastUpdated": "2026-12-29",
           "deltaDetail": {
             "value": 0.1,
             "direction": "up",
@@ -745,7 +735,7 @@
           "source": "Federal Reserve target range (BIS policy-rate series), Dec 23, 2026",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-25",
+          "lastUpdated": "2026-12-29",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
@@ -761,7 +751,7 @@
           "source": "ECB deposit facility rate (ECB Data Portal), Dec 23, 2026",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-28",
+          "lastUpdated": "2026-12-29",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
@@ -777,7 +767,7 @@
           "source": "U.S. Department of the Treasury, 2026-12-24",
           "contested": false,
           "delta": "+0.01 pp since Dec 23, +0.13 pp in 30 days, -0.13 pp in 90 days",
-          "lastUpdated": "2026-12-25",
+          "lastUpdated": "2026-12-29",
           "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
         },
         {
@@ -788,7 +778,7 @@
           "source": "Conference Board (Dec 22, 2026)",
           "contested": false,
           "trend": "down",
-          "lastUpdated": "2026-12-25",
+          "lastUpdated": "2026-12-29",
           "sourceUrl": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/",
           "deltaDetail": {
             "value": -10.2,
@@ -804,7 +794,7 @@
           "source": "University of Michigan, final December (Dec 18, 2026)",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-25",
+          "lastUpdated": "2026-12-29",
           "sourceUrl": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/",
           "deltaDetail": {
             "value": 4.9,
@@ -815,19 +805,19 @@
         {
           "id": "vix-fear-gauge",
           "label": "S&P 500 Index",
-          "value": "7,430.93",
+          "value": "7,418.97",
           "color": "amber",
-          "source": "AP via The Korea Times (Dec 24, 2026 close)",
+          "source": "CNBC (Dec 28, 2026 close)",
           "contested": false,
-          "delta": "+52.49 points on Dec 24",
-          "trend": "up",
-          "lastUpdated": "2026-12-25",
+          "delta": "-11.96 points on Dec 28",
+          "trend": "down",
+          "lastUpdated": "2026-12-29",
           "deltaDetail": {
-            "value": 52.49,
-            "direction": "up",
+            "value": -11.96,
+            "direction": "down",
             "period": "24h"
           },
-          "sourceUrl": "https://www.koreatimes.co.kr/world/20261225/us-stocks-rise-to-the-finish-of-a-second-straight-winning-week"
+          "sourceUrl": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
         },
         {
           "id": "china-gdp-2025",
@@ -837,7 +827,7 @@
           "source": "National Bureau of Statistics of China (Oct 21, 2026)",
           "contested": true,
           "trend": "up",
-          "lastUpdated": "2026-12-25",
+          "lastUpdated": "2026-12-29",
           "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/202610/t20261021_1965671.html",
           "deltaDetail": {
             "value": 0.2,
@@ -853,7 +843,7 @@
           "source": "Bank of Japan decision via Al Jazeera, 2026-12-18",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-25",
+          "lastUpdated": "2026-12-29",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
@@ -1051,31 +1041,6 @@
               "name": "UnoTV",
               "tier": 2,
               "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-30-de-octubre-de-2026/",
-              "pole": "international",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "mananera-oct28-2026-guadalajara-water",
-          "date": "2026-10-28",
-          "when": "Oct 28, 2026",
-          "title": "Sheinbaum and Jalisco governor announce Guadalajara water aqueducts",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 28 conference, with Jalisco governor Pablo Lemus present, Sheinbaum discussed water supply and quality for the Guadalajara metro area. UnoTV reported two planned aqueducts (Chapala-Guadalajara and Calderón-San Gaspar) and a follow-up commission; investment figures differed between outlets.",
-          "sources": [
-            {
-              "name": "UnoTV",
-              "tier": 2,
-              "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-28-de-octubre-de-2026/",
-              "pole": "international",
-              "linked": true
-            },
-            {
-              "name": "Excélsior",
-              "tier": 2,
-              "url": "https://www.excelsior.com.mx/nacional/mananera-sheinbaum-vivo-temas-conferencia-hoy-28-octubre-2026",
               "pole": "international",
               "linked": true
             }
