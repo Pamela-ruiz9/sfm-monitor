@@ -1,8 +1,34 @@
 {
-  "updated": "2026-12-29T21:01:05Z",
+  "updated": "2026-12-30T23:40:17Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
+        {
+          "id": "fed-december-minutes-more-rate-hikes-dec-30",
+          "date": "2026-12-30",
+          "when": "Dec 30, 2026",
+          "title": "Fed minutes show a solid majority of officials saw a need for more rate hikes in 2027",
+          "type": "policy",
+          "typeId": "politics.policy",
+          "detail": "Minutes of the Dec 8–9 meeting, released Dec 30, say almost all participants judged further increases would likely be appropriate under their baseline outlooks. All supported the quarter-point rise to 4.00–4.25%. A couple said increases larger than a quarter point could become appropriate. Most said progress toward 2% inflation had stalled. Reuters reports that officials expected the economy to grow and saw policy as not yet tight enough to weigh on demand.",
+          "confidence": "high",
+          "sources": [
+            {
+              "name": "Federal Reserve Board",
+              "tier": 1,
+              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+              "pole": "western",
+              "linked": true
+            },
+            {
+              "name": "Reuters",
+              "tier": 2,
+              "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+              "pole": "western",
+              "linked": true
+            }
+          ]
+        },
         {
           "id": "us-10y-yield-rises-january-hike-bets-dec-29",
           "date": "2026-12-29",
@@ -631,31 +657,6 @@
               "linked": true
             }
           ]
-        },
-        {
-          "id": "stocks-slide-retail-sales-musalem-four-hikes-2026-11-17",
-          "date": "2026-11-17",
-          "when": "Nov 17, 2026",
-          "title": "Dow Falls 849 Points as Musalem Flags Up to Four More Hikes; 10-Year Holds Near 5.1%",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "The Dow fell 848.75 points (1.64%) to 50,759 and the S&P 500 lost 1.03% to 7,340, its lowest close since late July, with the VIX up as much as 21% to 27.7. October retail sales rose 0.2% (in line), with the ex-autos-and-gas measure +0.6% vs 0.4% expected; import prices rose 1.1% vs 0.7% expected. St. Louis Fed President Musalem said as many as four more hikes may be needed before spring 2027. CME FedWatch priced about 95% odds of a 25bp December hike; the 10-year yield sat near 5.11% and the 2-year near 4.81%. Goldman raised its Q4 GDP forecast to 2.4%. FOMC minutes are due Wednesday.",
-          "sources": [
-            {
-              "name": "CNBC",
-              "tier": 2,
-              "url": "https://www.cnbc.com/2026/11/16/stock-market-today-live-updates.html",
-              "pole": "western",
-              "linked": true
-            },
-            {
-              "name": "CNBC",
-              "tier": 2,
-              "url": "https://www.cnbc.com/2026/11/17/treasury-yields-bonds-inflation.html",
-              "pole": "western",
-              "linked": true
-            }
-          ]
         }
       ],
       "kpis": [
@@ -751,7 +752,7 @@
           "source": "ECB deposit facility rate (ECB Data Portal), Dec 23, 2026",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-29",
+          "lastUpdated": "2026-12-30",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
@@ -762,13 +763,13 @@
         {
           "id": "us-10y-treasury-yield",
           "label": "US 10-Year Treasury Yield",
-          "value": "5.04%",
+          "value": "5.07%",
           "color": "red",
-          "source": "U.S. Department of the Treasury, 2026-12-24",
+          "source": "U.S. Department of the Treasury, 2026-12-29",
           "contested": false,
-          "delta": "+0.01 pp since Dec 23, +0.13 pp in 30 days, -0.13 pp in 90 days",
-          "lastUpdated": "2026-12-29",
-          "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+          "delta": "+0.03 pp since Dec 28, +0.13 pp in 30 days, -0.17 pp in 90 days",
+          "lastUpdated": "2026-12-30",
+          "sourceUrl": null
         },
         {
           "id": "us-consumer-confidence",
@@ -984,63 +985,6 @@
               "name": "Por Esto",
               "tier": 2,
               "url": "https://www.poresto.com/mexico/2026/11/5/presidenta-mexico-viajara-china-noviembre-confirma-reunion-xi-jinping-busca-encuentro-trump.html",
-              "pole": "international",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "banxico-surprise-cut-6-25-nov5-2026",
-          "date": "2026-11-05",
-          "when": "Nov 5, 2026",
-          "title": "Banxico unexpectedly cuts policy rate 25bp to 6.25% on a split 3-2 vote",
-          "type": "economic",
-          "typeId": "economy.finance",
-          "detail": "Banxico's Governing Board cut its benchmark rate from 6.50% to 6.25% on Nov 5, defying consensus for a hold. Jonathan Heath and Galia Borja dissented. The bank called it a one-time adjustment, signalled the rate could be held for an extended period, and raised its Q4 headline inflation forecast to 3.7%.",
-          "sources": [
-            {
-              "name": "Mexico News Daily",
-              "tier": 2,
-              "url": "https://mexiconewsdaily.com/business/bucking-expectations-banxico-lowers-interest-rate-despite-some-inflation-concerns/",
-              "pole": "international",
-              "linked": true
-            },
-            {
-              "name": "Por Esto",
-              "tier": 2,
-              "url": "https://www.poresto.com/mexico/2026/11/5/banxico-sorprende-baja-tasa-interes-mexico-preve-mantenerla-periodo-prolongado.amp.html",
-              "pole": "international",
-              "linked": true
-            },
-            {
-              "name": "N+",
-              "tier": 2,
-              "url": "https://www.nmas.com.mx/economia/banxico-reduce-tasa-de-interes-la-coloca-en-625/",
-              "pole": "international",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "mananera-oct30-2026-electoral-contracts",
-          "date": "2026-10-30",
-          "when": "Oct 30, 2026",
-          "title": "Sheinbaum flags two-firm concentration of electoral material contracts, says 2027 vote not at risk",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Oct 30 conference Sheinbaum said two companies have held INE and state electoral-body (OPLE) material contracts for over two decades, and ruled out that the probe endangers the 2027 elections. She also confirmed she will attend a Bellas Artes tribute to Cuauhtémoc Cárdenas, and the conference was announced as suspended on Nov 2 for Day of the Dead (resuming Nov 3).",
-          "sources": [
-            {
-              "name": "Excélsior",
-              "tier": 2,
-              "url": "https://www.excelsior.com.mx/nacional/mananera-sheinbaum-hoy-temas-conferencia-30-octubre-2026",
-              "pole": "international",
-              "linked": true
-            },
-            {
-              "name": "UnoTV",
-              "tier": 2,
-              "url": "https://www.unotv.com/nacional/la-mananera-de-claudia-sheinbaum-30-de-octubre-de-2026/",
               "pole": "international",
               "linked": true
             }
