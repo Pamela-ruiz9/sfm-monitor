@@ -1,19 +1,38 @@
 {
-  "updated": "2026-12-31T20:45:40Z",
+  "updated": "2027-01-01T21:06:55Z",
   "trackers": {
     "global-recession-risk": {
       "events": [
         {
+          "id": "new-us-tariffs-copper-furniture-canada-vehicles-jan-1",
+          "date": "2027-01-01",
+          "when": "Jan 1, 2027",
+          "title": "New US tariffs on copper, furniture and Canadian vehicles take effect",
+          "type": "trade",
+          "typeId": "economy.trade",
+          "detail": "On Friday, Jan 1, tariffs on kitchen cabinets and bathroom vanities doubled to 50%, and upholstered wooden furniture went to 30%. A 15% duty on refined copper, announced on Dec 30, began. The rate on Canadian cars, trucks and auto parts rose from 25% to 35%. An extra 100% tariff on most anthracite coal follows on Jan 11. The EU, UK, Japan and South Korea are spared the highest rates, Al Jazeera reported.",
+          "confidence": "high",
+          "eventUrl": "https://watchboard.dev/global-recession-risk/events/2027-01-01-new-us-tariffs-copper-furniture-canada-vehicles-jan-1/",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "tier": 2,
+              "url": "https://aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us",
+              "pole": "middle_eastern",
+              "publishedAt": "2027-01-01T13:22:14Z",
+              "linked": true
+            }
+          ]
+        },
+        {
           "id": "china-factory-activity-contracts-third-month-dec-31",
           "date": "2026-12-31",
           "when": "Dec 31, 2026",
-          "title": "China's factory activity contracts for a third month, official survey shows",
+          "title": "China's official factory index reads 49.5, a third month of contraction",
           "type": "economic",
           "typeId": "economy.finance",
-          "detail": "Conditions at China's factories worsened again in December, according to an official purchasing managers' index (PMI) survey released on Thursday, Dec 31. Sluggish consumer demand weighed on manufacturing and dampened business sentiment, Reuters reported.",
-          "status": "unverified",
-          "confidence": "medium",
-          "confidenceReason": "Based on the Reuters post and its link summary; the full article could not be opened and the index reading is not given in the text read.",
+          "detail": "The official manufacturing purchasing managers' index (PMI) edged up to 49.5 in December from 49.4, matching a Reuters poll, data released on Thursday, Dec 31, showed. Readings below 50 mean contraction. Large manufacturers reached 50.8, but medium-sized firms stood at 48.1 and small ones at 47.0. New orders declined, which the National Bureau of Statistics said showed slightly weaker demand. Reuters reported that sluggish consumer demand weighed on factories.",
+          "confidence": "high",
           "eventUrl": "https://watchboard.dev/global-recession-risk/events/2026-12-31-china-factory-activity-contracts-third-month-dec-31/",
           "sources": [
             {
@@ -21,6 +40,132 @@
               "tier": 2,
               "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/",
               "pole": "western",
+              "linked": true
+            },
+            {
+              "name": "CNBC",
+              "tier": 2,
+              "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+              "pole": "western",
+              "publishedAt": "2026-12-31T01:38:29Z",
+              "linked": true
+            },
+            {
+              "name": "StockAnalysis",
+              "tier": 3,
+              "url": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/",
+              "pole": "western",
+              "publishedAt": "2026-12-31T09:50:05Z",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "traders-expect-three-fed-hikes-by-june-dec-31",
+          "date": "2026-12-31",
+          "when": "Dec 31, 2026",
+          "title": "Traders bet on three Fed rate hikes in the first half of 2027",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "Futures on Thursday, Dec 31, pointed to quarter-point Federal Reserve rate increases in January and March, with a third in June increasingly likely, Reuters reported. They fell after oil jumped about 7% that day. A year earlier, futures had signaled rate cuts for 2026, before US and Israeli strikes on Iran in late February pushed up energy prices. Nearly all Fed policymakers had projected at least two more increases in 2027.",
+          "status": "unverified",
+          "confidence": "medium",
+          "confidenceReason": "Both pages carry the same Reuters reporting (the full text was read on a tier-3 republication); no second news organisation confirms the market pricing.",
+          "eventUrl": "https://watchboard.dev/global-recession-risk/events/2026-12-31-traders-expect-three-fed-hikes-by-june-dec-31/",
+          "sources": [
+            {
+              "name": "Reuters",
+              "tier": 2,
+              "url": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/",
+              "pole": "western",
+              "linked": true
+            },
+            {
+              "name": "Reuters (via KELO)",
+              "tier": 3,
+              "url": "https://kelo.com/2026/12/31/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise/",
+              "pole": "western",
+              "publishedAt": "2026-12-31T18:23:16Z",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "us-10y-yield-ends-2026-at-5-2-percent-dec-31",
+          "date": "2026-12-31",
+          "when": "Dec 31, 2026",
+          "title": "US 10-year Treasury yield ends 2026 at 5.2%, highest year-end level since 1999",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "The 10-year yield rose more than 14 basis points on Thursday, Dec 31, to its highest since mid-October, CNBC and NBC News reported. Brent crude closed up 7.1%, back above $90 a barrel, and oil gained more than 40% over the year. Higher yields and expectations of further Federal Reserve rate hikes in 2027 weighed on stocks.",
+          "confidence": "high",
+          "eventUrl": "https://watchboard.dev/global-recession-risk/events/2026-12-31-us-10y-yield-ends-2026-at-5-2-percent-dec-31/",
+          "sources": [
+            {
+              "name": "NBC News",
+              "tier": 2,
+              "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+              "pole": "western",
+              "publishedAt": "2026-12-31T21:36:31Z",
+              "linked": true
+            },
+            {
+              "name": "CNBC",
+              "tier": 2,
+              "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+              "pole": "western",
+              "publishedAt": "2026-12-30T23:02:53Z",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "wall-street-ends-2026-sp500-up-6-percent-dec-31",
+          "date": "2026-12-31",
+          "when": "Dec 31, 2026",
+          "title": "S&P 500 ends 2026 up 6.1% after falling 0.9% on the final day",
+          "type": "market",
+          "typeId": "economy.finance",
+          "detail": "The S&P 500 closed at 7,265.61 on Thursday, Dec 31. The Nasdaq Composite fell about 1% to 24,493.17 and the Dow 441.73 points to 49,520.78. For the year, the Nasdaq gained 5.4% and the Dow 3%. A New York Times report that the White House was weighing new major strikes on Iran lifted oil and pressured stocks, CNBC reported.",
+          "confidence": "high",
+          "eventUrl": "https://watchboard.dev/global-recession-risk/events/2026-12-31-wall-street-ends-2026-sp500-up-6-percent-dec-31/",
+          "sources": [
+            {
+              "name": "CNBC",
+              "tier": 2,
+              "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+              "pole": "western",
+              "publishedAt": "2026-12-30T23:02:53Z",
+              "linked": true
+            },
+            {
+              "name": "NBC News",
+              "tier": 2,
+              "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+              "pole": "western",
+              "publishedAt": "2026-12-31T21:36:31Z",
+              "linked": true
+            }
+          ]
+        },
+        {
+          "id": "us-jobless-claims-188000-christmas-week-dec-31",
+          "date": "2026-12-31",
+          "when": "Dec 31, 2026",
+          "title": "US jobless claims edge up to 188,000 in Christmas week",
+          "type": "economic",
+          "typeId": "economy.finance",
+          "detail": "New claims for unemployment benefits rose by 6,000 in the week ended Dec 26, below the 190,000 economists expected, data released on Dec 31 showed. Roughly 15 states had stopped or limited new filings after cyberattacks on their portals. A Jefferies economist said the outages likely explain much of the drop to the lowest level since 1969. Continuing claims were 1.637 million in the week ended Dec 19, Reuters reported.",
+          "confidence": "high",
+          "confidenceReason": "Read on a tier-3 republication of a Reuters report.",
+          "eventUrl": "https://watchboard.dev/global-recession-risk/events/2026-12-31-us-jobless-claims-188000-christmas-week-dec-31/",
+          "sources": [
+            {
+              "name": "Reuters (via WHBL)",
+              "tier": 3,
+              "url": "https://whbl.com/2026/12/31/us-weekly-jobless-claims-edged-up-last-week/",
+              "pole": "western",
+              "publishedAt": "2026-12-31T14:09:24Z",
               "linked": true
             }
           ]
@@ -556,133 +701,6 @@
               "linked": true
             }
           ]
-        },
-        {
-          "id": "us-stocks-plunge-inflation-rate-fears-dec-10-2026",
-          "date": "2026-12-10",
-          "when": "Dec 10, 2026",
-          "title": "US stocks plunge on inflation and rising-rate concerns, CBS News reports",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "US stocks fell sharply on Dec 10, 2026 amid concerns over inflation and rising interest rates, according to a CBS News report surfaced through Google News.",
-          "status": "unverified",
-          "confidenceReason": "Only an aggregator link (Google News, tier 4) could be reached; the original CBS News article did not resolve, so no tier 1-2 source or second independent outlet confirms the figures. The original article could not be opened, so index levels, the size of the move and the exact drivers are not confirmed here.",
-          "eventUrl": "https://watchboard.dev/global-recession-risk/events/2026-12-10-us-stocks-plunge-inflation-rate-fears-dec-10-2026/",
-          "sources": [
-            {
-              "name": "CBS News (via Google News)",
-              "tier": 2,
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWhINmJERzNFd1hjd0M0dUUxNWZLb1VXZXdja2c0bWJMY2VZRk9lZFNFa2p6U19BTFM1VnZmTG5FUmxyc0MwaWcxeDJfaEVvV3VVYms0cUw1VFNmVlExTWxoUU9qRmREX3Q2Z3lwSk5mR3RyYzh3R0FIUW11akJJYVpkLUp2TTgzUko5bkdQR2ZrdXFwVGlYN0N2QkR1aWFo?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "fed-raises-rates-warsh-signals-more-hikes-dec-2026",
-          "date": "2026-12-09",
-          "when": "Dec 9, 2026",
-          "title": "Fed raises interest rates and signals more hikes ahead; Warsh says inflation is too high",
-          "type": "policy",
-          "typeId": "politics.policy",
-          "detail": "The US Federal Reserve raised interest rates and signalled further hikes ahead, with Chair Kevin Warsh saying inflation remains too high, according to a Japan Times report published Dec 10.",
-          "status": "unverified",
-          "confidenceReason": "Article body could not be fetched (HTTP 402), so the decision date, rate size and details rest on the triage summary alone; no Fed statement (tier 1) or second outlet cited yet. The report page could not be opened in full (HTTP 402), so the size of the move, vote split and projections are not yet confirmed here.",
-          "eventUrl": "https://watchboard.dev/global-recession-risk/events/2026-12-09-fed-raises-rates-warsh-signals-more-hikes-dec-2026/",
-          "sources": [
-            {
-              "name": "The Japan Times",
-              "tier": 2,
-              "url": "https://www.japantimes.co.jp/business/2026/12/10/economy/fed-rate-hikes-warsh-inflation/",
-              "pole": "eastern",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "us-stocks-sink-hot-inflation-tariffs-chip-rout-2026-11-25",
-          "date": "2026-11-25",
-          "when": "Nov 25, 2026",
-          "title": "Wall Street Sinks on Hot Inflation Data and New Trump Tariffs as Chip Rout Continues",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "Wall Street fell on Nov 25 after hotter-than-expected October inflation data and newly announced US tariffs, extending the chip/AI selloff. Reports put the Nasdaq down roughly 3.5% and the S&P 500 about 2% intraday, with Nvidia off as much as 9% before narrowing losses; closing figures differ between outlets and are unverified. Core PCE reportedly rose to 3.3% vs 3.2% expected, and futures priced a December Fed hike as near-certain.",
-          "eventUrl": "https://watchboard.dev/global-recession-risk/events/2026-11-25-us-stocks-sink-hot-inflation-tariffs-chip-rout-2026-11-25/",
-          "sources": [
-            {
-              "name": "Google News (aggregated headline)",
-              "tier": 4,
-              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUEhyLTdac1NBTVdPT1QyLUJKck4wUUJkNjlXQWFHTG1peDJyeDRqNklFSkVpek9JbmEyQ0gya1R6dGZicmpfbkFIS1BjR3lDeGhFMmpIYU90ajhxZ2lwYW5sLW93TmdZcXR3Q2p3akUxc1JBRVRmbEpVQW5LM3pDaXhNZWx6a0txT19rUTQ3R2xVejJWQkh0TzdSRmlOY0lDa05oNklJOE1fVV9CY1FuRXJMNHJrVG8zQzdTX0pjYmNwanNhd0VJcTVkRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-              "pole": "western",
-              "linked": true
-            },
-            {
-              "name": "Fast Company",
-              "tier": 2,
-              "url": "https://www.fastcompany.com/91649141/tariffs-inflation-stock-tumble-ai-selloff",
-              "pole": "western",
-              "linked": true
-            },
-            {
-              "name": "Blockonomi",
-              "tier": 4,
-              "url": "https://blockonomi.com/stock-market-today-nasdaq-slides-3-5-as-inflation-tariffs-and-chip-losses-hit/",
-              "pole": "western",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "global-selloff-hk-19-month-low-2026-11-23",
-          "date": "2026-11-23",
-          "when": "Nov 23, 2026",
-          "title": "AI Selloff Spreads to Asia: Hong Kong Stocks Hit 19-Month Low, Oil Falls on Weak Sentiment",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "The global market selloff deepened on Nov 23 as the AI-led rout spread to Asia: Hong Kong stocks plunged to a 19-month low, and oil prices fell as weak sentiment weighed on crude, with Gulf attacks limiting losses.",
-          "eventUrl": "https://watchboard.dev/global-recession-risk/events/2026-11-23-global-selloff-hk-19-month-low-2026-11-23/",
-          "sources": [
-            {
-              "name": "Times of India",
-              "tier": 2,
-              "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-fall-as-global-market-selloff-weighs-on-sentiment-gulf-attacks-limit-losses/articleshow/136088018.cms",
-              "pole": "eastern",
-              "linked": true
-            },
-            {
-              "name": "South China Morning Post",
-              "tier": 2,
-              "url": "https://www.scmp.com/business/markets/article/3375424/new-19-month-low-hong-kong-stocks-plunge-ai-sell-spreads-asia",
-              "pole": "eastern",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "stocks-correction-nasdaq-erases-gains-yields-fall-2026-11-20",
-          "date": "2026-11-20",
-          "when": "Nov 20, 2026",
-          "title": "S&P 500 and Dow Enter Correction, Nasdaq Erases 2026 Gain as AI Selloff Sends Yields Sharply Lower",
-          "type": "market",
-          "typeId": "economy.finance",
-          "detail": "The S&P 500 and Dow each closed about 10% below recent highs, and the Nasdaq Composite turned negative for the year, as investors took profits in AI stocks after the Anthropic IPO and worried about the AI investment wave. Treasuries rallied on safe-haven demand: the 10-year fell 12bp to 4.932%, the 2-year fell over 14bp to 4.634% and the 30-year fell over 8bp to 5.316%. Despite the growth scare, CME FedWatch still priced about a 92% chance of a 25bp December hike, and Philadelphia Fed's Paulson said further tightening lies ahead. University of Michigan sentiment rose to 51.5 in November from 48.0.",
-          "eventUrl": "https://watchboard.dev/global-recession-risk/events/2026-11-20-stocks-correction-nasdaq-erases-gains-yields-fall-2026-11-20/",
-          "sources": [
-            {
-              "name": "CNBC",
-              "tier": 2,
-              "url": "https://www.cnbc.com/2026/11/20/treasury-yields-bonds-inflation.html",
-              "pole": "western",
-              "linked": true
-            },
-            {
-              "name": "NBC News",
-              "tier": 2,
-              "url": "https://nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
-              "pole": "western",
-              "linked": true
-            }
-          ]
         }
       ],
       "kpis": [
@@ -696,7 +714,7 @@
           "delta": "+0.9pp vs advance estimate (+3.4%)",
           "deltaNote": "NOV 25: Q3 second estimate revised up to +4.3% annualized from +3.4% advance, on investment (software) and goods spending; Q2 +2.2%. Third estimate on Dec 23 left growth at +4.3% (CNBC).",
           "trend": "up",
-          "lastUpdated": "2026-12-29",
+          "lastUpdated": "2027-01-01",
           "deltaDetail": {
             "value": 0.9,
             "direction": "up",
@@ -716,7 +734,7 @@
           "delta": "-0.2pp",
           "deltaNote": "From the January 2026 forecast of 3.3%",
           "trend": "down",
-          "lastUpdated": "2026-12-29",
+          "lastUpdated": "2027-01-01",
           "sourceUrl": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
           "dataDate": "2026-10"
         },
@@ -730,7 +748,7 @@
           "delta": "-6,000 payrolls in November",
           "deltaNote": "November payrolls fell 6,000 against about 90,000 expected; September and October were revised down by a combined 78,000; average hourly earnings up 3% year over year",
           "trend": "down",
-          "lastUpdated": "2026-12-29",
+          "lastUpdated": "2027-01-01",
           "deltaDetail": {
             "value": -0.1,
             "direction": "down",
@@ -766,7 +784,7 @@
           "source": "Federal Reserve target range (BIS policy-rate series), Dec 23, 2026",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-29",
+          "lastUpdated": "2027-01-01",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
@@ -783,7 +801,7 @@
           "source": "ECB deposit facility rate (ECB Data Portal), Dec 23, 2026",
           "contested": false,
           "trend": "up",
-          "lastUpdated": "2026-12-31",
+          "lastUpdated": "2027-01-01",
           "deltaDetail": {
             "value": 0.25,
             "direction": "up",
@@ -795,14 +813,20 @@
         {
           "id": "us-10y-treasury-yield",
           "label": "US 10-Year Treasury Yield",
-          "value": "5.06%",
+          "value": "5.2%",
           "color": "red",
-          "source": "U.S. Department of the Treasury, 2026-12-30",
+          "source": "NBC News, Dec 31, 2026 (year-end level)",
           "contested": false,
-          "delta": "-0.01 pp since Dec 29, +0.13 pp in 30 days, -0.18 pp in 90 days",
-          "lastUpdated": "2026-12-30",
-          "sourceUrl": null,
-          "dataDate": "2026-12-30"
+          "delta": "+0.14 pp on Dec 31",
+          "lastUpdated": "2027-01-01",
+          "sourceUrl": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+          "deltaDetail": {
+            "value": 0.14,
+            "direction": "up",
+            "period": "24h"
+          },
+          "trend": "up",
+          "dataDate": "2026-12-31"
         },
         {
           "id": "us-consumer-confidence",
@@ -841,20 +865,20 @@
         {
           "id": "vix-fear-gauge",
           "label": "S&P 500 Index",
-          "value": "7,418.97",
+          "value": "7,265.61",
           "color": "amber",
-          "source": "CNBC (Dec 28, 2026 close)",
+          "source": "CNBC (Dec 31, 2026 close)",
           "contested": false,
-          "delta": "-11.96 points on Dec 28",
+          "delta": "-0.9% on Dec 31; up about 6.1% in 2026",
           "trend": "down",
-          "lastUpdated": "2026-12-29",
+          "lastUpdated": "2027-01-01",
           "deltaDetail": {
-            "value": -11.96,
+            "value": -153.36,
             "direction": "down",
-            "period": "24h"
+            "period": "since Dec 28, 2026"
           },
-          "sourceUrl": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-          "dataDate": "2026-12-28"
+          "sourceUrl": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+          "dataDate": "2026-12-31"
         },
         {
           "id": "china-gdp-2025",
@@ -864,7 +888,7 @@
           "source": "National Bureau of Statistics of China (Oct 21, 2026)",
           "contested": true,
           "trend": "up",
-          "lastUpdated": "2026-12-29",
+          "lastUpdated": "2027-01-01",
           "sourceUrl": "https://www.stats.gov.cn/english/PressRelease/202610/t20261021_1965671.html",
           "deltaDetail": {
             "value": 0.2,
@@ -981,103 +1005,11 @@
               "linked": true
             }
           ]
-        },
-        {
-          "id": "sheinbaum-lands-shenzhen-apec-nov16-2026",
-          "date": "2026-11-16",
-          "when": "Nov 16, 2026",
-          "title": "Sheinbaum lands in Shenzhen on a commercial flight for the APEC summit",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "Sheinbaum arrived in Shenzhen on Nov 16 at about 11:30 local time after leaving Mexico City on Nov 14 and flying from Tijuana on a China Southern commercial flight. Her first event was a meeting with Mexicans living in China. Her delegation includes Ebrard, González, Kershenobich, Bárcena and Ruiz. On Nov 17 she was scheduled to address the APEC Business Advisory Council on Plan México and to meet Xi Jinping and Canada's Mark Carney. She plans to return by Nov 20.",
-          "eventUrl": "https://watchboard.dev/sheinbaum-presidency/events/2026-11-16-sheinbaum-lands-shenzhen-apec-nov16-2026/",
-          "sources": [
-            {
-              "name": "Mexico News Daily",
-              "tier": 2,
-              "url": "https://mexiconewsdaily.com/news/apec-summit-sheinbaum-meets-mexicans-china/",
-              "pole": "international",
-              "linked": true
-            },
-            {
-              "name": "teleSUR",
-              "tier": 2,
-              "url": "https://www.telesurtv.net/presidenta-mexico-llega-shenzhen-china-participar-cumbre-apec/",
-              "pole": "international",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "mananera-nov5-2026-apec-xi-meeting",
-          "date": "2026-11-05",
-          "when": "Nov 5, 2026",
-          "title": "Sheinbaum confirms APEC trip to China and a bilateral meeting with Xi; Trump meeting uncertain",
-          "type": "political",
-          "typeId": "politics",
-          "detail": "At her Nov 5 conference Sheinbaum said she will travel to China on Nov 15 for the APEC summit in Shenzhen (Nov 18–19), returning around Nov 20, and confirmed a bilateral meeting with Xi Jinping; agenda details are still pending. A meeting with Trump depends on whether he attends. She also said US immigration raids 'very likely' cost Republicans Latino votes in the midterms.",
-          "eventUrl": "https://watchboard.dev/sheinbaum-presidency/events/2026-11-05-mananera-nov5-2026-apec-xi-meeting/",
-          "sources": [
-            {
-              "name": "Mexico News Daily",
-              "tier": 2,
-              "url": "https://mexiconewsdaily.com/politics/sheinbaum-ice-immigration-raids-us-midterms-latino-votes-november-5-mananera/",
-              "pole": "international",
-              "linked": true
-            },
-            {
-              "name": "Por Esto",
-              "tier": 2,
-              "url": "https://www.poresto.com/mexico/2026/11/5/presidenta-mexico-viajara-china-noviembre-confirma-reunion-xi-jinping-busca-encuentro-trump.html",
-              "pole": "international",
-              "linked": true
-            }
-          ]
         }
       ]
     },
     "trump-presidencies": {
-      "events": [
-        {
-          "id": "us-extends-tariff-refunds-small-importers",
-          "date": "2026-12-18",
-          "when": "Dec 18, 2026",
-          "title": "US agrees to open tariff refunds to smaller importers that never sued",
-          "type": "economic",
-          "typeId": "economy.finance",
-          "detail": "The US government agreed in a court filing on December 18 to open its tariff refund system to smaller importers that had been left out, including those that never sued, Al Jazeera reported. It has 60 days to update the system. The smaller firms could recover as much as $30 billion. The Supreme Court ruled the tariffs illegal in February, and Judge Richard Eaton oversees the refund litigation.",
-          "eventUrl": "https://watchboard.dev/trump-presidencies/events/2026-12-18-us-extends-tariff-refunds-small-importers/",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "tier": 2,
-              "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers",
-              "pole": "middle_eastern",
-              "linked": true
-            }
-          ]
-        },
-        {
-          "id": "us-colombia-trade-deal-eases-tariffs",
-          "date": "2026-12-17",
-          "when": "Dec 17, 2026",
-          "title": "US and Colombia agree trade deal easing tariffs on key Colombian exports",
-          "type": "economic",
-          "typeId": "economy.finance",
-          "detail": "The US and Colombia agreed a trade deal easing tariffs on key Colombian exports, according to a Reuters post on Bluesky on 17 December 2026 headlined 'US, Colombia tie up trade deal easing tariffs on key exports'. Which exports, the new tariff rates and the effective date were not confirmed: the linked Reuters article (reut.rs/4gaE1Dm) was not read.",
-          "confidenceReason": "Only source is a social-media post (tier 4); the Reuters article itself was not opened. Needs a tier 1-2 article URL.",
-          "eventUrl": "https://watchboard.dev/trump-presidencies/events/2026-12-17-us-colombia-trade-deal-eases-tariffs/",
-          "sources": [
-            {
-              "name": "Reuters",
-              "tier": 2,
-              "url": "https://www.reuters.com/business/autos-transportation/us-colombia-tie-up-trade-deal-easing-tariffs-key-exports-2026-12-16/",
-              "pole": "western",
-              "linked": true
-            }
-          ]
-        }
-      ]
+      "events": []
     },
     "mexico": {
       "events": [
